@@ -1,0 +1,189 @@
+---
+/* Topic hub template — one page per navigation topic. Fills itself from tagged content and Tracker data. */
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+import PostList from '../components/PostList.astro';
+import YouTube from '../components/YouTube.astro';
+import MediaPlaceholder from '../components/MediaPlaceholder.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import Icon from '../components/Icon.astro';
+import {
+  getNavTopics, getPosts, getTopicMap, getProphecies, postUrl, topicUrl, prophecyUrl,
+  displayDate, STATUS_META, type Topic,
+} from '../lib/content';
+
+export async function getStaticPaths() {
+  const topics = await getNavTopics();
+  return topics.map((t) => ({ params: { topic: t.id }, props: { topic: t } }));
+}
+interface Props { topic: Topic }
+const { topic } = Astro.props;
+const t = topic.data;
+
+const topicMap = await getTopicMap();
+const navTopics = await getNavTopics();
+const posts = await getPosts((p) => p.data.topics.some((r) => r.id === topic.id));
+const caseFile = posts.find((p) => p.data.type === 'case-file');
+const cornerstone = posts.find((p) => p.data.type === 'video' && p.data.featured) ?? posts.find((p) => p.data.type === 'video');
+const feed = posts.filter((p) => p !== caseFile);
+
+const linkedIds = new Set(posts.flatMap((p) => p.data.prophecies.map((r) => r.id)));
+const related = (await getProphecies()).filter((p) => p.data.topic.id === topic.id || linkedIds.has(p.id)).slice(0, 5);
+const others = navTopics.filter((o) => o.id !== topic.id);
+const short = t.name.replace(/^The /, '');
+const chapters = Array.from({ length: 22 }, (_, i) => i + 1);
+---
+<Base title={t.name} description={`${t.name}: ${t.short}. Teaching, evidence and the latest updates from The Revelation Watchman, anchored in Scripture.`} image={t.image}>
+  <PageBanner
+    title={t.name}
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Prophecy' }, { label: t.name }]}
+    intro={t.intro}
+    chips={t.scriptureChips}
+    note={t.standingNote}
+    image={t.image}
+  />
+
+  <div class="container hub">
+    <div class="main">
+      {caseFile && (
+        <a class="case" href={postUrl(caseFile)} data-reveal>
+          <span class="case-img"><MediaPlaceholder type="image" ratio="4 / 3" label="Case file image" src={caseFile.data.image ?? t.image} /></span>
+          <span class="case-body">
+            <span class="eyebrow">Case file · Updated {displayDate(caseFile.data.updated ?? caseFile.data.date, caseFile.data.sample)}</span>
+            <span class="case-title">{caseFile.data.title}</span>
+            <span class="case-sum">{caseFile.data.summary}</span>
+            <span class="link-gold">Read the case file →</span>
+          </span>
+        </a>
+      )}
+
+      {cornerstone && (
+        <section class="start" aria-labelledby="start-title" data-reveal>
+          <p class="eyebrow">Start here</p>
+          <YouTube url={cornerstone.data.youtube} title={cornerstone.data.title} />
+          <h2 id="start-title" class="start-title"><a href={postUrl(cornerstone)}>{cornerstone.data.title}</a></h2>
+          <p class="start-sum">{cornerstone.data.summary}</p>
+        </section>
+      )}
+
+      {topic.id === 'book-of-revelation' && (
+        <section class="study" aria-labelledby="study-title">
+          <h2 id="study-title" class="sub-h" data-split>Revelation, chapter by chapter</h2>
+          <p class="sub-p">The study series walks through all 22 chapters. Chapters light up here as each study is published.</p>
+          <ol role="list" class="chapters">
+            {chapters.map((n) => <li><span class="ch" aria-label={`Chapter ${n}, study coming`}>{n}</span></li>)}
+          </ol>
+        </section>
+      )}
+
+      {topic.id === 'book-of-enoch' && (
+        <aside class="promo panel-gold" data-reveal>
+          <p class="eyebrow">Film series</p>
+          <h2 class="sub-h">The Son of Enoch</h2>
+          <p class="sub-p">[One-line description of the film series.]</p>
+          <a class="btn" href="/resources#media">See the series <Icon name="arrow" size={16} /></a>
+        </aside>
+      )}
+
+      <PostList posts={feed} topics={topicMap} heading={`Latest on ${t.name.startsWith('The ') ? 'the ' + short : t.name}`} headingId="latest-title" />
+    </div>
+
+    <aside class="side" aria-label={`${t.name} resources`}>
+      {related.length > 0 && (
+        <section class="box">
+          <h2 class="box-h">Related prophecies</h2>
+          <ul role="list" class="rel">
+            {related.map((p) => {
+              const m = STATUS_META[p.data.status];
+              return (
+                <li><a href={prophecyUrl(p.id)} style={`--c:${m.token}`}>
+                  <span class="rel-t">{p.data.title}</span>
+                  <span class="rel-m">{p.data.scripture} <span class="st"><span class="dot" aria-hidden="true"></span>{m.label}</span></span>
+                </a></li>
+              );
+            })}
+          </ul>
+          <a class="link-gold" href="/tracker">Open the full Tracker →</a>
+        </section>
+      )}
+
+      <section class="box">
+        <h2 class="box-h">Key Scriptures</h2>
+        <ul role="list" class="keys">{t.keyScriptures.map((k) => <li>{k}</li>)}</ul>
+      </section>
+
+      {topic.id === 'antichrist' && (
+        <section class="box box-gold">
+          <p class="eyebrow">Coming soon</p>
+          <h2 class="box-h display">The Jordanian Man of Sin</h2>
+          <p class="box-p">[One-line description of the upcoming book.] Join the waitlist to hear first.</p>
+          <NewsletterForm source="waitlist:jordanian-man-of-sin" cta="Join the waitlist" withName={false} layout="stack" idPrefix="wl" />
+        </section>
+      )}
+
+      <section class="box">
+        <h2 class="box-h">Other topics</h2>
+        <ul role="list" class="others">{others.map((o) => <li><a class="link-gold" href={topicUrl(o.id)}>{o.data.name}</a></li>)}</ul>
+      </section>
+
+      <section class="box box-gold">
+        <h2 class="box-h display">{short} alerts</h2>
+        <p class="box-p">Get an email whenever this topic{caseFile ? ' or its case file' : ''} is updated.</p>
+        <NewsletterForm source={`alerts:${topic.id}`} cta="Get alerts" withName={false} layout="stack" idPrefix="al" />
+      </section>
+    </aside>
+  </div>
+</Base>
+
+<style>
+  .hub { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: clamp(2rem, 4vw, 3.5rem); padding-block: clamp(2.5rem, 5vw, 4rem) var(--section); align-items: start; }
+  .main { display: grid; gap: clamp(2.5rem, 5vw, 3.5rem); min-width: 0; }
+
+  .case { display: grid; grid-template-columns: 0.9fr 1.1fr; overflow: hidden; border-radius: var(--radius); background: var(--gold-panel); border: 1px solid var(--gold-panel-border); transition: border-color 240ms ease, transform 240ms var(--ease-out); }
+  .case-img :global(.media) { height: 100%; aspect-ratio: auto !important; min-height: 220px; }
+  .case-body { display: grid; align-content: center; gap: 0.75rem; padding: clamp(1.25rem, 3vw, 2rem); }
+  .case-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); line-height: 1.15; }
+  .case-sum { color: var(--text-2); font-size: 0.9375rem; }
+  .case:active { transform: scale(0.99); }
+  @media (hover: hover) and (pointer: fine) { .case:hover { border-color: var(--gold); } }
+
+  .start { display: grid; gap: 0.9rem; }
+  .start-title { font-family: var(--font-body); font-size: var(--step-1); font-weight: 600; letter-spacing: 0; line-height: 1.35; }
+  .start-title a { transition: color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .start-title a:hover { color: var(--gold-hover); } }
+  .start-sum { color: var(--text-2); max-width: 65ch; }
+
+  .sub-h { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem); }
+  .sub-p { margin-top: 0.6rem; color: var(--text-2); max-width: 60ch; }
+  .chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 0.5rem; margin-top: 1.25rem; }
+  .ch { display: grid; place-items: center; aspect-ratio: 1; border-radius: var(--radius-sm); border: 1px dashed var(--border-strong); font-family: var(--font-display); font-size: 1.1rem; color: var(--text-3); }
+  .promo { padding: 1.5rem; display: grid; gap: 0.6rem; justify-items: start; }
+  .promo .btn { margin-top: 0.5rem; }
+
+  .side { position: sticky; top: calc(var(--header-h) + 1.25rem); display: grid; gap: 1rem; }
+  .box { padding: 1.25rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); display: grid; gap: 0.85rem; }
+  .box-gold { background: var(--gold-panel); border-color: var(--gold-panel-border); }
+  .box-h { font-family: var(--font-body); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+  .box-h.display { font-family: var(--font-display); font-size: 1.15rem; letter-spacing: 0.02em; text-transform: none; }
+  .box-p { font-size: 0.875rem; color: var(--text-2); }
+  .rel { display: grid; }
+  .rel a { display: grid; gap: 0.25rem; padding-block: 0.7rem; border-bottom: 1px solid var(--border); }
+  .rel li:first-child a { padding-top: 0; }
+  .rel-t { font-weight: 600; font-size: 0.9375rem; line-height: 1.3; transition: color 200ms ease; }
+  .rel-m { display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.8125rem; color: var(--text-3); }
+  .st { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--c); font-weight: 600; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+  @media (hover: hover) and (pointer: fine) { .rel a:hover .rel-t { color: var(--gold-hover); } }
+  .keys { display: grid; gap: 0.45rem; font-family: var(--font-display); font-size: 0.95rem; }
+  .others { display: grid; gap: 0.45rem; }
+  .others :global(.link-gold) { font-weight: 500; }
+
+  @media (max-width: 1023px) {
+    .hub { grid-template-columns: 1fr; }
+    .side { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .case { grid-template-columns: 1fr; }
+    .case-img :global(.media) { min-height: 180px; }
+  }
+</style>
