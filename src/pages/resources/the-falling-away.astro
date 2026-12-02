@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import BgVideo from '../../components/BgVideo.astro';
+import MediaPlaceholder from '../../components/MediaPlaceholder.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import { SITE } from '../../lib/content';
+---
+<Base title="The Falling Away: Revelation’s Prophecy Unveiled" description="The Falling Away by West “Watchman” Brooks. Read a free sample chapter, then order in hardcover, paperback or eBook on Amazon.">
+  <section class="hero" aria-labelledby="bk-title">
+    <BgVideo src="/media/scroll.mp4" poster="/media/scroll.jpg" eager dim={0.7} />
+    <div class="container grid">
+      <div class="stage"><div class="cover" data-tilt><MediaPlaceholder type="cover" label="Book cover · 2:3" /></div></div>
+      <div class="copy">
+        <nav aria-label="Breadcrumb" class="crumbs" data-after-title><ol role="list"><li><a href="/">Home</a></li><li><a href="/resources">Resources</a></li><li><span aria-current="page">The Falling Away</span></li></ol></nav>
+        <p class="eyebrow" data-after-title>The book</p>
+        <h1 id="bk-title" class="title"><span data-split="load">The Falling Away</span></h1>
+        <p class="sub" data-after-title>Revelation’s Prophecy Unveiled</p>
+        <p class="lede" data-after-title>[Two-sentence hook for the book. What question it answers and why it matters now.]</p>
+        <p class="formats" data-after-title>Hardcover · Paperback · eBook</p>
+        <div class="actions" data-after-title>
+          <a class="btn btn-gold" href={SITE.bookUrl} target="_blank" rel="noopener">Order on Amazon</a>
+          <a class="btn" href="#sample">Read a free chapter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-read sec" aria-labelledby="learn-title">
+    <h2 id="learn-title" class="h2" data-split>What you’ll learn</h2>
+    <ul class="learn">
+      <li data-reveal>[What the reader will learn: point one]</li>
+      <li data-reveal style="--i:1">[What the reader will learn: point two]</li>
+      <li data-reveal style="--i:2">[What the reader will learn: point three]</li>
+    </ul>
+  </section>
+
+  <section class="container-read sec" aria-labelledby="for-title">
+    <h2 id="for-title" class="h2" data-split>Who this book is for</h2>
+    <p class="prose">[Who this book is for, in two or three sentences.]</p>
+  </section>
+
+  <section class="container-read sec last" id="sample" aria-labelledby="sample-title">
+    <div class="sample panel-gold">
+      <h2 id="sample-title" class="h2">Read a free chapter</h2>
+      <p>Enter your email and the sample chapter arrives in your inbox.</p>
+      <NewsletterForm source="sample:the-falling-away" cta="Send me the chapter" idPrefix="smp" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { position: relative; isolation: isolate; overflow: hidden; margin-top: calc(-1 * var(--header-h)); border-bottom: 1px solid var(--border); }
+  .grid { display: grid; grid-template-columns: minmax(200px, 320px) 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-block: calc(var(--header-h) + 3rem) clamp(3rem, 6vw, 5rem); }
+  .stage { perspective: 1200px; }
+  .cover { transform: rotateY(-8deg); box-shadow: 30px 40px 80px -30px rgb(0 0 0 / 0.95), 0 0 0 1px rgb(217 168 78 / 0.25); border-radius: 4px 8px 8px 4px; }
+  .cover :global(.media) { border-radius: 4px 8px 8px 4px; }
+  .crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 0.875rem; color: var(--text-3); }
+  .crumbs li + li::before { content: '/'; margin-right: 0.4rem; color: var(--border-strong); }
+  .crumbs [aria-current] { color: var(--text); }
+  .eyebrow { margin-top: 1.25rem; }
+  .title { margin-top: 0.75rem; font-size: clamp(2.5rem, 1.4rem + 4.5vw, 5rem); line-height: 1; }
+  .sub { margin-top: 0.5rem; font-family: var(--font-display); font-size: var(--step-1); color: var(--gold); }
+  .lede { margin-top: 1.25rem; max-width: 52ch; color: var(--text-2); font-size: var(--step-read); }
+  .formats { margin-top: 0.75rem; font-size: 0.875rem; color: var(--text-3); letter-spacing: 0.04em; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+  .sec { padding-top: clamp(3rem, 6vw, 4.5rem); }
+  .last { padding-bottom: var(--section); }
+  .h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); margin-bottom: 1rem; }
+  .learn { padding-left: 1.2rem; display: grid; gap: 0.6rem; font-size: var(--step-read); }
+  .learn li::marker { color: var(--gold); }
+  .sample { padding: clamp(1.5rem, 4vw, 2.25rem); display: grid; gap: 0.75rem; }
+  .sample > p { color: var(--text-2); }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .stage { width: min(220px, 60%); } }
+</style>

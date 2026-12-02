@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Added — All remaining pages (34 pages total)
+- **Topic hub template** (`/false-prophet`, `/antichrist`, `/book-of-revelation`, `/book-of-enoch`, `/nephilim-hybrids`, `/ufos-abductions`): poster banner, Start Here intro, Scripture chips, standing Acts 17:11 note (False Prophet, Antichrist), featured Case File, cornerstone video, filterable latest posts, sidebar (related prophecies, key Scriptures, other topics, topic alerts). Revelation gets a chapter study index; Enoch a Son of Enoch card; Antichrist a waitlist for the upcoming book.
+- **Post template** (`/videos/…`, `/articles/…`, `/news/…`, `/case-files/…`): breadcrumb, tags, chapters, Scripture blockquotes, "What this means for you", sources, Prophetic Connection, case-file changelog, share bar, discussion section, related posts and book promo. schema.org Article/NewsArticle/VideoObject.
+- **Prophecy Tracker** (`/tracker`): status counts, timeline, search, status chips, topic filter, animated table (cards on mobile), `?status=` deep links. **Detail pages** (`/tracker/<id>`): KJV text, facts, evidence, linked teaching, alerts, previous/next.
+- **News** (`/news`) with topic filters; **Resources** (`/resources`) with books, email-gated PDFs, tools and links; **The Falling Away** page with sample-chapter signup; **Community** with guidelines; **About** with story, statement of faith, interpretation note, Donate and contact form; **Privacy**, **Terms** (marked drafts for review); **404**.
+- Discussion section is designed and structured; sign-in/posting are disabled until Supabase is connected (no fake interactivity).
+- Components: PageBanner, PostList, Timeline, ShareBar, Comments; `changelog` field on posts.
+- Tags without a hub page (Israel, End-Time Signs) render as plain labels instead of dead links. Link check: 0 broken internal links.
+
 ### Changed — Brand
 - Replaced the placeholder eye mark with the owner's Revelation Watchman badge in the header, opening sequence and footer; favicon and Apple touch icon cropped from the badge's centre circle.
 

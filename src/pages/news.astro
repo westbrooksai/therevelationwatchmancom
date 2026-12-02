@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+import PostList from '../components/PostList.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { getPosts, getTopicMap, getNavTopics } from '../lib/content';
+
+// News Briefs, newest first (plus anything tagged "news"). Each brief ends with its Prophetic Connection on its own page.
+const posts = await getPosts((p) => p.data.type === 'news' || p.data.topics.some((t) => t.id === 'news'));
+const topicMap = await getTopicMap();
+const used = new Set(posts.flatMap((p) => p.data.topics.map((t) => t.id)));
+const chips = (await getNavTopics()).filter((t) => used.has(t.id)).map((t) => ({ id: t.id, name: t.data.name }));
+---
+<Base title="News" description="Current events seen through Scripture. Short news briefs, each tied to a specific prophecy and linked to its original sources.">
+  <PageBanner
+    title="News"
+    eyebrow="Current events through Scripture"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'News' }]}
+    intro="The headlines, weighed against the Word. Every brief cites its sources and shows the prophecy it connects to, so you can test it for yourself."
+    image={topicMap.get('news')?.data.image}
+  />
+  <div class="container wrap">
+    <PostList posts={posts} topics={topicMap} heading="Latest briefs" headingId="briefs-title" filter="topic" topicChips={chips} page={8} />
+    <aside class="side panel-gold">
+      <h2 class="h">News alerts</h2>
+      <p>Get each new brief by email, with the Scripture it connects to.</p>
+      <NewsletterForm source="alerts:news" cta="Get news alerts" withName={false} layout="stack" idPrefix="na" />
+    </aside>
+  </div>
+</Base>
+
+<style>
+  .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(2rem, 4vw, 3.5rem); padding-block: clamp(2.5rem, 5vw, 4rem) var(--section); align-items: start; }
+  .side { position: sticky; top: calc(var(--header-h) + 1.25rem); padding: 1.4rem; display: grid; gap: 0.75rem; }
+  .h { font-size: 1.25rem; }
+  .side p { color: var(--text-2); font-size: 0.9375rem; }
+  @media (max-width: 1023px) { .wrap { grid-template-columns: 1fr; } .side { position: static; } }
+</style>

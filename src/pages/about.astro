@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+import MediaPlaceholder from '../components/MediaPlaceholder.astro';
+import Icon from '../components/Icon.astro';
+import { SITE } from '../lib/content';
+const donate = import.meta.env.PUBLIC_DONATE_URL as string | undefined;
+const channels = SITE.social.filter((s) => s.url.startsWith('http'));
+---
+<Base title="About the Watchman" description="West “Watchman” Brooks: Christian author, content creator and prophecy researcher. His story, statement of faith, and how to contact and support the ministry.">
+  <PageBanner
+    title="About the Watchman"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'About' }]}
+    intro="“Son of man, I have made thee a watchman unto the house of Israel.” — Ezekiel 3:17"
+    video={{ src: '/media/hero.mp4', poster: '/media/hero.jpg' }}
+  />
+
+  <section class="container story" aria-labelledby="story-title">
+    <div class="portrait" data-reveal><MediaPlaceholder type="portrait" label="Portrait" /></div>
+    <div class="prose">
+      <h2 id="story-title" class="h2" data-split>West “Watchman” Brooks</h2>
+      <p>[Your story: who you are, how you came to watch, and why. Two or three short paragraphs.]</p>
+      <p>[Your approach to Scripture: KJV first, interpretation labelled as interpretation, and the aim to increase faith and decrease fear.]</p>
+      <p>Author of <a href="/resources/the-falling-away"><em>The Falling Away</em></a> and creator of <em>The Son of Enoch</em> film series.</p>
+      <ul role="list" class="channels">
+        {channels.map((c) => <li><a class="btn btn-sm" href={c.url} target="_blank" rel="noopener">{c.name}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="container-read sec" id="faith" aria-labelledby="faith-title">
+    <h2 id="faith-title" class="h2" data-split>Statement of faith</h2>
+    <ol class="faith prose">
+      <li>[Belief statement: Scripture.]</li>
+      <li>[Belief statement: God.]</li>
+      <li>[Belief statement: Jesus Christ.]</li>
+      <li>[Belief statement: salvation.]</li>
+      <li>[Belief statement: the return of Christ.]</li>
+    </ol>
+  </section>
+
+  <section class="container-read sec" aria-labelledby="disc-title">
+    <h2 id="disc-title" class="h2">A note on interpretation</h2>
+    <p class="prose muted">Content on this site is the Watchman’s interpretation of Scripture and public events, offered for study and discussion. It is not professional, legal, financial, medical or political advice. Test everything against the Word (Acts 17:11).</p>
+  </section>
+
+  <div class="container two">
+    <section class="panel-gold card" id="donate" aria-labelledby="donate-title">
+      <p class="eyebrow">Support the ministry</p>
+      <h2 id="donate-title" class="h2">Donate</h2>
+      <p>Your gifts keep the teaching free, the Tracker current and new resources coming.</p>
+      {donate
+        ? <a class="btn btn-gold" href={donate} target="_blank" rel="noopener">Give securely with Stripe <Icon name="arrow" size={16} /></a>
+        : <p class="soon">Online giving opens soon.</p>}
+    </section>
+
+    <section class="panel card" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">Get in touch</p>
+      <h2 id="contact-title" class="h2">Contact</h2>
+      <form class="contact" data-contact data-endpoint={SITE.emailWebhook} novalidate>
+        <div class="field"><label for="ct-name">Name</label><input class="input" id="ct-name" name="name" autocomplete="name" required /></div>
+        <div class="field"><label for="ct-email">Email</label><input class="input" id="ct-email" name="email" type="email" autocomplete="email" required /></div>
+        <div class="field"><label for="ct-msg">Message</label><textarea class="input" id="ct-msg" name="message" rows="5" required></textarea></div>
+        <div class="hp" aria-hidden="true"><input name="company" tabindex="-1" autocomplete="off" /></div>
+        <button class="btn btn-gold" type="submit">Send message</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .story { display: grid; grid-template-columns: 220px 1fr; gap: clamp(1.5rem, 5vw, 4rem); padding-top: clamp(3rem, 6vw, 4.5rem); align-items: start; }
+  .portrait :global(.media) { border: 1px solid var(--gold-panel-border); }
+  .h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); margin-bottom: 1rem; }
+  .prose :global(a) { color: var(--gold); }
+  .channels { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem !important; }
+  .btn-sm { min-height: 38px; padding: 0.4rem 0.9rem; font-size: 0.875rem; }
+  .sec { padding-top: clamp(3rem, 6vw, 4.5rem); }
+  .faith { padding-left: 1.2rem; }
+  .faith li::marker { color: var(--gold); }
+  .muted { color: var(--text-2); }
+  .two { display: grid; grid-template-columns: 1fr 1.3fr; gap: 1.25rem; padding-block: clamp(3rem, 6vw, 4.5rem) var(--section); align-items: start; }
+  .card { padding: clamp(1.4rem, 3vw, 2rem); display: grid; gap: 0.75rem; }
+  .card > p:not(.eyebrow) { color: var(--text-2); }
+  .soon { padding: 0.75rem 1rem; border: 1px dashed var(--gold-panel-border); border-radius: var(--radius-sm); }
+  .contact { display: grid; gap: 0.9rem; }
+  textarea { resize: vertical; }
+  .hp { position: absolute; left: -9999px; }
+  .msg { min-height: 1.25em; font-size: 0.875rem; }
+  .msg[data-tone='ok'] { color: var(--fulfilled); }
+  .msg[data-tone='err'] { color: #f08a80; }
+  @media (max-width: 860px) { .story, .two { grid-template-columns: 1fr; } .portrait { width: 160px; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-contact]').forEach((form) => {
+    const msg = form.querySelector<HTMLElement>('.msg')!;
+    const btn = form.querySelector<HTMLButtonElement>('button')!;
+    const say = (t: string, tone = '') => { msg.textContent = t; msg.dataset.tone = tone; };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      if (data.get('company')) return;
+      const bad = [...form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('[required]')].find((f) => !f.checkValidity());
+      form.querySelectorAll('[required]').forEach((f) => f.removeAttribute('aria-invalid'));
+      if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.focus(); say(bad.type === 'email' ? 'Enter a valid email address.' : 'Please fill in every field.', 'err'); return; }
+      if (!form.dataset.endpoint) { say('The contact form isn’t connected yet. Please check back soon.', 'err'); return; }
+      btn.disabled = true;
+      try {
+        const res = await fetch(form.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: data.get('name'), email: data.get('email'), message: data.get('message'), source: 'contact', page: location.pathname }) });
+        if (!res.ok) throw new Error();
+        form.reset(); say('Thank you. Your message was sent.', 'ok');
+      } catch { say('That didn’t go through. Check your connection and try again.', 'err'); }
+      finally { btn.disabled = false; }
+    });
+  });
+</script>

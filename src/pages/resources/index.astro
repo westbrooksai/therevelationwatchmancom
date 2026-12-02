@@ -1,0 +1,125 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageBanner from '../../components/PageBanner.astro';
+import MediaPlaceholder from '../../components/MediaPlaceholder.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import Icon from '../../components/Icon.astro';
+import { SITE } from '../../lib/content';
+
+const res = await getCollection('resources');
+const pdfs = res.filter((r) => r.data.kind === 'pdf');
+const tools = [
+  { title: 'Prophecy Tracker', summary: 'Every prophecy on a timeline and in a searchable table, with its Scripture and evidence.', href: '/tracker', live: true },
+  { title: '[Daniel’s 70 Weeks explorer]', summary: '[Idea to confirm: an interactive walk through Daniel 9:24–27.]', live: false },
+  { title: '[Seals, trumpets & bowls chart]', summary: '[Idea to confirm: the judgments of Revelation 6–16 side by side.]', live: false },
+  { title: '[Revelation 12 sign calendar]', summary: '[Idea to confirm: a constellation alignment calendar.]', live: false },
+];
+---
+<Base title="Resources" description="The Falling Away, free prophecy charts and study guides, interactive tools, The Son of Enoch film series and NDUR Apparel.">
+  <PageBanner
+    title="Resources"
+    eyebrow="Go deeper"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Resources' }]}
+    intro="Books, free study guides and charts, and interactive tools for watchmen, small groups and teachers."
+    video={{ src: '/media/scroll.mp4', poster: '/media/scroll.jpg' }}
+  />
+
+  <section class="container sec" aria-labelledby="books-title">
+    <h2 id="books-title" class="h2" data-split>Books</h2>
+    <div class="books">
+      <a class="book panel-gold" href="/resources/the-falling-away" data-reveal>
+        <span class="cover"><MediaPlaceholder type="cover" label="Book cover" /></span>
+        <span class="b-body">
+          <span class="eyebrow">Available now</span>
+          <span class="b-title">The Falling Away</span>
+          <span class="b-sub">Revelation’s Prophecy Unveiled</span>
+          <span class="b-p">[Two-sentence hook for the book.]</span>
+          <span class="link-gold">Read a free chapter →</span>
+        </span>
+      </a>
+      <div class="book panel" data-reveal style="--i:1">
+        <span class="cover soon"><MediaPlaceholder type="cover" label="Coming soon" /></span>
+        <span class="b-body">
+          <span class="eyebrow">In development</span>
+          <span class="b-title">The Jordanian Man of Sin</span>
+          <span class="b-p">[One-line description of the upcoming book.] Join the waitlist to hear first.</span>
+          <NewsletterForm source="waitlist:jordanian-man-of-sin" cta="Join the waitlist" withName={false} idPrefix="wl" />
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section class="container sec" id="downloads" aria-labelledby="dl-title">
+    <h2 id="dl-title" class="h2" data-split>Free downloads</h2>
+    <p class="lead">Prophecy charts and study guides in PDF. Free when you join the newsletter; the download link arrives by email.</p>
+    <ul role="list" class="pdfs">
+      {pdfs.map((r, i) => (
+        <li class="pdf panel" data-reveal style={`--i:${i}`}>
+          <Icon name="download" size={24} class="pdf-i" />
+          <h3 class="pdf-t">{r.data.title}</h3>
+          <p class="pdf-p">{r.data.summary}</p>
+          <NewsletterForm source={`pdf:${r.id}`} cta="Email me the PDF" withName={false} layout="stack" idPrefix={`pdf-${r.id}`} />
+        </li>
+      ))}
+    </ul>
+    <p class="meta">More guides are planned: [a Revelation overview, Daniel’s 70 Weeks, the False Prophet and Antichrist profiles].</p>
+  </section>
+
+  <section class="container sec" id="tools" aria-labelledby="tools-title">
+    <h2 id="tools-title" class="h2" data-split>Interactive tools</h2>
+    <ul role="list" class="tools">
+      {tools.map((t, i) => (
+        <li class:list={['tool panel', { off: !t.live }]} data-reveal style={`--i:${i}`}>
+          <Icon name="compass" size={22} class="pdf-i" />
+          <h3 class="pdf-t">{t.live ? <a href={t.href}>{t.title}</a> : t.title}</h3>
+          <p class="pdf-p">{t.summary}</p>
+          <span class="meta">{t.live ? 'Live' : 'Planned'}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="container sec last" id="media" aria-labelledby="media-title">
+    <h2 id="media-title" class="h2" data-split>Film &amp; apparel</h2>
+    <ul role="list" class="tools two">
+      <li class="tool panel">
+        <h3 class="pdf-t">The Son of Enoch</h3>
+        <p class="pdf-p">[One-line description of the film series.]</p>
+        <span class="meta">[Son of Enoch link to add]</span>
+      </li>
+      <li class="tool panel">
+        <h3 class="pdf-t"><a href="https://ndurapparel.com/" target="_blank" rel="noopener">NDUR Apparel</a></h3>
+        <p class="pdf-p">Apparel from NDUR. Opens ndurapparel.com.</p>
+      </li>
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .sec { padding-top: clamp(3rem, 6vw, 4.5rem); }
+  .last { padding-bottom: var(--section); }
+  .h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); }
+  .lead { margin-top: 0.75rem; color: var(--text-2); max-width: 60ch; }
+  .books { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
+  .book { display: grid; grid-template-columns: 140px 1fr; gap: 1.5rem; padding: 1.5rem; align-items: start; transition: border-color 240ms ease, transform 240ms var(--ease-out); }
+  a.book:active { transform: scale(0.99); }
+  @media (hover: hover) and (pointer: fine) { a.book:hover { border-color: var(--gold); } }
+  .cover :global(.media) { border-radius: 3px 6px 6px 3px; border: 1px dashed var(--border-strong); }
+  .b-body { display: grid; gap: 0.5rem; }
+  .b-title { font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+  .b-sub { color: var(--text-2); font-style: italic; }
+  .b-p { color: var(--text-2); font-size: 0.9375rem; }
+  .pdfs, .tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .two { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .pdf, .tool { padding: 1.4rem; display: grid; gap: 0.6rem; align-content: start; }
+  .tool.off { border-style: dashed; }
+  .pdf :global(.pdf-i), .tool :global(.pdf-i) { color: var(--gold); }
+  .pdf-t { font-family: var(--font-display); font-size: 1.2rem; }
+  .pdf-t a { transition: color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .pdf-t a:hover { color: var(--gold-hover); } }
+  .pdf-p { color: var(--text-2); font-size: 0.9375rem; }
+  .sec > .meta { margin-top: 1rem; }
+  @media (max-width: 900px) { .books { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { .book { grid-template-columns: 1fr; } .cover { width: 140px; } }
+</style>
