@@ -403,6 +403,8 @@ const stats = [
   @media (max-width: 1023px) {
     .hero-foot { grid-template-columns: 1fr; }
     .feed { grid-template-columns: repeat(2, 1fr); }
+    .feed > li[data-lead] { grid-row: auto; }
+    .feed > li[data-lead] :global(.thumb) { min-height: 0; aspect-ratio: 16 / 8; flex: none; }
     .posters { grid-template-columns: repeat(2, 1fr); }
     .timeline { grid-template-columns: 1fr; gap: 1.5rem; padding-left: 2.5rem; }
     .tl-rail { left: 11px; right: auto; top: 12px; bottom: 12px; width: 1px; height: auto; }
@@ -446,6 +448,8 @@ const stats = [
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let filter = new URLSearchParams(location.search).get('type') ?? 'all';
   let shown = PAGE;
+  const tablet = matchMedia('(min-width: 641px) and (max-width: 1023px)');
+  tablet.addEventListener('change', () => render(true));
 
   items.forEach((li, i) => (li.style.viewTransitionName = `feed-${i}`));
   const matches = (li: HTMLElement) =>
@@ -454,8 +458,8 @@ const stats = [
   function render(initial = false) {
     const visible = items.filter(matches);
     items.forEach((li) => { li.hidden = true; li.removeAttribute('data-lead'); });
-    // Lead (2x2) + 5 cards = 9 cells: three full rows on desktop.
-    const count = shown;
+    // Keep rows full: desktop lead (2x2) + 5 = 9 cells / 3 cols; tablet lead (full row) + 4 = 6 cells / 2 cols.
+    const count = tablet.matches ? shown - 1 : shown;
     visible.slice(0, count).forEach((li, i) => {
       li.hidden = false;
       if (i === 0) li.setAttribute('data-lead', '');
