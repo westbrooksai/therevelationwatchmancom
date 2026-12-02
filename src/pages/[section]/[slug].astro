@@ -1,0 +1,204 @@
+---
+/* Post template: Video · Article · News Brief · Case File. URL: /videos|articles|news|case-files/<slug> */
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import YouTube from '../../components/YouTube.astro';
+import MediaPlaceholder from '../../components/MediaPlaceholder.astro';
+import PropheticConnection from '../../components/PropheticConnection.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import Comments from '../../components/Comments.astro';
+import Icon from '../../components/Icon.astro';
+import {
+  getPosts, getTopicMap, postUrl, topicUrl, displayDate, postLength, primaryTopic,
+  TYPE_LABEL, SITE, type Post,
+} from '../../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => {
+    const [, section, slug] = postUrl(post).split('/');
+    return { params: { section, slug }, props: { post } };
+  });
+}
+interface Props { post: Post }
+const { post } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const topicMap = await getTopicMap();
+const mainTopic = topicMap.get(primaryTopic(post))!;
+const sectionLabel = { video: 'Video', article: 'Article', news: 'News', 'case-file': 'Case File' }[d.type];
+
+const all = await getPosts((p) => p.id !== post.id);
+const related = [
+  ...all.filter((p) => p.data.topics.some((t) => d.topics.some((u) => u.id === t.id))),
+  ...all,
+].filter((p, i, arr) => arr.indexOf(p) === i).slice(0, 3);
+
+const url = new URL(postUrl(post), Astro.site).href;
+const schema = d.type === 'video' && d.youtube
+  ? { '@context': 'https://schema.org', '@type': 'VideoObject', name: d.title, description: d.summary, uploadDate: d.date.toISOString(), embedUrl: d.youtube }
+  : { '@context': 'https://schema.org', '@type': d.type === 'news' ? 'NewsArticle' : 'Article', headline: d.title, description: d.summary,
+      datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(), author: { '@type': 'Person', name: SITE.author } };
+---
+<Base title={d.title} description={d.summary} image={d.image ?? mainTopic.data.image} type={d.type === 'video' ? 'video.other' : 'article'} schema={schema} noindex={d.sample}>
+  <div class="container post">
+    <article class="main">
+      <nav aria-label="Breadcrumb" class="crumbs">
+        <ol role="list">
+          <li><a href="/">Home</a></li>
+          <li>{mainTopic.data.inNav ? <a href={topicUrl(mainTopic.id)}>{mainTopic.data.name}</a> : <a href="/news">News</a>}</li>
+          <li><span aria-current="page">{sectionLabel}</span></li>
+        </ol>
+      </nav>
+
+      <p class="tags">
+        <span class="tag-type">{TYPE_LABEL[d.type]}</span>
+        {d.topics.filter((t) => t.id !== 'news').map((t) => topicMap.get(t.id)?.data.inNav
+          ? <a class="tag-chip" href={topicUrl(t.id)}>{topicMap.get(t.id)?.data.name}</a>
+          : <span class="tag-chip">{topicMap.get(t.id)?.data.name}</span>)}
+      </p>
+      <h1 class="title"><span data-split="load">{d.title}</span></h1>
+      <p class="meta-row" data-after-title>
+        <span class="by"><span class="av" aria-hidden="true"><img src="/brand/logo-badge-112.webp" alt="" width="28" height="28" /></span>The Watchman</span>
+        <span>{displayDate(d.date, d.sample)}</span>
+        {postLength(post) && <span>{d.type === 'video' && d.readTime ? `${d.duration} video · ${d.readTime}` : postLength(post)}</span>}
+        <a href="#discussion">Discussion</a>
+      </p>
+
+      <div class="media" data-after-title>
+        {d.type === 'video'
+          ? <YouTube url={d.youtube} title={d.title} eager />
+          : <MediaPlaceholder type="image" ratio="16 / 9" label="Hero image" src={d.image ?? mainTopic.data.image} alt={d.imageAlt ?? ''} eager />}
+      </div>
+
+      {d.chapters.length > 0 && (
+        <nav class="chapters panel" aria-labelledby="ch-title">
+          <h2 id="ch-title" class="mini-h">Chapters</h2>
+          <ol role="list">{d.chapters.map((c) => <li><span class="ts">{c.time}</span> {c.title}</li>)}</ol>
+        </nav>
+      )}
+
+      {d.type === 'case-file' && d.updated && (
+        <p class="living"><Icon name="info" size={16} /> A living case file. Last updated {displayDate(d.updated, d.sample)}. See the changelog below.</p>
+      )}
+
+      <div class="prose body"><Content /></div>
+
+      {d.meansForYou && (
+        <aside class="mfy" aria-labelledby="mfy-title">
+          <h2 id="mfy-title" class="eyebrow">What this means for you</h2>
+          <p>{d.meansForYou}</p>
+        </aside>
+      )}
+
+      {d.sources.length > 0 && (
+        <section class="sources" aria-labelledby="src-title">
+          <h2 id="src-title" class="mini-h">Sources</h2>
+          <ul>{d.sources.map((s) => <li><a class="link-gold" href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ul>
+        </section>
+      )}
+
+      <div class="pc"><PropheticConnection refs={d.prophecies} /></div>
+
+      {d.changelog.length > 0 && (
+        <section class="changelog" aria-labelledby="log-title">
+          <h2 id="log-title" class="mini-h">Changelog</h2>
+          <ol role="list">{d.changelog.map((c) => <li><time datetime={c.date.toISOString()}>{displayDate(c.date, d.sample)}</time><span>{c.note}</span></li>)}</ol>
+        </section>
+      )}
+
+      <ShareBar title={d.title} url={url} />
+      <Comments postId={post.id} sample={d.sample} />
+    </article>
+
+    <aside class="side" aria-label="Related">
+      <section class="box">
+        <h2 class="mini-h">Related</h2>
+        <ul role="list" class="rel">
+          {related.map((p) => (
+            <li>
+              <a href={postUrl(p)}>
+                <span class="rel-img"><MediaPlaceholder type="image" ratio="16 / 9" label="Thumbnail" src={p.data.image ?? topicMap.get(primaryTopic(p))?.data.image} /></span>
+                <span class="tag-type">{TYPE_LABEL[p.data.type]}</span>
+                <span class="rel-t">{p.data.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section class="box box-gold book">
+        <span class="book-c"><MediaPlaceholder type="cover" label="Book cover" /></span>
+        <h2 class="book-t">The Falling Away</h2>
+        <p class="book-p">[One-line book hook.]</p>
+        <a class="btn btn-gold" href={SITE.bookUrl} target="_blank" rel="noopener">Order on Amazon</a>
+      </section>
+    </aside>
+  </div>
+</Base>
+
+<style>
+  .post { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(2rem, 4vw, 3.5rem); padding-block: calc(var(--header-h) * 0 + 2.5rem) var(--section); align-items: start; }
+  .main { min-width: 0; max-width: var(--max-read); }
+  .crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 0.875rem; color: var(--text-3); }
+  .crumbs li + li::before { content: '/'; margin-right: 0.4rem; color: var(--border-strong); }
+  .crumbs [aria-current] { color: var(--text); }
+  @media (hover: hover) and (pointer: fine) { .crumbs a:hover { color: var(--gold-hover); } }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; align-items: center; }
+  .tag-chip { padding: 0.15rem 0.55rem; border: 1px solid var(--border-strong); border-radius: 4px; font-size: 0.75rem; font-weight: 600; transition: border-color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .tag-chip:hover { border-color: var(--gold); } }
+  .title { margin-top: 1rem; font-size: clamp(2rem, 1.3rem + 3vw, 3.5rem); line-height: 1.06; }
+  .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.1rem; margin-top: 1.1rem; font-size: 0.875rem; color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .meta-row a { transition: color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .meta-row a:hover { color: var(--gold-hover); } }
+  .by { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--text); font-weight: 600; }
+  .av img { width: 28px; height: 28px; }
+  .media { margin-top: 1.75rem; }
+  .media :global(.media) { border-radius: var(--radius); border: 1px solid var(--border); }
+  .chapters { margin-top: 1.25rem; padding: 1rem 1.25rem; }
+  .mini-h { font-family: var(--font-body); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+  .chapters ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.4rem 1.5rem; margin-top: 0.75rem; font-size: 0.9375rem; }
+  .ts { color: var(--gold); font-variant-numeric: tabular-nums; margin-right: 0.35rem; }
+  .living { display: flex; gap: 0.5rem; align-items: center; margin-top: 1.5rem; font-size: 0.875rem; color: var(--text-2); }
+  .living :global(svg) { color: var(--gold); }
+
+  .body { margin-top: 2rem; }
+  .body :global(h2) { font-size: var(--step-2); margin-top: 2.2em; }
+  .body :global(h3) { margin-top: 1.8em; }
+  .body :global(a) { color: var(--gold); text-decoration: underline; text-underline-offset: 0.2em; }
+  .body :global(blockquote) { margin: 2em 0; padding: 1.4rem 1.5rem; border-radius: var(--radius); background: var(--gold-panel); border: 1px solid var(--gold-panel-border); }
+  .body :global(blockquote p:first-child) { font-family: var(--font-display); font-size: var(--step-1); line-height: 1.5; }
+  .body :global(blockquote p + p) { margin-top: 0.6rem; font-size: 0.875rem; color: var(--text-3); }
+  .body :global(img) { border-radius: var(--radius); }
+
+  .mfy { margin-top: 2.5rem; padding: 1.4rem 1.5rem; border-radius: var(--radius); border: 1px solid var(--gold); background: radial-gradient(120% 120% at 0% 0%, rgb(217 168 78 / 0.12), transparent 60%), var(--surface); }
+  .mfy p { margin-top: 0.6rem; font-size: var(--step-read); line-height: 1.6; }
+  .sources { margin-top: 2rem; }
+  .sources ul { margin-top: 0.6rem; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
+  .pc { margin-top: 2rem; }
+  .changelog { margin-top: 2rem; }
+  .changelog ol { margin-top: 0.75rem; display: grid; gap: 0.5rem; }
+  .changelog li { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; font-size: 0.9375rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+  .changelog time { color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .main > :global(.share) { margin-top: 2.5rem; }
+
+  .side { position: sticky; top: calc(var(--header-h) + 1.25rem); display: grid; gap: 1rem; }
+  .box { padding: 1.25rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); display: grid; gap: 1rem; }
+  .box-gold { background: var(--gold-panel); border-color: var(--gold-panel-border); }
+  .rel { display: grid; gap: 1.1rem; }
+  .rel a { display: grid; gap: 0.45rem; justify-items: start; }
+  .rel-img { width: 100%; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border); }
+  .rel-img :global(img) { transition: transform 600ms var(--ease-out); }
+  .rel-t { font-weight: 600; line-height: 1.35; transition: color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .rel a:hover .rel-t { color: var(--gold-hover); } .rel a:hover .rel-img :global(img) { transform: scale(1.05); } }
+  .book { justify-items: start; }
+  .book-c { width: 120px; }
+  .book-c :global(.media) { border-radius: 3px 6px 6px 3px; border: 1px dashed var(--border-strong); }
+  .book-t { font-size: 1.25rem; }
+  .book-p { font-size: 0.875rem; color: var(--text-2); margin-top: -0.5rem; }
+
+  @media (max-width: 1023px) {
+    .post { grid-template-columns: 1fr; }
+    .side { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  }
+  @media (max-width: 640px) { .changelog li { grid-template-columns: 1fr; gap: 0.2rem; } }
+</style>
