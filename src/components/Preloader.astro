@@ -1,0 +1,56 @@
+---
+/* Opening sequence: the eye opens, a gold line draws across, the curtain lifts.
+   Once per browser session, ~1.5s, skippable (click / any key). Skipped entirely for reduced motion. */
+---
+<div class="pre" data-pre aria-hidden="true">
+  <svg class="eye" viewBox="0 0 40 40">
+    <circle class="ring" cx="20" cy="20" r="18.75" pathLength="1" />
+    <path class="lid" d="M9 20c3-4.6 6.8-7 11-7s8 2.4 11 7c-3 4.6-6.8 7-11 7s-8-2.4-11-7z" pathLength="1" />
+    <circle class="iris" cx="20" cy="20" r="3.4" pathLength="1" />
+    <circle class="pupil" cx="20" cy="20" r="1.1" />
+  </svg>
+  <span class="line"></span>
+  <span class="word">Watch</span>
+</div>
+<script is:inline>
+  (function () {
+    var seen = false;
+    try { seen = sessionStorage.getItem('trw-intro') === '1'; } catch (e) {}
+    if (location.search.indexOf('nointro') > -1) seen = true;
+    if (seen || matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('no-intro');
+    else { try { sessionStorage.setItem('trw-intro', '1'); } catch (e) {} }
+  })();
+</script>
+
+<style>
+  .pre {
+    position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; align-content: center; gap: 1.4rem;
+    background: #07090c; color: var(--gold);
+    animation: lift 700ms var(--ease-in-out) 1500ms both;
+  }
+  :global(.no-intro) .pre { display: none; }
+  .eye { width: 76px; height: 76px; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linejoin: round; }
+  .ring, .lid, .iris { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .ring { animation: draw 800ms var(--ease-out) 100ms forwards; }
+  .lid { animation: draw 700ms var(--ease-out) 450ms forwards; }
+  .iris { animation: draw 500ms var(--ease-out) 800ms forwards; }
+  .pupil { fill: currentColor; transform-origin: 20px 20px; transform: scale(0); animation: pop 400ms var(--ease-out) 1050ms forwards; }
+  .line { width: min(60vw, 420px); height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); transform: scaleX(0); animation: grow 900ms var(--ease-out) 400ms forwards; }
+  .word { font-family: var(--font-display); font-size: 0.8rem; letter-spacing: 0.6em; text-transform: uppercase; color: var(--text-2); opacity: 0; animation: fadein 600ms ease 800ms forwards; padding-left: 0.6em; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pop { to { transform: scale(1); } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes fadein { to { opacity: 1; } }
+  @keyframes lift { to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
+  .pre { clip-path: inset(0 0 0 0); }
+</style>
+
+<script>
+  const pre = document.querySelector<HTMLElement>('[data-pre]');
+  if (pre && !document.documentElement.classList.contains('no-intro')) {
+    const skip = () => { pre.style.animation = 'lift 400ms cubic-bezier(.77,0,.175,1) both'; };
+    addEventListener('keydown', skip, { once: true });
+    pre.addEventListener('click', skip, { once: true });
+    pre.addEventListener('animationend', (e) => { if (e.animationName.includes('lift')) pre.remove(); });
+  }
+</script>

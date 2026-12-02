@@ -67,13 +67,17 @@ const links = [
 <style>
   .site-header {
     position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(180deg, rgb(7 9 12 / 0.7), transparent);
+    border-bottom: 1px solid transparent;
+    transition: border-color 300ms ease, background-color 300ms ease, backdrop-filter 300ms ease;
+  }
+  .site-header[data-scrolled] {
     background: rgb(11 14 19 / 0.86);
     backdrop-filter: saturate(140%) blur(12px);
     -webkit-backdrop-filter: saturate(140%) blur(12px);
-    border-bottom: 1px solid transparent;
-    transition: border-color 200ms ease;
+    border-bottom-color: var(--border);
   }
-  .site-header[data-scrolled] { border-bottom-color: var(--border); }
+  .site-header:has([data-drawer-trigger][aria-expanded='true']) { background: var(--bg); }
   .bar { height: var(--header-h); display: flex; align-items: center; gap: 1.5rem; }
   .nav { margin-left: auto; }
   .nav-list { display: flex; align-items: center; gap: 0.25rem; }

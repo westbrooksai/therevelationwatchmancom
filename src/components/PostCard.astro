@@ -8,7 +8,8 @@ const d = post.data;
 const topicName = topics.get(primaryTopic(post))?.data.name;
 const mediaLabel = { video: 'Video thumbnail', article: 'Article image', news: 'News image', 'case-file': 'Case file image' }[d.type];
 const ytId = d.youtube?.match(/(?:youtu\.be\/|v=|embed\/|live\/)([\w-]{11})/)?.[1];
-const thumb = d.image ?? (ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : undefined);
+// Own image → YouTube thumbnail → the topic's poster art (so no card is ever an empty box).
+const thumb = d.image ?? (ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : topics.get(primaryTopic(post))?.data.image);
 ---
 <article class:list={['card', `card--${layout}`]} data-type={d.type} data-reveal style={`--i:${i % 3}`}>
   <div class="thumb">

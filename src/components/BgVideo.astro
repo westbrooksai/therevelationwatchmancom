@@ -1,0 +1,61 @@
+---
+/**
+ * Full-bleed background film loop. Muted, inline, decorative (aria-hidden).
+ * - Plays only while on screen (saves battery and data); paused otherwise.
+ * - Reduced motion or Save-Data: shows the still poster only.
+ * - `eager` for the hero; everything else loads when it nears the viewport.
+ */
+interface Props { src: string; poster: string; eager?: boolean; class?: string; dim?: number }
+const { src, poster, eager = false, class: cls, dim = 0.55 } = Astro.props;
+---
+<div class:list={['bgv', cls]} aria-hidden="true" style={`--dim:${dim}`}>
+  <video
+    data-bgv
+    data-src={src}
+    poster={poster}
+    muted
+    loop
+    playsinline
+    disablepictureinpicture
+    preload="none"
+    data-eager={eager ? '' : undefined}
+  ></video>
+  <div class="shade"></div>
+</div>
+
+<style>
+  .bgv { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: var(--bg); }
+  video { width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); }
+  .shade {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 90% at 50% 40%, transparent 30%, rgb(5 7 10 / 0.75) 100%),
+      linear-gradient(180deg, rgb(11 14 19 / calc(var(--dim) * 0.6)) 0%, rgb(11 14 19 / var(--dim)) 60%, var(--bg) 100%);
+  }
+</style>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saveData = (navigator as any).connection?.saveData === true;
+  const vids = document.querySelectorAll<HTMLVideoElement>('[data-bgv]');
+
+  const load = (v: HTMLVideoElement) => {
+    if (v.src) return;
+    v.src = v.dataset.src!;
+    v.preload = 'auto';
+  };
+
+  if (!reduce && !saveData) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        const v = e.target as HTMLVideoElement;
+        if (e.isIntersecting) { load(v); v.play().catch(() => {}); }
+        else v.pause();
+      }
+    }, { rootMargin: '200px 0px' });
+    vids.forEach((v) => {
+      if (v.hasAttribute('data-eager')) load(v);
+      io.observe(v);
+    });
+  }
+</script>
