@@ -1,0 +1,166 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageBanner from '../../components/PageBanner.astro';
+import Timeline from '../../components/Timeline.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Icon from '../../components/Icon.astro';
+import { getProphecies, getStatusCounts, getTopicMap, prophecyUrl, STATUS_META } from '../../lib/content';
+
+const prophecies = (await getProphecies()).sort((a, b) => {
+  const order = { fulfilled: 0, 'in-progress': 1, pending: 2 } as const;
+  return order[a.data.status] - order[b.data.status] || (a.data.timeline ?? 99) - (b.data.timeline ?? 99);
+});
+const counts = await getStatusCounts();
+const topicMap = await getTopicMap();
+const topicsUsed = [...new Set(prophecies.map((p) => p.data.topic.id))].map((id) => topicMap.get(id)!).filter(Boolean);
+const latest = prophecies.reduce((m, p) => (p.data.updated > m ? p.data.updated : m), new Date(0));
+const anySample = prophecies.some((p) => p.data.sample);
+const statuses = [
+  { key: 'fulfilled', label: 'Fulfilled' },
+  { key: 'in-progress', label: 'In Progress' },
+  { key: 'pending', label: 'Pending' },
+] as const;
+---
+<Base title="Bible Prophecy Tracker" description="Every prophecy The Revelation Watchman watches, with its Scripture, its status and the evidence behind it. Updated as events unfold.">
+  <PageBanner
+    title="Bible Prophecy Tracker"
+    eyebrow="Interactive tool"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Prophecy Tracker' }]}
+    intro={`Every prophecy we watch, with its Scripture, its status, and the evidence behind it. Updated as events unfold. Last updated ${anySample ? '[DATE]' : latest.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}.`}
+    video={{ src: '/media/stars.mp4', poster: '/media/stars.jpg' }}
+  >
+    <ul role="list" class="stats" data-after-title>
+      {statuses.map((s) => (
+        <li style={`--c:${STATUS_META[s.key].token}`}>
+          <span class="num" data-count={counts[s.key]}>{counts[s.key]}</span>
+          <span class="lbl"><StatusBadge status={s.key} variant="dot" /></span>
+        </li>
+      ))}
+    </ul>
+  </PageBanner>
+
+  <section class="container section-sm" aria-labelledby="tl-title">
+    <h2 id="tl-title" class="h2" data-split>The Prophetic Timeline</h2>
+    <div class="tl-panel panel"><Timeline /></div>
+  </section>
+
+  <section class="container section-sm table-wrap" aria-labelledby="all-title" data-tracker>
+    <div class="tools">
+      <h2 id="all-title" class="h2" data-split>All Prophecies</h2>
+      <div class="field search">
+        <label for="q">Search by keyword or verse</label>
+        <input id="q" class="input" type="search" placeholder="e.g. Daniel 9 or temple" autocomplete="off" data-q />
+      </div>
+    </div>
+    <div class="filters">
+      <div class="chips" role="group" aria-label="Filter by status">
+        <button class="chip" aria-pressed="true" data-status="all">All · {prophecies.length}</button>
+        {statuses.map((s) => <button class="chip" aria-pressed="false" data-status={s.key}>{s.label} · {counts[s.key]}</button>)}
+      </div>
+      <div class="field topic">
+        <label for="topic-f" class="visually-hidden">Filter by topic</label>
+        <select id="topic-f" class="input" data-topic>
+          <option value="all">All topics</option>
+          {topicsUsed.map((t) => <option value={t.id}>{t.data.name}</option>)}
+        </select>
+      </div>
+    </div>
+
+    <div class="table panel" role="table" aria-label="Prophecies" aria-describedby="result-count">
+      <div class="tr th" role="row">
+        <span role="columnheader">Prophecy</span><span role="columnheader">Scripture</span><span role="columnheader">Topic</span>
+        <span role="columnheader">Status</span><span role="columnheader">Date</span><span role="columnheader"><span class="visually-hidden">Details</span></span>
+      </div>
+      {prophecies.map((p, i) => (
+        <a class="tr row" role="row" href={prophecyUrl(p.id)}
+           data-status={p.data.status} data-topic={p.data.topic.id}
+           data-text={`${p.data.title} ${p.data.scripture} ${p.data.short} ${topicMap.get(p.data.topic.id)?.data.name ?? ''}`.toLowerCase()}
+           style={`view-transition-name: tr-${i}`}>
+          <span role="cell" class="c-name">{p.data.title}</span>
+          <span role="cell" class="c-ref">{p.data.scripture}</span>
+          <span role="cell" class="c-topic">{topicMap.get(p.data.topic.id)?.data.name}</span>
+          <span role="cell"><StatusBadge status={p.data.status} /></span>
+          <span role="cell" class="c-date">{p.data.date ?? (p.data.status === 'pending' ? '—' : '[DATE]')}</span>
+          <span role="cell" class="c-go">Evidence <Icon name="arrow" size={14} /></span>
+        </a>
+      ))}
+      <p class="none" data-none hidden>No prophecies match. Try a different word or verse, or clear the filters.</p>
+    </div>
+    <p id="result-count" class="meta count" aria-live="polite" data-count-label></p>
+    {anySample && <p class="meta">Sample entries for layout only. Replace with your own list, statuses and dates.</p>}
+  </section>
+</Base>
+
+<style>
+  .stats { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+  .stats li { display: grid; gap: 0.35rem; min-width: 130px; padding: 1rem 1.1rem; border-radius: var(--radius); background: rgb(11 14 19 / 0.6); border: 1px solid var(--border); backdrop-filter: blur(8px); }
+  .num { font-family: var(--font-display); font-size: var(--step-3); font-weight: 600; line-height: 1; color: var(--c); font-variant-numeric: tabular-nums; }
+  .section-sm { padding-top: clamp(3rem, 6vw, 4.5rem); }
+  .table-wrap { padding-bottom: var(--section); }
+  .h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
+  .tl-panel { margin-top: 1.5rem; padding: clamp(1.25rem, 3vw, 2rem); }
+
+  .tools { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2rem; }
+  .search { width: min(100%, 320px); }
+  .filters { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.25rem; }
+  .topic select { min-width: 200px; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23B9B3A7' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.85rem center; padding-right: 2.25rem; }
+
+  .table { margin-top: 1.25rem; overflow: hidden; }
+  .tr { display: grid; grid-template-columns: 2fr 1.2fr 1.3fr 1.1fr 0.7fr 0.9fr; gap: 1rem; align-items: center; padding: 1rem 1.25rem; border-bottom: 1px solid var(--border); }
+  .th { padding-block: 0.8rem; background: var(--surface-raised); font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); }
+  .row { transition: background-color 200ms ease; }
+  .row:last-of-type { border-bottom: 0; }
+  .row[hidden] { display: none; }
+  .c-name { font-weight: 600; }
+  .c-ref { font-family: var(--font-display); font-size: 0.95rem; }
+  .c-topic { color: var(--text-2); font-size: 0.9375rem; }
+  .c-date { color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .c-go { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--gold); font-weight: 600; font-size: 0.875rem; justify-self: end; transition: gap 200ms var(--ease-out); }
+  @media (hover: hover) and (pointer: fine) { .row:hover { background: var(--surface-raised); } .row:hover .c-go { gap: 0.55rem; } }
+  .none { padding: 1.5rem 1.25rem; color: var(--text-2); }
+  .count { margin-top: 0.75rem; }
+  ::view-transition-group(*) { animation-duration: 260ms; animation-timing-function: var(--ease-out); }
+
+  @media (max-width: 900px) {
+    .th { display: none; }
+    .tr { grid-template-columns: 1fr auto; grid-template-areas: 'name status' 'ref date' 'topic go'; gap: 0.35rem 1rem; }
+    .c-name { grid-area: name; } .c-ref { grid-area: ref; } .c-topic { grid-area: topic; }
+    .tr > :nth-child(4) { grid-area: status; justify-self: end; } .c-date { grid-area: date; justify-self: end; } .c-go { grid-area: go; }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-tracker]')!;
+  const rows = [...root.querySelectorAll<HTMLAnchorElement>('.row')];
+  const chips = [...root.querySelectorAll<HTMLButtonElement>('[data-status]')].filter((b) => b.tagName === 'BUTTON');
+  const q = root.querySelector<HTMLInputElement>('[data-q]')!;
+  const topic = root.querySelector<HTMLSelectElement>('[data-topic]')!;
+  const none = root.querySelector<HTMLElement>('[data-none]')!;
+  const label = root.querySelector<HTMLElement>('[data-count-label]')!;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const params = new URLSearchParams(location.search);
+  let status = ['fulfilled', 'in-progress', 'pending'].includes(params.get('status') ?? '') ? params.get('status')! : 'all';
+
+  function apply() {
+    const term = q.value.trim().toLowerCase();
+    let n = 0;
+    rows.forEach((r) => {
+      const ok = (status === 'all' || r.dataset.status === status)
+        && (topic.value === 'all' || r.dataset.topic === topic.value)
+        && (!term || r.dataset.text!.includes(term));
+      r.hidden = !ok;
+      if (ok) n++;
+    });
+    none.hidden = n > 0;
+    label.textContent = `Showing ${n} of ${rows.length} prophecies`;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.status === status)));
+    const url = new URL(location.href);
+    status === 'all' ? url.searchParams.delete('status') : url.searchParams.set('status', status);
+    history.replaceState(null, '', url);
+  }
+  const vt = (fn: () => void) => (!reduce && 'startViewTransition' in document ? (document as any).startViewTransition(fn) : fn());
+  chips.forEach((c) => c.addEventListener('click', () => { status = c.dataset.status!; vt(apply); }));
+  topic.addEventListener('change', () => vt(apply));
+  q.addEventListener('input', apply);
+  apply();
+</script>

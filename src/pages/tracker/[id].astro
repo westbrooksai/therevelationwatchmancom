@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import ScriptureQuote from '../../components/ScriptureQuote.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import PostCard from '../../components/PostCard.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import Icon from '../../components/Icon.astro';
+import { getProphecies, getPosts, getTopicMap, topicUrl, prophecyUrl, displayDate, STATUS_META, type Prophecy } from '../../lib/content';
+
+export async function getStaticPaths() {
+  return (await getProphecies()).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+interface Props { p: Prophecy }
+const { p } = Astro.props;
+const d = p.data;
+const topicMap = await getTopicMap();
+const topic = topicMap.get(d.topic.id)!;
+const linked = await getPosts((post) => post.data.prophecies.some((r) => r.id === p.id));
+const m = STATUS_META[d.status];
+const all = (await getProphecies()).sort((a, b) => (a.data.timeline ?? 50) - (b.data.timeline ?? 50));
+const idx = all.findIndex((x) => x.id === p.id);
+const prev = all[idx - 1], next = all[idx + 1];
+---
+<Base title={`${d.title} (${d.scripture})`} description={`${d.scripture}: ${d.title}. Status: ${m.label}. The Scripture, the evidence and related teaching in the Bible Prophecy Tracker.`} image={topic.data.image} noindex={d.sample}>
+  <article class="container-read entry" style={`--c:${m.token}`}>
+    <nav aria-label="Breadcrumb" class="crumbs">
+      <ol role="list"><li><a href="/">Home</a></li><li><a href="/tracker">Prophecy Tracker</a></li><li><span aria-current="page">{d.scripture}</span></li></ol>
+    </nav>
+
+    <p class="top"><StatusBadge status={d.status} />{topic.data.inNav
+      ? <a class="tag-chip" href={topicUrl(topic.id)}>{topic.data.name}</a>
+      : <span class="tag-chip">{topic.data.name}</span>}</p>
+    <h1 class="title"><span data-split="load">{d.title}</span></h1>
+    <dl class="facts" data-after-title>
+      <div><dt>Scripture</dt><dd>{d.scripture}</dd></div>
+      <div><dt>Status</dt><dd class="st">{m.label}</dd></div>
+      <div><dt>{d.status === 'fulfilled' ? 'Fulfilled' : 'Date'}</dt><dd>{d.date ?? (d.status === 'pending' ? 'Not yet' : '[DATE]')}</dd></div>
+      <div><dt>Last updated</dt><dd>{displayDate(d.updated, d.sample)}</dd></div>
+    </dl>
+
+    {d.scriptureText && <div class="q" data-reveal><ScriptureQuote text={d.scriptureText} reference={d.scripture} /></div>}
+
+    <section class="block" aria-labelledby="sum-title">
+      <h2 id="sum-title" class="h">{d.status === 'pending' ? 'What to watch for' : 'How it is unfolding'}</h2>
+      <p class="prose">{d.summary}</p>
+    </section>
+
+    <section class="block" aria-labelledby="ev-title">
+      <h2 id="ev-title" class="h">Evidence</h2>
+      {d.evidence.length > 0
+        ? <ul class="evidence">{d.evidence.map((e) => <li>{e.url ? <a class="link-gold" href={e.url} target="_blank" rel="noopener">{e.label}</a> : e.label}</li>)}</ul>
+        : <p class="empty">No evidence recorded yet. {d.status === 'pending' ? 'This prophecy is still pending; evidence is added as events unfold.' : 'Evidence is being compiled.'}</p>}
+    </section>
+
+    <section class="block" aria-labelledby="lp-title">
+      <h2 id="lp-title" class="h">Teaching on this prophecy</h2>
+      {linked.length > 0
+        ? <ul role="list" class="linked">{linked.map((post, i) => <li><PostCard post={post} topics={topicMap} layout="row" i={i} /></li>)}</ul>
+        : <p class="empty">No posts linked yet.</p>}
+    </section>
+
+    <aside class="alert panel-gold">
+      <p class="eyebrow"><Icon name="mail" size={16} /> Tracker alerts</p>
+      <p>Get an email when this prophecy’s status or evidence changes.</p>
+      <NewsletterForm source={`tracker:${p.id}`} cta="Get alerts" withName={false} idPrefix="ta" />
+    </aside>
+
+    <nav class="pager" aria-label="More prophecies">
+      {prev ? <a href={prophecyUrl(prev.id)}><span class="meta">Previous</span><span>{prev.data.title}</span></a> : <span></span>}
+      {next && <a class="nx" href={prophecyUrl(next.id)}><span class="meta">Next</span><span>{next.data.title}</span></a>}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .entry { padding-block: 2.5rem var(--section); }
+  .crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 0.875rem; color: var(--text-3); }
+  .crumbs li + li::before { content: '/'; margin-right: 0.4rem; color: var(--border-strong); }
+  .crumbs [aria-current] { color: var(--text); }
+  .top { display: flex; gap: 0.6rem; align-items: center; margin-top: 1.5rem; }
+  .tag-chip { padding: 0.15rem 0.55rem; border: 1px solid var(--border-strong); border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+  .title { margin-top: 1rem; font-size: clamp(2rem, 1.3rem + 3vw, 3.25rem); }
+  .facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 0.75rem 2.5rem; margin-top: 1.5rem; padding-block: 1rem; border-block: 1px solid var(--border); }
+  dt { font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); }
+  dd { margin: 0.2rem 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .st { color: var(--c); }
+  .q { margin-top: 2rem; }
+  .block { margin-top: 2.5rem; }
+  .h { font-size: var(--step-2); margin-bottom: 0.9rem; }
+  .evidence { padding-left: 1.1rem; display: grid; gap: 0.5rem; }
+  .empty { padding: 1rem 1.25rem; border: 1px dashed var(--border-strong); border-radius: var(--radius); color: var(--text-2); }
+  .linked { display: grid; gap: 0.75rem; }
+  .alert { margin-top: 3rem; padding: 1.4rem; display: grid; gap: 0.75rem; }
+  .alert .eyebrow { gap: 0.4rem; }
+  .pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+  .pager a { display: grid; gap: 0.2rem; max-width: 45%; font-weight: 600; transition: color 200ms ease; }
+  .pager .nx { text-align: right; margin-left: auto; }
+  @media (hover: hover) and (pointer: fine) { .pager a:hover { color: var(--gold-hover); } }
+  @media (max-width: 640px) { .facts { grid-template-columns: repeat(2, auto); } }
+</style>
