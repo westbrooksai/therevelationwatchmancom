@@ -85,6 +85,17 @@ Clean URLs: `/antichrist`, `/news/<slug>`, `/videos/<slug>`, `/tracker/daniel-9-
 - Motion follows Emil Kowalski's rules (`.claude/skills/emil-design-eng`): ease-out curves, UI under 300ms, press scale on buttons, hover effects only on hover-capable devices, everything reduced under `prefers-reduced-motion`.
 - Design quality passes use [impeccable](https://github.com/pbakaus/impeccable) (`.claude/skills/impeccable`).
 
+## Media
+
+- `public/media/*.mp4` are silent background film loops (with a `.jpg` poster each). They play only while on screen, never for reduced-motion or Save-Data visitors. Keep each under ~1.5 MB: 1280–1600px wide, H.264, CRF 27, no audio.
+- `public/media/posters/*.webp` are topic poster artworks (900px wide). A topic's poster is set by its `image` field in `topics.json`; posts without their own image borrow their topic's poster.
+- Generated with Higgsfield (Seedance 2.5 video, GPT Image 2.6 stills). The book cover and portrait are still placeholders: add real files and pass them as `src`.
+
+## Review switches
+
+- `/?nointro`: skip the opening sequence.
+- `/?static`: no intro, no motion (everything visible). Use it for screenshots and QA.
+
 ## Deploy (Cloudflare Pages)
 
 Connect this repo in Cloudflare Pages → build command `npm run build`, output `dist`, add the env variables, then point the domain at it.
