@@ -1,0 +1,16 @@
+# Old site URLs -> new clean URLs (Cloudflare Pages)
+/home                     /                     301
+/the-false-prophet        /false-prophet        301
+/the-antichrist           /antichrist           301
+/the-book-of-revelation   /book-of-revelation   301
+/the-book-of-enoch        /book-of-enoch        301
+/ufo-nephilim-hybrids     /nephilim-hybrids     301
+/fulfilled-prophecies     /tracker?status=fulfilled 301
+/unfulfilled-prophecies   /tracker?status=pending   301
+/watchman-tracker         /tracker              301
+/watchman-store           /resources            301
+/books                    /resources/the-falling-away 301
+/watchman-blog            /news                 301
+/the-son-of-enoch-series  /resources            301
+/about-me                 /about                301
+/testimonials             /about                301
