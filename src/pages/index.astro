@@ -1,0 +1,348 @@
+---
+import Base from '../layouts/Base.astro';
+import YouTube from '../components/YouTube.astro';
+import PostCard from '../components/PostCard.astro';
+import MediaPlaceholder from '../components/MediaPlaceholder.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import Starfield from '../components/Starfield.astro';
+import Icon from '../components/Icon.astro';
+import { getPosts, getNavTopics, getTopicMap, getStatusCounts, postUrl, topicUrl, SITE } from '../lib/content';
+
+const posts = await getPosts((p) => p.data.type !== 'case-file');
+const hero = posts.find((p) => p.data.type === 'video' && p.data.featured) ?? posts.find((p) => p.data.type === 'video');
+const feed = posts.filter((p) => p !== hero);
+const topicMap = await getTopicMap();
+const navTopics = await getNavTopics();
+const counts = await getStatusCounts();
+const PAGE = 6;
+
+const tiles = [
+  ...navTopics.map((t) => ({ name: t.data.name, sub: t.data.short, href: topicUrl(t.id) })),
+  { name: 'Prophecy Tracker', sub: 'Fulfilled & unfulfilled prophecy', href: '/tracker' },
+  { name: 'News', sub: 'Current events through Scripture', href: '/news' },
+];
+const stats = [
+  { key: 'fulfilled', label: 'Fulfilled', color: 'var(--fulfilled)' },
+  { key: 'in-progress', label: 'In Progress', color: 'var(--progress)' },
+  { key: 'pending', label: 'Pending', color: 'var(--pending)' },
+] as const;
+---
+<Base>
+  <!-- Hero: the latest broadcast -->
+  <section class="hero" aria-labelledby="hero-title">
+    <Starfield />
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-in" style="--d:0"><span class="live-dot" aria-hidden="true"></span>Latest broadcast</p>
+        <h1 id="hero-title" class="hero-in" style="--d:1">{hero ? hero.data.title : '[Latest Video Title Goes Here]'}</h1>
+        <p class="lede hero-in" style="--d:2">{hero?.data.summary}</p>
+        <div class="actions hero-in" style="--d:3">
+          <a class="btn btn-gold" href={hero ? postUrl(hero) : '/news'}><Icon name="play" size={16} /> Watch now</a>
+          <a class="btn" href="/news?type=video">All videos</a>
+        </div>
+        <p class="verse hero-in" style="--d:4">“{SITE.verse.text}” — {SITE.verse.ref}</p>
+      </div>
+      <div class="hero-media hero-in" style="--d:2">
+        <YouTube url={hero?.data.youtube} title={hero?.data.title ?? 'Latest broadcast'} eager />
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest updates feed -->
+  <section class="section" aria-labelledby="feed-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Latest updates</p>
+          <h2 id="feed-title">News, Videos &amp; Teachings</h2>
+        </div>
+        <div class="chips" role="group" aria-label="Filter updates" data-filter>
+          <button class="chip" aria-pressed="true" data-value="all">All</button>
+          <button class="chip" aria-pressed="false" data-value="video">Videos</button>
+          <button class="chip" aria-pressed="false" data-value="article">Articles</button>
+          <button class="chip" aria-pressed="false" data-value="news">News</button>
+        </div>
+      </div>
+      <ul role="list" class="feed" data-feed data-page={PAGE}>
+        {feed.map((p, i) => <li data-type={p.data.type}><PostCard post={p} topics={topicMap} i={i} /></li>)}
+      </ul>
+      <p class="feed-empty" data-empty hidden>Nothing here yet. New posts appear as soon as they’re published.</p>
+      <div class="more"><button class="btn" data-more hidden>Load more updates</button></div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="section section--tight" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow">Explore prophecy</p>
+          <h2 id="topics-title">Watchman Topics</h2>
+        </div>
+      </div>
+      <ul role="list" class="tiles">
+        {tiles.map((t, i) => (
+          <li data-reveal style={`--i:${i % 4}`}>
+            <a class="tile" href={t.href}>
+              <MediaPlaceholder type="image" ratio="auto" label="Image placeholder" class="tile-bg" />
+              <span class="tile-text">
+                <span class="tile-name">{t.name}</span>
+                <span class="tile-sub">{t.sub}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Tracker teaser -->
+  <section class="section section--tight" aria-labelledby="tracker-title">
+    <div class="container">
+      <div class="tracker panel-gold" data-reveal>
+        <div class="tracker-copy">
+          <p class="eyebrow">Bible Prophecy Tracker</p>
+          <h2 id="tracker-title">Where are we on the prophetic timeline?</h2>
+          <p>Every prophecy, its Scripture, its status, and the evidence, all in one place and updated as events unfold.</p>
+          <a class="btn btn-gold" href="/tracker">Open the Tracker <Icon name="arrow" size={16} /></a>
+        </div>
+        <ul role="list" class="stats">
+          {stats.map((s) => (
+            <li style={`--c:${s.color}`}>
+              <a href={`/tracker?status=${s.key}`}>
+                <span class="num" data-count={counts[s.key]}>{counts[s.key]}</span>
+                <span class="lbl">{s.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book -->
+  <section class="section" aria-labelledby="book-title">
+    <div class="container book" data-reveal>
+      <div class="book-cover">
+        <MediaPlaceholder type="cover" label="Book cover placeholder 2:3" />
+      </div>
+      <div class="book-copy">
+        <p class="eyebrow">The book</p>
+        <h2 id="book-title">The Falling Away</h2>
+        <p class="lede">[Two-sentence hook for the book. What question it answers and why it matters now.]</p>
+        <ul class="learn">
+          <li>[What the reader will learn: point one]</li>
+          <li>[What the reader will learn: point two]</li>
+          <li>[What the reader will learn: point three]</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-gold" href={SITE.bookUrl} target="_blank" rel="noopener">Order on Amazon</a>
+          <a class="btn" href="/resources/the-falling-away#sample">Read a free chapter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Go deeper -->
+  <section class="section section--flush" aria-label="Go deeper">
+    <div class="container">
+      <ul role="list" class="deeper">
+        <li class="panel" data-reveal style="--i:0">
+          <p class="eyebrow">Free downloads</p>
+          <h3>Study guides &amp; prophecy charts (PDF)</h3>
+          <p>[Name of lead PDF, e.g. a Revelation timeline chart.] Free when you join the newsletter.</p>
+          <a class="link-gold" href="/resources#downloads">Get the free PDF →</a>
+        </li>
+        <li class="panel" data-reveal style="--i:1">
+          <p class="eyebrow">Interactive</p>
+          <h3>Prophecy timeline &amp; study tools</h3>
+          <p>Explore Daniel’s 70 Weeks, the seals, trumpets and bowls, and the full Tracker timeline.</p>
+          <a class="link-gold" href="/resources#tools">Explore the tools →</a>
+        </li>
+        <li class="panel" data-reveal style="--i:2">
+          <p class="eyebrow">Community</p>
+          <h3>Join the discussion</h3>
+          <p>Comment on any teaching and talk prophecy with fellow watchmen.</p>
+          <a class="link-gold" href="/community">Visit the community →</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About strip -->
+  <section class="about" aria-labelledby="about-title">
+    <div class="container about-grid" data-reveal>
+      <div class="portrait"><MediaPlaceholder type="portrait" label="Portrait" /></div>
+      <div>
+        <p class="eyebrow">About the Watchman</p>
+        <h2 id="about-title">West “Watchman” Brooks</h2>
+        <p class="about-text">[Two to three sentences: who you are, why you watch, and your approach to Scripture.] Author of <em>The Falling Away</em> and creator of <em>The Son of Enoch</em> film series.</p>
+        <p class="about-links">
+          <a class="link-gold" href="/about">Read my story →</a>
+          <a class="link-gold" href="/about#faith">Statement of faith</a>
+          <a class="link-gold" href={SITE.donateUrl}>Support the ministry</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section signup" id="subscribe" aria-labelledby="signup-title">
+    <div class="container-read signup-inner" data-reveal>
+      <h2 id="signup-title">Stay watchful</h2>
+      <p class="signup-lede">New videos, prophecy updates and tracker changes, sent straight to your inbox.</p>
+      <NewsletterForm source="home" />
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* ---------- Hero ---------- */
+  .hero { position: relative; isolation: isolate; overflow: hidden; border-bottom: 1px solid var(--border);
+    background: radial-gradient(90% 120% at 80% -10%, rgb(217 168 78 / 0.07), transparent 55%), linear-gradient(180deg, #0f131a, var(--bg)); }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 4vw, 4rem); align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem); }
+  .hero h1 { margin-top: 1rem; font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem); }
+  .hero .lede { margin-top: 1.1rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+  .verse { margin-top: 1.75rem; font-family: var(--font-display); font-size: 0.875rem; color: var(--text-3); letter-spacing: 0.02em; }
+  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 0 rgb(224 100 90 / 0.5); animation: pulse 2.4s var(--ease-out) infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(224 100 90 / 0.45); } 70%, 100% { box-shadow: 0 0 0 8px rgb(224 100 90 / 0); } }
+
+  /* page-load: fade-and-rise, staggered, once */
+  .hero-in { animation: rise 700ms var(--ease-out) both; animation-delay: calc(var(--d) * 80ms + 60ms); }
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+  /* ---------- Feed ---------- */
+  .section--tight { padding-top: 0; }
+  .section--flush { padding-top: 0; }
+  .feed { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .feed > li { display: grid; view-transition-class: card; }
+  .feed > li[hidden] { display: none; }
+  .feed-empty { padding: 2rem 0; color: var(--text-2); }
+  .more { display: flex; justify-content: center; margin-top: 2rem; }
+
+  /* ---------- Topic tiles ---------- */
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  .tile { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: 150px; height: 100%;
+    border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+    transition: border-color 200ms ease, transform 240ms var(--ease-out); }
+  .tile :global(.tile-bg) { position: absolute; inset: 0; z-index: -1; height: 100%; }
+  .tile :global(.tile-bg .ph-label) { top: 0.85rem; bottom: auto; left: 1rem; text-align: left; }
+  .tile::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 30%, rgb(11 14 19 / 0.85)); }
+  .tile-text { display: grid; gap: 0.2rem; padding: 1rem; }
+  .tile-name { font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; letter-spacing: 0.02em; transition: color 200ms ease; }
+  .tile-sub { font-size: 0.8125rem; color: var(--text-2); }
+  .tile:active { transform: scale(0.985); }
+  @media (hover: hover) and (pointer: fine) {
+    .tile:hover { border-color: var(--gold-panel-border); transform: translateY(-2px); }
+    .tile:hover .tile-name { color: var(--gold-hover); }
+  }
+
+  /* ---------- Tracker teaser ---------- */
+  .tracker { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; align-items: center; padding: clamp(1.5rem, 3vw, 2.5rem); }
+  .tracker h2 { margin-top: 0.75rem; font-size: var(--step-2); }
+  .tracker-copy > p:not(.eyebrow) { margin-top: 0.75rem; color: var(--text-2); max-width: 46ch; }
+  .tracker-copy .btn { margin-top: 1.25rem; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+  .stats a { display: grid; justify-items: center; gap: 0.35rem; padding: 1.4rem 0.75rem; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); transition: border-color 200ms ease; }
+  .num { font-family: var(--font-display); font-size: var(--step-3); font-weight: 600; line-height: 1; color: var(--c); font-variant-numeric: tabular-nums; }
+  .lbl { font-size: 0.8125rem; color: var(--text-2); }
+  @media (hover: hover) and (pointer: fine) { .stats a:hover { border-color: var(--c); } }
+
+  /* ---------- Book ---------- */
+  .book { display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: clamp(1.75rem, 4vw, 3.5rem); align-items: center; }
+  .book-cover :global(.media) { border-radius: var(--radius-sm); border: 1px dashed var(--border-strong); box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.9); }
+  .book-copy h2 { margin-top: 0.75rem; }
+  .book-copy .lede { margin-top: 1rem; max-width: 52ch; }
+  .learn { margin-top: 1rem; padding-left: 1.1rem; display: grid; gap: 0.35rem; color: var(--text); }
+  .learn li::marker { color: var(--gold); }
+
+  /* ---------- Go deeper ---------- */
+  .deeper { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .deeper .panel { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.5rem; }
+  .deeper h3 { font-family: var(--font-body); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0; line-height: 1.3; }
+  .deeper p:not(.eyebrow) { color: var(--text-2); font-size: 0.9375rem; }
+  .deeper .link-gold { margin-top: auto; padding-top: 0.25rem; }
+
+  /* ---------- About ---------- */
+  .about { margin-top: var(--section); background: var(--surface); border-block: 1px solid var(--border); padding-block: clamp(3rem, 5vw, 4rem); }
+  .about-grid { display: grid; grid-template-columns: 140px 1fr; gap: clamp(1.5rem, 4vw, 2.5rem); align-items: center; }
+  .portrait :global(.media) { border: 1px dashed var(--border-strong); }
+  .about h2 { margin-top: 0.6rem; font-size: var(--step-2); }
+  .about-text { margin-top: 0.75rem; color: var(--text-2); max-width: 70ch; }
+  .about-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1rem; }
+
+  /* ---------- Signup ---------- */
+  .signup-inner { text-align: center; }
+  .signup-lede { margin: 0.75rem auto 1.75rem; color: var(--text-2); max-width: 52ch; }
+  .signup :global(form) { text-align: left; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1023px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-media { order: -1; }
+    .feed { grid-template-columns: repeat(2, 1fr); }
+    .tiles { grid-template-columns: repeat(2, 1fr); }
+    .tracker { grid-template-columns: 1fr; }
+    .deeper { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .feed { grid-template-columns: 1fr; }
+    .tile { min-height: 132px; }
+    .tile :global(.tile-bg .ph-label) { display: none; }
+    .tile-name { font-size: 0.9375rem; }
+    .book { grid-template-columns: 1fr; }
+    .book-cover { width: min(200px, 60%); }
+    .about-grid { grid-template-columns: 1fr; }
+    .portrait { width: 112px; }
+    .stats a { padding: 1rem 0.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-in { animation-name: fade; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    .live-dot { animation: none; }
+  }
+  ::view-transition-group(.card) { animation-duration: 260ms; animation-timing-function: var(--ease-out); }
+</style>
+
+<script>
+  // Feed: type filter + "load more". Without JS every post simply shows.
+  const feed = document.querySelector<HTMLElement>('[data-feed]')!;
+  const items = [...feed.querySelectorAll<HTMLElement>(':scope > li')];
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter] .chip')];
+  const more = document.querySelector<HTMLButtonElement>('[data-more]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const PAGE = Number(feed.dataset.page);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let filter = new URLSearchParams(location.search).get('type') ?? 'all';
+  let shown = PAGE;
+
+  // Each card gets a stable view-transition name so filter changes animate position, not swap.
+  items.forEach((li, i) => (li.style.viewTransitionName = `feed-${i}`));
+  const matches = (li: HTMLElement) =>
+    filter === 'all' || li.dataset.type === filter || (filter === 'article' && li.dataset.type === 'case-file');
+
+  function render(initial = false) {
+    const visible = items.filter(matches);
+    items.forEach((li) => (li.hidden = true));
+    visible.slice(0, shown).forEach((li) => {
+      li.hidden = false;
+      // After a user action, cards appear at once (the view transition carries the motion).
+      if (!initial) li.querySelector('[data-reveal]')?.classList.add('is-in');
+    });
+    more.hidden = visible.length <= shown;
+    empty.hidden = visible.length > 0;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.value === filter)));
+  }
+  const withTransition = (fn: () => void) =>
+    !reduce && 'startViewTransition' in document ? (document as any).startViewTransition(fn) : fn();
+
+  chips.forEach((c) => c.addEventListener('click', () => {
+    if (c.dataset.value === filter) return;
+    filter = c.dataset.value!;
+    shown = PAGE;
+    withTransition(render);
+  }));
+  more.addEventListener('click', () => { shown += PAGE; withTransition(render); });
+  render(true);
+</script>
