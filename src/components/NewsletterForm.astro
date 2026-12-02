@@ -1,0 +1,86 @@
+---
+/**
+ * Email signup. Posts JSON to the email provider's webhook (GoHighLevel/LeadConnector today).
+ * `source` tags where the signup came from (e.g. "home", "topic:antichrist", "pdf:fulfilled-timeline").
+ * Swapping providers = changing PUBLIC_EMAIL_WEBHOOK_URL (and the payload shape in one place below).
+ */
+import { SITE } from '../lib/content';
+interface Props { source: string; cta?: string; withName?: boolean; layout?: 'inline' | 'stack'; idPrefix?: string }
+const { source, cta = 'Subscribe', withName = true, layout = 'inline', idPrefix = 'nl' } = Astro.props;
+const endpoint = SITE.emailWebhook;
+---
+<form class:list={['nl', layout]} data-newsletter data-endpoint={endpoint} data-source={source} novalidate>
+  {withName && (
+    <div class="field">
+      <label for={`${idPrefix}-name`}>First name</label>
+      <input class="input" id={`${idPrefix}-name`} name="firstName" autocomplete="given-name" />
+    </div>
+  )}
+  <div class="field">
+    <label for={`${idPrefix}-email`}>Email</label>
+    <input class="input" id={`${idPrefix}-email`} name="email" type="email" autocomplete="email" required aria-describedby={`${idPrefix}-msg`} />
+  </div>
+  <!-- honeypot: humans never see or fill this -->
+  <div class="hp" aria-hidden="true"><label>Leave empty <input name="company" tabindex="-1" autocomplete="off" /></label></div>
+  <button class="btn btn-gold" type="submit"><span>{cta}</span></button>
+  <p class="msg" id={`${idPrefix}-msg`} role="status" aria-live="polite"></p>
+</form>
+
+<style>
+  .nl { display: grid; gap: 0.75rem; }
+  .inline { grid-template-columns: 1fr 1.4fr auto; align-items: end; }
+  .inline:not(:has(input[name='firstName'])) { grid-template-columns: 1fr auto; }
+  .inline .msg { grid-column: 1 / -1; }
+  .hp { position: absolute; left: -9999px; }
+  .msg { min-height: 1.25em; font-size: 0.875rem; color: var(--text-2); }
+  .msg[data-tone='ok'] { color: var(--fulfilled); }
+  .msg[data-tone='err'] { color: #f08a80; }
+  .btn[aria-busy='true'] span { opacity: 0.6; filter: blur(1px); transition: opacity 200ms ease, filter 200ms ease; }
+  @media (max-width: 640px) { .inline { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-newsletter]').forEach((form) => {
+    const msg = form.querySelector<HTMLElement>('.msg')!;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const email = form.querySelector<HTMLInputElement>('input[name=email]')!;
+    const say = (text: string, tone: 'ok' | 'err' | '' = '') => { msg.textContent = text; msg.dataset.tone = tone; };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      if (data.get('company')) return; // bot
+      if (!email.checkValidity()) {
+        email.setAttribute('aria-invalid', 'true');
+        say('Enter a valid email address, like name@example.com.', 'err');
+        email.focus();
+        return;
+      }
+      email.removeAttribute('aria-invalid');
+      const endpoint = form.dataset.endpoint;
+      if (!endpoint) { say('Signup isn’t connected yet. Please check back soon.', 'err'); return; }
+
+      btn.setAttribute('aria-busy', 'true'); btn.disabled = true;
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            first_name: data.get('firstName') || '',
+            email: data.get('email'),
+            source: form.dataset.source,
+            page: location.pathname,
+          }),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        form.reset();
+        say('You’re subscribed. Watch your inbox for a welcome email.', 'ok');
+        form.dispatchEvent(new CustomEvent('subscribed', { bubbles: true }));
+      } catch {
+        say('That didn’t go through. Check your connection and try again.', 'err');
+      } finally {
+        btn.removeAttribute('aria-busy'); btn.disabled = false;
+      }
+    });
+  });
+</script>

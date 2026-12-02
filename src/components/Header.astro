@@ -1,0 +1,175 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import { getNavTopics, topicUrl } from '../lib/content';
+
+const topics = await getNavTopics();
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+const topicPaths = topics.map((t) => topicUrl(t.id));
+const inProphecy = topicPaths.some((p) => path === p || path.startsWith(p + '/'));
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path === href || path.startsWith(href + '/'));
+
+const links = [
+  { href: '/news', label: 'News' },
+  { href: '/tracker', label: 'Tracker' },
+  { href: '/resources', label: 'Resources' },
+  { href: '/community', label: 'Community' },
+  { href: '/about', label: 'About' },
+];
+---
+<header class="site-header" data-header>
+  <div class="container bar">
+    <Logo />
+
+    <nav class="nav" aria-label="Main">
+      <ul role="list" class="nav-list">
+        <li><a href="/" aria-current={isCurrent('/') ? 'page' : undefined}>Home</a></li>
+        <li class="has-menu">
+          <button class="menu-trigger" aria-expanded="false" aria-controls="prophecy-menu" data-menu-trigger aria-current={inProphecy ? 'true' : undefined}>
+            Prophecy <Icon name="chevron" size={14} />
+          </button>
+          <ul role="list" class="dropdown" id="prophecy-menu" data-menu>
+            {topics.map((t) => (
+              <li><a href={topicUrl(t.id)} aria-current={isCurrent(topicUrl(t.id)) ? 'page' : undefined}>{t.data.name}</a></li>
+            ))}
+            <li class="divider" role="presentation"></li>
+            <li><a href="/tracker" aria-current={isCurrent('/tracker') ? 'page' : undefined}>Prophecy Tracker</a></li>
+          </ul>
+        </li>
+        {links.map((l) => (
+          <li><a href={l.href} aria-current={isCurrent(l.href) ? 'page' : undefined}>{l.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <a class="btn btn-gold subscribe" href="#subscribe">Subscribe</a>
+
+    <button class="burger" aria-expanded="false" aria-controls="mobile-nav" data-drawer-trigger>
+      <span class="visually-hidden">Menu</span>
+      <Icon name="menu" size={24} class="i-open" />
+      <Icon name="close" size={24} class="i-close" />
+    </button>
+  </div>
+
+  <div class="drawer" id="mobile-nav" data-drawer hidden>
+    <nav class="container" aria-label="Mobile">
+      <ul role="list">
+        <li><a href="/">Home</a></li>
+        <li class="group-label">Prophecy</li>
+        {topics.map((t) => <li class="sub"><a href={topicUrl(t.id)}>{t.data.name}</a></li>)}
+        {links.map((l) => <li><a href={l.href}>{l.label === 'Tracker' ? 'Prophecy Tracker' : l.label}</a></li>)}
+      </ul>
+      <a class="btn btn-gold drawer-cta" href="#subscribe" data-drawer-close>Subscribe</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgb(11 14 19 / 0.86);
+    backdrop-filter: saturate(140%) blur(12px);
+    -webkit-backdrop-filter: saturate(140%) blur(12px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 200ms ease;
+  }
+  .site-header[data-scrolled] { border-bottom-color: var(--border); }
+  .bar { height: var(--header-h); display: flex; align-items: center; gap: 1.5rem; }
+  .nav { margin-left: auto; }
+  .nav-list { display: flex; align-items: center; gap: 0.25rem; }
+  .nav-list > li > a, .menu-trigger {
+    display: inline-flex; align-items: center; gap: 0.3rem;
+    min-height: 40px; padding: 0 0.7rem; border-radius: var(--radius-sm);
+    font-size: 0.9375rem; font-weight: 500; color: var(--text);
+    transition: color 160ms ease;
+  }
+  [aria-current] { color: var(--gold) !important; }
+  .menu-trigger :global(svg) { transition: transform 200ms var(--ease-out); }
+  .menu-trigger[aria-expanded='true'] :global(svg) { transform: rotate(180deg); }
+  @media (hover: hover) and (pointer: fine) {
+    .nav-list > li > a:hover, .menu-trigger:hover { color: var(--gold-hover); }
+    .dropdown a:hover { background: var(--surface-raised); color: var(--gold-hover); }
+  }
+
+  .has-menu { position: relative; }
+  .dropdown {
+    position: absolute; top: calc(100% + 8px); left: -0.5rem; min-width: 240px;
+    padding: 0.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: 0 18px 40px -12px rgb(0 0 0 / 0.6);
+    transform-origin: top left;
+    opacity: 0; transform: translateY(-4px) scale(0.98); visibility: hidden;
+    transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out), visibility 0s linear 180ms;
+  }
+  .dropdown[data-open] { opacity: 1; transform: none; visibility: visible; transition-delay: 0s; }
+  .dropdown a { display: block; padding: 0.55rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.9375rem; transition: background-color 140ms ease, color 140ms ease; }
+  .divider { height: 1px; background: var(--border); margin: 0.35rem 0.5rem; }
+
+  .subscribe { min-height: 38px; padding: 0.45rem 1rem; }
+  .burger { display: none; width: 44px; height: 44px; margin-left: auto; place-items: center; border-radius: var(--radius-sm); color: var(--text); }
+  .burger :global(.i-close) { display: none; }
+  .burger[aria-expanded='true'] :global(.i-close) { display: block; }
+  .burger[aria-expanded='true'] :global(.i-open) { display: none; }
+
+  .drawer {
+    position: fixed; inset: var(--header-h) 0 0; overflow-y: auto;
+    background: var(--bg); border-top: 1px solid var(--border);
+    padding-block: 1rem 2rem;
+    opacity: 0; transform: translateY(-8px);
+    transition: opacity 240ms var(--ease-drawer), transform 240ms var(--ease-drawer);
+  }
+  .drawer[data-open] { opacity: 1; transform: none; }
+  .drawer ul { display: grid; }
+  .drawer a { display: block; padding: 0.8rem 0; font-size: 1.125rem; font-weight: 500; border-bottom: 1px solid var(--border); }
+  .drawer .sub a { padding-left: 1rem; font-size: 1rem; color: var(--text-2); }
+  .group-label { padding: 1.1rem 0 0.4rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+  .drawer-cta { width: 100%; margin-top: 1.5rem; }
+
+  @media (max-width: 1023px) {
+    .nav, .subscribe { display: none; }
+    .burger { display: grid; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .drawer, .dropdown { transform: none !important; }
+  }
+</style>
+
+<script>
+  const header = document.querySelector<HTMLElement>('[data-header]')!;
+  const onScroll = () => header.toggleAttribute('data-scrolled', window.scrollY > 8);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Prophecy dropdown: click/Enter toggles, Escape and outside click close.
+  const trigger = header.querySelector<HTMLButtonElement>('[data-menu-trigger]')!;
+  const menu = header.querySelector<HTMLElement>('[data-menu]')!;
+  const setMenu = (open: boolean) => {
+    trigger.setAttribute('aria-expanded', String(open));
+    menu.toggleAttribute('data-open', open);
+  };
+  trigger.addEventListener('click', () => setMenu(trigger.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', (e) => { if (!trigger.parentElement!.contains(e.target as Node)) setMenu(false); });
+  header.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { setMenu(false); setDrawer(false); }
+  });
+  trigger.parentElement!.addEventListener('focusout', (e) => {
+    if (!trigger.parentElement!.contains(e.relatedTarget as Node)) setMenu(false);
+  });
+
+  // Mobile drawer
+  const dTrigger = header.querySelector<HTMLButtonElement>('[data-drawer-trigger]')!;
+  const drawer = header.querySelector<HTMLElement>('[data-drawer]')!;
+  function setDrawer(open: boolean) {
+    dTrigger.setAttribute('aria-expanded', String(open));
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) {
+      drawer.hidden = false;
+      requestAnimationFrame(() => drawer.setAttribute('data-open', ''));
+    } else if (!drawer.hidden) {
+      drawer.removeAttribute('data-open');
+      setTimeout(() => { if (!drawer.hasAttribute('data-open')) drawer.hidden = true; }, 240);
+    }
+  }
+  dTrigger.addEventListener('click', () => setDrawer(dTrigger.getAttribute('aria-expanded') !== 'true'));
+  drawer.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) setDrawer(false); });
+  matchMedia('(min-width: 1024px)').addEventListener('change', (m) => m.matches && setDrawer(false));
+</script>

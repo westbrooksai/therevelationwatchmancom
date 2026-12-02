@@ -1,0 +1,17 @@
+---
+/* Status is never color alone: icon + text label + color. */
+import Icon from './Icon.astro';
+import { STATUS_META, type Status } from '../lib/content';
+interface Props { status: Status; variant?: 'pill' | 'dot' }
+const { status, variant = 'pill' } = Astro.props;
+const m = STATUS_META[status];
+---
+<span class:list={['status', variant]} style={`--c:${m.token}`}>
+  <Icon name={m.icon} size={13} />
+  <span>{m.label}</span>
+</span>
+
+<style>
+  .status { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--c); font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+  .pill { padding: 0.2rem 0.6rem; border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); border-radius: var(--radius-pill); background: color-mix(in srgb, var(--c) 8%, transparent); }
+</style>

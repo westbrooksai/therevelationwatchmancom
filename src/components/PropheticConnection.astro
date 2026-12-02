@@ -1,0 +1,39 @@
+---
+/* Links a post to its Tracker entries. Driven entirely by Tracker data. */
+import { getEntries, type ReferenceDataEntry } from 'astro:content';
+import { prophecyUrl, STATUS_META } from '../lib/content';
+interface Props { refs: ReferenceDataEntry<'prophecies'>[] }
+const entries = await getEntries(Astro.props.refs);
+---
+{entries.length > 0 && (
+  <aside class="pc panel-gold" aria-labelledby="pc-title">
+    <h2 id="pc-title" class="eyebrow">Prophetic connection</h2>
+    <p>This post connects to these entries in the Prophecy Tracker:</p>
+    <ul role="list">
+      {entries.map((e) => {
+        const m = STATUS_META[e.data.status];
+        return (
+          <li><a href={prophecyUrl(e.id)} style={`--c:${m.token}`}>
+            <span>{e.data.scripture} · {e.data.title}</span>
+            <span class="st"><span class="dot" aria-hidden="true"></span>{m.label}</span>
+          </a></li>
+        );
+      })}
+    </ul>
+  </aside>
+)}
+
+<style>
+  .pc { padding: 1.3rem 1.4rem; }
+  .pc p { margin-top: 0.6rem; color: var(--text-2); }
+  ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+  a {
+    display: inline-flex; align-items: center; gap: 0.75rem; min-height: 40px; padding: 0.45rem 0.8rem;
+    background: var(--bg); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+    font-size: 0.875rem; transition: border-color 200ms ease, transform 140ms var(--ease-out);
+  }
+  a:active { transform: scale(0.98); }
+  .st { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--c); font-size: 0.75rem; font-weight: 600; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+  @media (hover: hover) and (pointer: fine) { a:hover { border-color: var(--gold); } }
+</style>

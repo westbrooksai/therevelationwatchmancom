@@ -1,0 +1,55 @@
+---
+import MediaPlaceholder from './MediaPlaceholder.astro';
+import { postUrl, TYPE_LABEL, displayDate, postLength, primaryTopic, type Post, type Topic } from '../lib/content';
+
+interface Props { post: Post; topics: Map<string, Topic>; layout?: 'grid' | 'row'; i?: number }
+const { post, topics, layout = 'grid', i = 0 } = Astro.props;
+const d = post.data;
+const topicName = topics.get(primaryTopic(post))?.data.name;
+const mediaLabel = { video: 'Video thumbnail', article: 'Article image', news: 'News image', 'case-file': 'Case file image' }[d.type];
+const ytId = d.youtube?.match(/(?:youtu\.be\/|v=|embed\/|live\/)([\w-]{11})/)?.[1];
+const thumb = d.image ?? (ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : undefined);
+---
+<article class:list={['card', `card--${layout}`]} data-type={d.type} data-reveal style={`--i:${i % 3}`}>
+  <div class="thumb">
+    <MediaPlaceholder type="image" ratio={layout === 'row' ? '16 / 10' : '16 / 9'} label={mediaLabel} src={thumb} alt={d.imageAlt ?? ''} />
+  </div>
+  <div class="body">
+    <p class="tags">
+      <span class="tag-type">{TYPE_LABEL[d.type]}</span>
+      {layout === 'grid' && topicName && <span class="tag-topic">{topicName}</span>}
+    </p>
+    <h3 class="title"><a href={postUrl(post)}>{d.title}</a></h3>
+    <p class="meta">{displayDate(d.date, d.sample)}{postLength(post) && ` · ${postLength(post)}`}</p>
+  </div>
+</article>
+
+<style>
+  .card {
+    position: relative; display: flex; flex-direction: column; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    transition: border-color 200ms ease, transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out);
+  }
+  .thumb { border-bottom: 1px solid var(--border); }
+  .body { display: grid; gap: 0.5rem; padding: 1rem 1.1rem 1.25rem; }
+  .tags { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .title { font-family: var(--font-body); font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; }
+  /* whole card is the link target */
+  .title a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .title a:focus-visible { outline: none; }
+  .card:has(.title a:focus-visible) { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .card--row { flex-direction: row; align-items: center; gap: 1rem; padding: 0.7rem; }
+  .card--row .thumb { width: clamp(112px, 26%, 150px); flex: none; border: 0; border-radius: var(--radius-sm); overflow: hidden; }
+  .card--row .body { padding: 0; }
+
+  @media (hover: hover) and (pointer: fine) {
+    .card:hover { border-color: var(--gold-panel-border); transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgb(0 0 0 / 0.8), 0 0 0 1px rgb(217 168 78 / 0.08); }
+    .card:hover .title { color: var(--gold-hover); }
+  }
+  .title { transition: color 200ms ease; }
+  @media (max-width: 520px) {
+    .card--row { align-items: flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce) { .card:hover { transform: none; } }
+</style>
