@@ -1,0 +1,9 @@
+[
+  { "id": "the-falling-away", "title": "The Falling Away", "kind": "book", "summary": "[Two-sentence hook for the book. What question it answers and why it matters now.]", "url": "https://a.co/d/03DbJhi7" },
+  { "id": "jordanian-man-of-sin", "title": "The Jordanian Man of Sin", "kind": "book", "summary": "[One-line description of the upcoming book.]", "comingSoon": true },
+  { "id": "fulfilled-timeline", "title": "Fulfilled prophecy timeline", "kind": "pdf", "summary": "[One-line description of the PDF.]", "gated": true, "sample": true },
+  { "id": "unfulfilled-timeline", "title": "Unfulfilled prophecy timeline", "kind": "pdf", "summary": "[One-line description of the PDF.]", "gated": true, "sample": true },
+  { "id": "tracker", "title": "Prophecy Tracker", "kind": "tool", "summary": "Every prophecy, its Scripture, its status and the evidence.", "url": "/tracker" },
+  { "id": "son-of-enoch", "title": "The Son of Enoch", "kind": "link", "summary": "[One-line description of the film series.]" },
+  { "id": "ndur-apparel", "title": "NDUR Apparel", "kind": "link", "summary": "Apparel from NDUR.", "url": "https://ndurapparel.com/" }
+]
