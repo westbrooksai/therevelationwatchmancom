@@ -62,6 +62,7 @@ const posts = defineCollection({
     prophecies: z.array(reference('prophecies')).default([]),
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
     meansForYou: z.string().optional(),
+    changelog: z.array(z.object({ date: z.coerce.date(), note: z.string() })).default([]), // case files
     featured: z.boolean().default(false), // hero / cornerstone / topic case file
     sample: z.boolean().default(false),
   }),

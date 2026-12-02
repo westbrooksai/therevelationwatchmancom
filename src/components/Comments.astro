@@ -1,0 +1,110 @@
+---
+/**
+ * Discussion section (design + structure). Live behaviour — sign-in (email/Google), posting, replies, upvotes,
+ * Top/Newest from the database, WATCHMAN badge + pinning, report, first-comment moderation, rate limits —
+ * is wired to Supabase in the comments phase. Until PUBLIC_SUPABASE_URL is set, the composer is disabled
+ * and only clearly-bracketed sample comments show on sample posts. Nothing pretends to work.
+ */
+import Icon from './Icon.astro';
+interface Props { postId: string; sample?: boolean }
+const { postId, sample = false } = Astro.props;
+const live = Boolean(import.meta.env.PUBLIC_SUPABASE_URL);
+const samples = sample
+  ? [
+      { name: '[Commenter name]', ago: '[time]', votes: 24, body: '[Sample comment: a reader’s reflection on the teaching, with a Scripture reference.]', watchman: false,
+        replies: [{ name: 'The Watchman', ago: '[time]', votes: 18, body: '[Sample reply from you, pinned with the Watchman badge.]', watchman: true }] },
+      { name: '[Commenter name]', ago: '[time]', votes: 9, body: '[Sample comment: a question about the timeline.]', watchman: false, replies: [] },
+    ]
+  : [];
+const count = samples.reduce((n, c) => n + 1 + c.replies.length, 0);
+---
+<section class="disc" id="discussion" aria-labelledby="disc-title" data-post={postId}>
+  <div class="disc-head">
+    <h2 id="disc-title" class="h">Discussion{count > 0 && <span class="count"> · {count}</span>}</h2>
+    <div class="chips" role="group" aria-label="Sort comments">
+      <button class="chip" aria-pressed="true" disabled={!live}>Top</button>
+      <button class="chip" aria-pressed="false" disabled={!live}>Newest</button>
+    </div>
+  </div>
+
+  <p class="rules">Be respectful and stay on topic. Test everything by Scripture. First-time comments are reviewed before they appear. <a class="link-gold" href="/community#guidelines">Community guidelines</a></p>
+
+  <form class="composer panel" aria-describedby="composer-state">
+    <label for="c-body" class="c-label">Add a comment</label>
+    <textarea id="c-body" class="input" rows="4" placeholder="Share your thoughts or a Scripture…" disabled={!live}></textarea>
+    <div class="c-foot">
+      <p id="composer-state" class="c-state">
+        {live ? 'Sign in to join the discussion.' : 'Comments open soon. Sign-in and posting are being connected.'}
+      </p>
+      <button class="btn btn-gold" type="button" disabled={!live}>{live ? 'Sign in to comment' : 'Post comment'}</button>
+    </div>
+  </form>
+
+  {samples.length > 0 && (
+    <>
+      <p class="sample-note">Sample comments for layout only.</p>
+      <ol role="list" class="thread">
+        {samples.map((c) => (
+          <li class="c">
+            <div class="c-row">
+              <span class="avatar" aria-hidden="true"></span>
+              <div class="c-main">
+                <p class="c-meta"><strong>{c.name}</strong> <span class="ago">{c.ago}</span></p>
+                <p class="c-body">{c.body}</p>
+                <p class="c-actions"><button disabled aria-label={`Upvote (${c.votes})`}><Icon name="up" size={14} /> {c.votes}</button><button disabled>Reply</button><button disabled>Report</button></p>
+              </div>
+            </div>
+            {c.replies.length > 0 && (
+              <ol role="list" class="replies">
+                {c.replies.map((r) => (
+                  <li class="c">
+                    <div class="c-row">
+                      <span class:list={['avatar', { gold: r.watchman }]} aria-hidden="true"></span>
+                      <div class="c-main">
+                        <p class="c-meta"><strong>{r.name}</strong>{r.watchman && <span class="badge">Watchman</span>} <span class="ago">{r.ago}</span></p>
+                        <p class="c-body">{r.body}</p>
+                        <p class="c-actions"><button disabled aria-label={`Upvote (${r.votes})`}><Icon name="up" size={14} /> {r.votes}</button><button disabled>Reply</button><button disabled>Report</button></p>
+                      </div>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </li>
+        ))}
+      </ol>
+    </>
+  )}
+</section>
+
+<style>
+  .disc { margin-top: 3rem; }
+  .disc-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+  .h { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem); }
+  .count { color: var(--text-2); }
+  .chip:disabled { opacity: 0.55; cursor: not-allowed; }
+  .rules { margin-top: 1rem; padding: 0.9rem 1rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); font-size: 0.875rem; color: var(--text-2); }
+  .composer { margin-top: 1rem; padding: 1rem; display: grid; gap: 0.6rem; }
+  .c-label { font-weight: 600; font-size: 0.9375rem; }
+  textarea { resize: vertical; min-height: 96px; }
+  textarea:disabled { opacity: 0.6; cursor: not-allowed; }
+  .c-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
+  .c-state { font-size: 0.8125rem; color: var(--text-3); }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+  .sample-note { margin-top: 1.5rem; font-size: 0.75rem; color: var(--text-3); letter-spacing: 0.04em; }
+  .thread { margin-top: 0.5rem; }
+  .c { border-bottom: 1px solid var(--border); }
+  .c-row { display: flex; gap: 0.9rem; padding-block: 1.1rem; }
+  .replies { padding-left: 2.5rem; }
+  .replies .c { border-bottom: 0; border-top: 1px solid var(--border); }
+  .avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--surface-raised); border: 1px solid var(--border-strong); flex: none; }
+  .avatar.gold { border-color: var(--gold); background: var(--gold-panel); }
+  .c-meta { font-size: 0.875rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .ago { color: var(--text-3); }
+  .badge { padding: 0.1rem 0.45rem; border-radius: 4px; background: var(--gold); color: var(--gold-ink); font-size: 0.625rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+  .c-body { margin-top: 0.35rem; color: var(--text); }
+  .c-actions { display: flex; gap: 1rem; margin-top: 0.5rem; }
+  .c-actions button { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.8125rem; color: var(--text-3); }
+  .c-actions button:disabled { cursor: default; }
+  @media (max-width: 640px) { .replies { padding-left: 1.25rem; } }
+</style>

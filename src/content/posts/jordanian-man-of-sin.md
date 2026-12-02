@@ -9,6 +9,10 @@ featured: true
 prophecies: ["daniel-9-27","2-thessalonians-2-3"]
 scriptures: ["[Book Chapter:Verse]"]
 meansForYou: "[A short spiritual takeaway or action step: pray, study this passage, share, prepare.]"
+updated: 2026-12-01
+changelog:
+  - { date: 2026-12-01, note: "[What changed in this update.]" }
+  - { date: 2026-11-18, note: "[First published.]" }
 sample: true
 ---
 

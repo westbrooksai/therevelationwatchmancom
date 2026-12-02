@@ -113,7 +113,7 @@ if (!reduce) {
 document.querySelectorAll<HTMLElement>('[data-timeline]').forEach((tl) => {
   const fill = tl.querySelector<HTMLElement>('[data-tl-fill]')!;
   const stops = [...tl.querySelectorAll<HTMLElement>('[data-tl-stop]')];
-  const scene = tl.closest<HTMLElement>('[data-scene]')!;
+  const scene = tl.closest<HTMLElement>('[data-scene]');
   if (reduce) { stops.forEach((s) => s.classList.add('lit')); fill.style.transform = 'none'; return; }
 
   const mm = gsap.matchMedia();
@@ -121,7 +121,7 @@ document.querySelectorAll<HTMLElement>('[data-timeline]').forEach((tl) => {
     const t = gsap.timeline({
       defaults: { ease: 'none' },
       scrollTrigger: pin
-        ? { trigger: scene, start: 'top top', end: '+=120%', pin: true, scrub: 0.8, anticipatePin: 1 }
+        ? { trigger: scene!, start: 'top top', end: '+=120%', pin: true, scrub: 0.8, anticipatePin: 1 }
         : { trigger: tl, start: 'top 80%', end: 'bottom 45%', scrub: 0.8 },
     });
     t.fromTo(fill, { scaleX: 0, scaleY: 0 }, { scaleX: 1, scaleY: 1, duration: stops.length });
@@ -132,6 +132,7 @@ document.querySelectorAll<HTMLElement>('[data-timeline]').forEach((tl) => {
     });
     return () => t.scrollTrigger?.kill();
   };
+  if (!scene) { build(false); return; }
   mm.add('(min-width: 1024px)', () => build(true));
   mm.add('(max-width: 1023px)', () => build(false));
 });

@@ -1,0 +1,46 @@
+---
+/* Prophetic timeline, driven by Tracker data (entries with a `timeline` position).
+   Motion: src/scripts/motion.ts [data-timeline] — the line draws and stops light up on scroll
+   (pinned when inside a [data-scene] on desktop). Without JS or with reduced motion, all stops show lit. */
+import StatusBadge from './StatusBadge.astro';
+import { getProphecies, prophecyUrl, STATUS_META } from '../lib/content';
+const timeline = (await getProphecies())
+  .filter((p) => p.data.timeline != null)
+  .sort((a, b) => a.data.timeline! - b.data.timeline!);
+---
+<ol class="timeline" data-timeline>
+  <span class="tl-rail" aria-hidden="true"><span class="tl-fill" data-tl-fill></span></span>
+  {timeline.map((p) => (
+    <li class="tl-stop" data-tl-stop style={`--c:${STATUS_META[p.data.status].token}`}>
+      <a href={prophecyUrl(p.id)}>
+        <span class="tl-dot" aria-hidden="true"></span>
+        <StatusBadge status={p.data.status} variant="dot" />
+        <span class="tl-name">{p.data.short}</span>
+        <span class="tl-ref">{p.data.scripture}</span>
+      </a>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .timeline { position: relative; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+  .tl-rail { position: absolute; left: 12px; right: 12px; top: 11px; height: 1px; background: rgb(236 232 223 / 0.16); }
+  .tl-fill { position: absolute; inset: 0; background: linear-gradient(90deg, var(--fulfilled), var(--progress) 45%, var(--pending)); transform-origin: left; }
+  .tl-stop a { position: relative; display: grid; gap: 0.35rem; padding-top: 2.25rem; }
+  .tl-dot { position: absolute; top: 0; left: 0; width: 23px; height: 23px; border-radius: 50%; border: 1.5px solid rgb(236 232 223 / 0.25); background: var(--bg); transition: border-color 400ms ease, box-shadow 600ms var(--ease-out), transform 400ms var(--ease-out); }
+  .tl-stop :global(.status), .tl-name, .tl-ref { opacity: 0.35; transition: opacity 500ms ease; }
+  .tl-name { font-weight: 600; }
+  .tl-ref { font-size: 0.8125rem; color: var(--text-3); }
+  :global(html:not(.js)) .tl-stop :global(.status), :global(html:not(.js)) .tl-name, :global(html:not(.js)) .tl-ref { opacity: 1; }
+  .tl-stop:global(.lit) .tl-dot { border-color: var(--c); box-shadow: 0 0 0 5px color-mix(in srgb, var(--c) 18%, transparent), 0 0 24px color-mix(in srgb, var(--c) 55%, transparent); transform: scale(1.05); }
+  .tl-stop:global(.lit) :global(.status), .tl-stop:global(.lit) .tl-name, .tl-stop:global(.lit) .tl-ref { opacity: 1; }
+  @media (hover: hover) and (pointer: fine) { .tl-stop a:hover .tl-name { color: var(--gold-hover); } }
+
+  @media (max-width: 1023px) {
+    .timeline { grid-template-columns: 1fr; gap: 1.5rem; padding-left: 2.5rem; }
+    .tl-rail { left: 11px; right: auto; top: 12px; bottom: 12px; width: 1px; height: auto; }
+    .tl-fill { background: linear-gradient(180deg, var(--fulfilled), var(--progress) 45%, var(--pending)); transform-origin: top; }
+    .tl-stop a { padding-top: 0; }
+    .tl-dot { left: -2.5rem; }
+  }
+</style>

@@ -1,0 +1,95 @@
+---
+/* Filterable list of posts (row cards) with type chips and "Load more". Used by topic hubs and News. */
+import PostCard from './PostCard.astro';
+import type { Post, Topic } from '../lib/content';
+
+interface Props {
+  posts: Post[];
+  topics: Map<string, Topic>;
+  heading: string;
+  headingId: string;
+  filter?: 'type' | 'topic' | 'none';
+  topicChips?: { id: string; name: string }[];
+  page?: number;
+}
+const { posts, topics, heading, headingId, filter = 'type', topicChips = [], page = 5 } = Astro.props;
+const typeChips = [
+  { v: 'all', l: 'All' }, { v: 'video', l: 'Videos' }, { v: 'article', l: 'Articles' }, { v: 'news', l: 'News' },
+];
+---
+<section class="plist" aria-labelledby={headingId} data-plist data-page={page}>
+  <div class="head">
+    <h2 id={headingId} class="h" data-split>{heading}</h2>
+    {filter === 'type' && (
+      <div class="chips" role="group" aria-label="Filter by type">
+        {typeChips.map((c, i) => <button class="chip" aria-pressed={i === 0 ? 'true' : 'false'} data-key="type" data-value={c.v}>{c.l}</button>)}
+      </div>
+    )}
+    {filter === 'topic' && (
+      <div class="chips" role="group" aria-label="Filter by topic">
+        <button class="chip" aria-pressed="true" data-key="topic" data-value="all">All</button>
+        {topicChips.map((t) => <button class="chip" aria-pressed="false" data-key="topic" data-value={t.id}>{t.name}</button>)}
+      </div>
+    )}
+  </div>
+  <ul role="list" class="rows">
+    {posts.map((p, i) => (
+      <li data-type={p.data.type} data-topics={p.data.topics.map((t) => t.id).join(' ')}>
+        <PostCard post={p} topics={topics} layout="row" i={i} />
+      </li>
+    ))}
+  </ul>
+  <p class="empty" data-empty hidden={posts.length > 0}>Nothing here yet. New posts appear here as soon as they’re published.</p>
+  <div class="more"><button class="btn" data-more hidden>Load more</button></div>
+</section>
+
+<style>
+  .head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 1.5rem; margin-bottom: 1.5rem; }
+  .h { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
+  .rows { display: grid; gap: 0.85rem; }
+  .rows > li { view-transition-class: row; }
+  .rows > li[hidden] { display: none; }
+  .empty { padding: 1.5rem; border: 1px dashed var(--border-strong); border-radius: var(--radius); color: var(--text-2); }
+  .more { display: flex; justify-content: center; margin-top: 1.5rem; }
+  ::view-transition-group(.row) { animation-duration: 260ms; animation-timing-function: var(--ease-out); }
+</style>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll<HTMLElement>('[data-plist]').forEach((root, n) => {
+    const items = [...root.querySelectorAll<HTMLElement>('.rows > li')];
+    const chips = [...root.querySelectorAll<HTMLButtonElement>('.chip')];
+    const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const PAGE = Number(root.dataset.page);
+    let key = chips[0]?.dataset.key ?? 'type';
+    let value = 'all';
+    let shown = PAGE;
+    items.forEach((li, i) => (li.style.viewTransitionName = `pl-${n}-${i}`));
+
+    const match = (li: HTMLElement) => {
+      if (value === 'all') return true;
+      if (key === 'topic') return (li.dataset.topics ?? '').split(' ').includes(value);
+      return li.dataset.type === value || (value === 'article' && li.dataset.type === 'case-file');
+    };
+    function render(initial = false) {
+      const vis = items.filter(match);
+      items.forEach((li) => (li.hidden = true));
+      vis.slice(0, shown).forEach((li) => {
+        li.hidden = false;
+        if (!initial) li.querySelector('[data-reveal]')?.classList.add('is-in');
+      });
+      more.hidden = vis.length <= shown;
+      empty.hidden = vis.length > 0;
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.value === value)));
+    }
+    const vt = (fn: () => void) => (!reduce && 'startViewTransition' in document ? (document as any).startViewTransition(fn) : fn());
+    chips.forEach((c) => c.addEventListener('click', () => {
+      if (c.dataset.value === value) return;
+      key = c.dataset.key!; value = c.dataset.value!; shown = PAGE;
+      vt(render);
+    }));
+    more.addEventListener('click', () => { shown += PAGE; vt(render); });
+    render(true);
+  });
+</script>

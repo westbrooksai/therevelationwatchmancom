@@ -6,10 +6,10 @@ import PostCard from '../components/PostCard.astro';
 import MediaPlaceholder from '../components/MediaPlaceholder.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import Icon from '../components/Icon.astro';
-import StatusBadge from '../components/StatusBadge.astro';
+import Timeline from '../components/Timeline.astro';
 import {
-  getPosts, getNavTopics, getTopicMap, getStatusCounts, getProphecies,
-  postUrl, topicUrl, prophecyUrl, displayDate, postLength, STATUS_META, SITE,
+  getPosts, getNavTopics, getTopicMap, getStatusCounts,
+  postUrl, topicUrl, displayDate, postLength, STATUS_META, SITE,
 } from '../lib/content';
 
 const posts = await getPosts((p) => p.data.type !== 'case-file');
@@ -18,9 +18,6 @@ const feed = posts.filter((p) => p !== hero);
 const topicMap = await getTopicMap();
 const navTopics = await getNavTopics();
 const counts = await getStatusCounts();
-const timeline = (await getProphecies())
-  .filter((p) => p.data.timeline != null)
-  .sort((a, b) => a.data.timeline! - b.data.timeline!);
 const PAGE = 6;
 
 const posters = [
@@ -136,22 +133,7 @@ const stats = [
         <p class="scene-lede">Every prophecy, its Scripture, its status, and the evidence, all in one place and updated as events unfold.</p>
       </div>
 
-      <ol class="timeline" data-timeline>
-        <span class="tl-rail" aria-hidden="true"><span class="tl-fill" data-tl-fill></span></span>
-        {timeline.map((p) => {
-          const m = STATUS_META[p.data.status];
-          return (
-            <li class="tl-stop" data-tl-stop style={`--c:${m.token}`}>
-              <a href={prophecyUrl(p.id)}>
-                <span class="tl-dot" aria-hidden="true"></span>
-                <StatusBadge status={p.data.status} variant="dot" />
-                <span class="tl-name">{p.data.short}</span>
-                <span class="tl-ref">{p.data.scripture}</span>
-              </a>
-            </li>
-          );
-        })}
-      </ol>
+      <div class="tl-wrap"><Timeline /></div>
 
       <div class="scene-foot">
         <ul role="list" class="stats">
@@ -344,17 +326,7 @@ const stats = [
   .scene-head h2 { margin-top: 0.75rem; }
   .scene-lede { margin-top: 1rem; color: var(--text-2); max-width: 54ch; font-size: var(--step-read); }
 
-  .timeline { position: relative; list-style: none; padding: 0; margin-top: clamp(2.5rem, 7vh, 4.5rem); display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
-  .tl-rail { position: absolute; left: 12px; right: 12px; top: 11px; height: 1px; background: rgb(236 232 223 / 0.16); }
-  .tl-fill { position: absolute; inset: 0; background: linear-gradient(90deg, var(--fulfilled), var(--progress) 45%, var(--pending)); transform-origin: left; }
-  .tl-stop a { position: relative; display: grid; gap: 0.35rem; padding-top: 2.25rem; }
-  .tl-dot { position: absolute; top: 0; left: 0; width: 23px; height: 23px; border-radius: 50%; border: 1.5px solid rgb(236 232 223 / 0.25); background: var(--bg); transition: border-color 400ms ease, box-shadow 600ms var(--ease-out), transform 400ms var(--ease-out); }
-  .tl-stop :global(.status), .tl-name, .tl-ref { opacity: 0.35; transition: opacity 500ms ease; }
-  .tl-name { font-weight: 600; }
-  .tl-ref { font-size: 0.8125rem; color: var(--text-3); }
-  .tl-stop:global(.lit) .tl-dot { border-color: var(--c); box-shadow: 0 0 0 5px color-mix(in srgb, var(--c) 18%, transparent), 0 0 24px color-mix(in srgb, var(--c) 55%, transparent); transform: scale(1.05); }
-  .tl-stop:global(.lit) :global(.status), .tl-stop:global(.lit) .tl-name, .tl-stop:global(.lit) .tl-ref { opacity: 1; }
-  @media (hover: hover) and (pointer: fine) { .tl-stop a:hover .tl-name { color: var(--gold-hover); } }
+  .tl-wrap { margin-top: clamp(2.5rem, 7vh, 4.5rem); }
 
   .scene-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: clamp(2.5rem, 7vh, 4.5rem); }
   .stats { display: flex; gap: 0.75rem; }
@@ -406,11 +378,6 @@ const stats = [
     .feed > li[data-lead] { grid-row: auto; }
     .feed > li[data-lead] :global(.thumb) { min-height: 0; aspect-ratio: 16 / 8; flex: none; }
     .posters { grid-template-columns: repeat(2, 1fr); }
-    .timeline { grid-template-columns: 1fr; gap: 1.5rem; padding-left: 2.5rem; }
-    .tl-rail { left: 11px; right: auto; top: 12px; bottom: 12px; width: 1px; height: auto; }
-    .tl-fill { background: linear-gradient(180deg, var(--fulfilled), var(--progress) 45%, var(--pending)); transform-origin: top; }
-    .tl-stop a { padding-top: 0; }
-    .tl-dot { left: -2.5rem; }
     .deeper { grid-template-columns: 1fr; }
     .scene { min-height: 0; }
   }

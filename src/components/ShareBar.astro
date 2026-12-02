@@ -1,0 +1,32 @@
+---
+interface Props { title: string; url: string }
+const { title, url } = Astro.props;
+const enc = encodeURIComponent;
+const links = [
+  { label: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}` },
+  { label: 'X', href: `https://x.com/intent/post?url=${enc(url)}&text=${enc(title)}` },
+  { label: 'Email', href: `mailto:?subject=${enc(title)}&body=${enc(url)}` },
+];
+---
+<div class="share">
+  <span class="lbl">Share</span>
+  <button class="btn btn-sm" data-copy={url}><span>Copy link</span></button>
+  {links.map((l) => <a class="btn btn-sm" href={l.href} target={l.label === 'Email' ? undefined : '_blank'} rel="noopener">{l.label}</a>)}
+</div>
+
+<style>
+  .share { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding-block: 1.25rem; border-block: 1px solid var(--border); }
+  .lbl { font-size: 0.875rem; color: var(--text-3); margin-right: 0.35rem; }
+  .btn-sm { min-height: 38px; padding: 0.4rem 0.9rem; font-size: 0.875rem; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const span = b.querySelector('span')!;
+      try { await navigator.clipboard.writeText(b.dataset.copy!); span.textContent = 'Link copied'; }
+      catch { span.textContent = 'Press Ctrl+C to copy'; }
+      setTimeout(() => (span.textContent = 'Copy link'), 2000);
+    });
+  });
+</script>
