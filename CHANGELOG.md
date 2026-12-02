@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed — Brand
+- Replaced the placeholder eye mark with the owner's Revelation Watchman badge in the header, opening sequence and footer; favicon and Apple touch icon cropped from the badge's centre circle.
+
 ### Changed — "The Night Watch" redesign (Home)
 - Cinematic direction informed by the Awwwards Film & TV winners: full-screen film hero, opening sequence, scroll-driven scenes.
 - Generated media (Higgsfield): 4 silent film loops (hero night wall, star field, candlelit scroll, dawn) made seamless by forward/reverse looping, and 8 symbolic topic posters. Files in `public/media/`.

@@ -1,24 +1,26 @@
 ---
-/* Eye-in-circle mark + wordmark. The mark is original line art. */
+/* The Revelation Watchman badge (owner-supplied artwork, transparent background) + wordmark. */
 interface Props { compact?: boolean }
 const { compact = false } = Astro.props;
 ---
 <a href="/" class:list={['logo', { compact }]} aria-label="The Revelation Watchman, home">
-  <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
-    <circle cx="20" cy="20" r="18.75" fill="none" stroke="currentColor" stroke-width="1.5" />
-    <path d="M9 20c3-4.6 6.8-7 11-7s8 2.4 11 7c-3 4.6-6.8 7-11 7s-8-2.4-11-7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-    <circle cx="20" cy="20" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5" />
-    <circle cx="20" cy="20" r="1.1" fill="currentColor" />
-  </svg>
+  <img
+    class="mark"
+    src="/brand/logo-badge-112.webp"
+    srcset="/brand/logo-badge-112.webp 1x, /brand/logo-badge-224.webp 2x"
+    width="52" height="52" alt="" decoding="async" fetchpriority="high"
+  />
   {!compact && <span class="word">The Revelation Watchman</span>}
 </a>
 
 <style>
   .logo { display: inline-flex; align-items: center; gap: 0.7rem; color: var(--text); }
-  .mark { width: 34px; height: 34px; color: var(--gold); flex: none; }
+  .mark { width: 52px; height: 52px; flex: none; transition: transform 400ms var(--ease-out); }
   .word {
     font-family: var(--font-display); font-weight: 700;
     font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;
   }
-  @media (max-width: 380px) { .word { font-size: 0.8rem; letter-spacing: 0.06em; } }
+  @media (hover: hover) and (pointer: fine) { .logo:hover .mark { transform: rotate(-6deg) scale(1.04); } }
+  @media (max-width: 380px) { .mark { width: 44px; height: 44px; } .word { font-size: 0.78rem; letter-spacing: 0.05em; } }
+  @media (prefers-reduced-motion: reduce) { .logo:hover .mark { transform: none; } }
 </style>
