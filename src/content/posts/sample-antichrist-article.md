@@ -1,7 +1,7 @@
 ---
 type: article
 title: "[Article title]"
-date: 2026-11-16
+date: 2000-01-01
 summary: "[One- or two-sentence summary.]"
 topics: ["antichrist"]
 readTime: 12 min read

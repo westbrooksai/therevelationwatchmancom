@@ -9,7 +9,7 @@ import ShareBar from '../../components/ShareBar.astro';
 import Comments from '../../components/Comments.astro';
 import Icon from '../../components/Icon.astro';
 import {
-  getPosts, getTopicMap, postUrl, topicUrl, displayDate, postLength, primaryTopic,
+  getPosts, getTopicMap, postUrl, topicUrl, topicLink, postThumb, displayDate, postLength, primaryTopic,
   TYPE_LABEL, SITE, type Post,
 } from '../../lib/content';
 
@@ -46,16 +46,14 @@ const schema = d.type === 'video' && d.youtube
       <nav aria-label="Breadcrumb" class="crumbs">
         <ol role="list">
           <li><a href="/">Home</a></li>
-          <li>{mainTopic.data.inNav ? <a href={topicUrl(mainTopic.id)}>{mainTopic.data.name}</a> : <a href="/news">News</a>}</li>
+          <li>{topicLink(mainTopic) ? <a href={topicLink(mainTopic)!}>{mainTopic.data.name}</a> : <span>{mainTopic.data.name}</span>}</li>
           <li><span aria-current="page">{sectionLabel}</span></li>
         </ol>
       </nav>
 
       <p class="tags">
         <span class="tag-type">{TYPE_LABEL[d.type]}</span>
-        {d.topics.filter((t) => t.id !== 'news').map((t) => topicMap.get(t.id)?.data.inNav
-          ? <a class="tag-chip" href={topicUrl(t.id)}>{topicMap.get(t.id)?.data.name}</a>
-          : <span class="tag-chip">{topicMap.get(t.id)?.data.name}</span>)}
+        {d.topics.filter((t) => t.id !== 'news').map((t) => { const tp = topicMap.get(t.id)!; const href = topicLink(tp); return href ? <a class="tag-chip" href={href}>{tp.data.name}</a> : <span class="tag-chip">{tp.data.name}</span>; })}
       </p>
       <h1 class="title"><span data-split="load">{d.title}</span></h1>
       <p class="meta-row" data-after-title>
@@ -118,7 +116,7 @@ const schema = d.type === 'video' && d.youtube
           {related.map((p) => (
             <li>
               <a href={postUrl(p)}>
-                <span class="rel-img"><MediaPlaceholder type="image" ratio="16 / 9" label="Thumbnail" src={p.data.image ?? topicMap.get(primaryTopic(p))?.data.image} /></span>
+                <span class="rel-img"><MediaPlaceholder type="image" ratio="16 / 9" label="Thumbnail" src={postThumb(p, topicMap)} /></span>
                 <span class="tag-type">{TYPE_LABEL[p.data.type]}</span>
                 <span class="rel-t">{p.data.title}</span>
               </a>

@@ -1,7 +1,7 @@
 ---
 type: news
 title: "[News brief headline: disclosure update]"
-date: 2026-11-20
+date: 2000-01-01
 summary: "[One- or two-sentence summary.]"
 topics: ["ufos-abductions","news"]
 readTime: 4 min read

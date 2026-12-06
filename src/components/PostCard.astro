@@ -1,15 +1,13 @@
 ---
 import MediaPlaceholder from './MediaPlaceholder.astro';
-import { postUrl, TYPE_LABEL, displayDate, postLength, primaryTopic, type Post, type Topic } from '../lib/content';
+import { postUrl, TYPE_LABEL, displayDate, postLength, primaryTopic, postThumb, type Post, type Topic } from '../lib/content';
 
 interface Props { post: Post; topics: Map<string, Topic>; layout?: 'grid' | 'row'; i?: number }
 const { post, topics, layout = 'grid', i = 0 } = Astro.props;
 const d = post.data;
 const topicName = topics.get(primaryTopic(post))?.data.name;
 const mediaLabel = { video: 'Video thumbnail', article: 'Article image', news: 'News image', 'case-file': 'Case file image' }[d.type];
-const ytId = d.youtube?.match(/(?:youtu\.be\/|v=|embed\/|live\/)([\w-]{11})/)?.[1];
-// Own image → YouTube thumbnail → the topic's poster art (so no card is ever an empty box).
-const thumb = d.image ?? (ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : topics.get(primaryTopic(post))?.data.image);
+const thumb = postThumb(post, topics);
 ---
 <article class:list={['card', `card--${layout}`]} data-type={d.type} data-reveal style={`--i:${i % 3}`}>
   <div class="thumb">

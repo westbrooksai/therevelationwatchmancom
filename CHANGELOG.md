@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Added — 75 YouTube videos
+- One video page per unique video from the owner's lists (Antichrist, False Prophet, Revelation, Enoch, Nephilim, UFOs, Prophecy Tracker, News), with real titles, dates, lengths and descriptions from YouTube; each tagged with every topic it was listed under. First link per topic = that hub's Start Here video.
+- `npm run videos` re-imports from `scripts/youtube/links.txt`.
+- Prophecy Tracker page gets a "Teaching on the timeline" video list; new `prophecy-tracker` tag links to /tracker.
+- Shared `postThumb` helper: YouTube thumbnails on cards, related posts and the Latest Broadcast card.
+- Sample placeholder videos removed; remaining sample articles/news sorted below real content.
+
 ### Added — Portrait
 - West Brooks headshot (circle crop, `public/brand/west-brooks.webp`) on the About page and the home About strip.
 

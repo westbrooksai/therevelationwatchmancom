@@ -4,7 +4,8 @@ import PageBanner from '../../components/PageBanner.astro';
 import Timeline from '../../components/Timeline.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Icon from '../../components/Icon.astro';
-import { getProphecies, getStatusCounts, getTopicMap, prophecyUrl, STATUS_META } from '../../lib/content';
+import PostList from '../../components/PostList.astro';
+import { getProphecies, getStatusCounts, getTopicMap, getPosts, prophecyUrl, STATUS_META } from '../../lib/content';
 
 const prophecies = (await getProphecies()).sort((a, b) => {
   const order = { fulfilled: 0, 'in-progress': 1, pending: 2 } as const;
@@ -14,6 +15,7 @@ const counts = await getStatusCounts();
 const topicMap = await getTopicMap();
 const topicsUsed = [...new Set(prophecies.map((p) => p.data.topic.id))].map((id) => topicMap.get(id)!).filter(Boolean);
 const latest = prophecies.reduce((m, p) => (p.data.updated > m ? p.data.updated : m), new Date(0));
+const trackerVideos = await getPosts((p) => p.data.topics.some((t) => t.id === 'prophecy-tracker'));
 const anySample = prophecies.some((p) => p.data.sample);
 const statuses = [
   { key: 'fulfilled', label: 'Fulfilled' },
@@ -89,6 +91,12 @@ const statuses = [
     <p id="result-count" class="meta count" aria-live="polite" data-count-label></p>
     {anySample && <p class="meta">Sample entries for layout only. Replace with your own list, statuses and dates.</p>}
   </section>
+
+  {trackerVideos.length > 0 && (
+    <div class="container videos">
+      <PostList posts={trackerVideos} topics={topicMap} heading="Teaching on the timeline" headingId="tl-videos" filter="none" page={6} />
+    </div>
+  )}
 </Base>
 
 <style>
@@ -96,7 +104,8 @@ const statuses = [
   .stats li { display: grid; gap: 0.35rem; min-width: 130px; padding: 1rem 1.1rem; border-radius: var(--radius); background: rgb(11 14 19 / 0.6); border: 1px solid var(--border); backdrop-filter: blur(8px); }
   .num { font-family: var(--font-display); font-size: var(--step-3); font-weight: 600; line-height: 1; color: var(--c); font-variant-numeric: tabular-nums; }
   .section-sm { padding-top: clamp(3rem, 6vw, 4.5rem); }
-  .table-wrap { padding-bottom: var(--section); }
+  .table-wrap { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
+  .videos { padding-bottom: var(--section); }
   .h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
   .tl-panel { margin-top: 1.5rem; padding: clamp(1.25rem, 3vw, 2rem); }
 

@@ -14,7 +14,11 @@ const TYPE_BASE: Record<PostType, string> = {
   'case-file': 'case-files',
 };
 export const postUrl = (p: Post) => `/${TYPE_BASE[p.data.type]}/${p.id}`;
-export const topicUrl = (id: string) => (id === 'news' ? '/news' : `/${id}`);
+/* Tags that are not hubs but still have a page of their own. */
+const TAG_PAGES: Record<string, string> = { news: '/news', 'prophecy-tracker': '/tracker' };
+export const topicUrl = (id: string) => TAG_PAGES[id] ?? `/${id}`;
+/** URL for a topic tag, or null when the tag has no page (e.g. Israel, End-Time Signs). */
+export const topicLink = (t: Topic) => (t.data.inNav || TAG_PAGES[t.id] ? topicUrl(t.id) : null);
 export const prophecyUrl = (id: string) => `/tracker/${id}`;
 
 /* ---------- Labels ---------- */
@@ -68,7 +72,8 @@ export async function getStatusCounts() {
 
 /** The first topic on a post that is a real hub (not the generic "news" tag). */
 export function primaryTopic(p: Post) {
-  return p.data.topics.find((t) => t.id !== 'news')?.id ?? p.data.topics[0].id;
+  const tags = ['news', 'prophecy-tracker'];
+  return p.data.topics.find((t) => !tags.includes(t.id))?.id ?? p.data.topics[0].id;
 }
 
 /* ---------- Site settings (move to CMS "Site settings" singleton later) ---------- */
@@ -91,3 +96,13 @@ export const SITE = {
     { name: 'Facebook', url: 'https://www.facebook.com/therevelationwatchman/' },
   ],
 };
+
+/* ---------- Thumbnails ---------- */
+export const youtubeId = (u?: string) => u?.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/)?.[1] ?? null;
+/** Best image for a post: its own image → its YouTube thumbnail → its topic's poster. */
+export function postThumb(p: Post, topics: Map<string, Topic>) {
+  if (p.data.image) return p.data.image;
+  const id = youtubeId(p.data.youtube);
+  if (id) return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+  return topics.get(primaryTopic(p))?.data.image;
+}

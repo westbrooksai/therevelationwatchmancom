@@ -10,3 +10,4 @@ dist/
 .impeccable/mocks/
 .impeccable/review/
 .impeccable/config.local.json
+scripts/youtube/meta.json

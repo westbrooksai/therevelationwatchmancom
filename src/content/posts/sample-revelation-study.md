@@ -1,7 +1,7 @@
 ---
 type: article
 title: "[Article title: Revelation chapter study]"
-date: 2026-11-26
+date: 2000-01-01
 summary: "[One- or two-sentence summary.]"
 topics: ["book-of-revelation"]
 readTime: 8 min read

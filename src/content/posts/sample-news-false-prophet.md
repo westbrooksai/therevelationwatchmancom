@@ -1,7 +1,7 @@
 ---
 type: news
 title: "[News brief headline tied to a prophecy]"
-date: 2026-11-28
+date: 2000-01-01
 summary: "[One- or two-sentence summary.]"
 topics: ["false-prophet","news"]
 readTime: 3 min read

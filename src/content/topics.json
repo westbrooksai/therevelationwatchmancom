@@ -144,6 +144,15 @@
     ]
   },
   {
+    "id": "prophecy-tracker",
+    "name": "Prophecy Tracker",
+    "short": "Fulfilled & unfulfilled prophecy",
+    "order": 8.5,
+    "inNav": false,
+    "intro": "Every prophecy we watch, with its Scripture, its status and the evidence.",
+    "keyScriptures": []
+  },
+  {
     "id": "news",
     "name": "News",
     "short": "Current events through Scripture",

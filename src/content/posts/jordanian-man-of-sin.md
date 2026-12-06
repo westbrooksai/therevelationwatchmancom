@@ -1,7 +1,7 @@
 ---
 type: case-file
 title: "The Jordanian Man of Sin: The Full Dossier"
-date: 2026-11-18
+date: 2000-01-01
 summary: "[Summary of the long-form evidence page. Lineage, Scripture, timeline, all in one place and kept up to date with a changelog.]"
 topics: ["antichrist"]
 readTime: 15 min read

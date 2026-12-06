@@ -9,7 +9,7 @@ import Icon from '../components/Icon.astro';
 import Timeline from '../components/Timeline.astro';
 import {
   getPosts, getNavTopics, getTopicMap, getStatusCounts,
-  postUrl, topicUrl, displayDate, postLength, STATUS_META, SITE,
+  postUrl, topicUrl, displayDate, postLength, postThumb, STATUS_META, SITE,
 } from '../lib/content';
 
 const posts = await getPosts((p) => p.data.type !== 'case-file');
@@ -54,7 +54,7 @@ const stats = [
 
         {hero && (
           <a class="broadcast" href={postUrl(hero)} data-after-title>
-            <span class="b-thumb"><MediaPlaceholder type="video" label="" /><span class="b-play"><Icon name="play" size={18} /></span></span>
+            <span class="b-thumb"><MediaPlaceholder type="video" label="" src={postThumb(hero, topicMap)} /><span class="b-play"><Icon name="play" size={18} /></span></span>
             <span class="b-text">
               <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Latest broadcast</span>
               <span class="b-title">{hero.data.title}</span>

@@ -24,7 +24,10 @@ const topicMap = await getTopicMap();
 const navTopics = await getNavTopics();
 const posts = await getPosts((p) => p.data.topics.some((r) => r.id === topic.id));
 const caseFile = posts.find((p) => p.data.type === 'case-file');
-const cornerstone = posts.find((p) => p.data.type === 'video' && p.data.featured) ?? posts.find((p) => p.data.type === 'video');
+// Start Here: the owner's chosen video for this topic, else a featured one, else the newest.
+const cornerstone = posts.find((p) => p.data.cornerstoneFor.includes(topic.id))
+  ?? posts.find((p) => p.data.type === 'video' && p.data.featured)
+  ?? posts.find((p) => p.data.type === 'video');
 const feed = posts.filter((p) => p !== caseFile);
 
 const linkedIds = new Set(posts.flatMap((p) => p.data.prophecies.map((r) => r.id)));

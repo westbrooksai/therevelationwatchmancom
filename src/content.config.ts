@@ -64,7 +64,9 @@ const posts = defineCollection({
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
     meansForYou: z.string().optional(),
     changelog: z.array(z.object({ date: z.coerce.date(), note: z.string() })).default([]), // case files
-    featured: z.boolean().default(false), // hero / cornerstone / topic case file
+    featured: z.boolean().default(false), // hero / topic case file
+    cornerstoneFor: z.array(z.string()).default([]), // topic ids where this is the "Start Here" video
+    source: z.enum(['youtube', 'manual']).default('manual'), // youtube = generated from a YouTube link
     sample: z.boolean().default(false),
   }),
 });

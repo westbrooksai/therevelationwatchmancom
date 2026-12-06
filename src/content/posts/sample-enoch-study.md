@@ -1,7 +1,7 @@
 ---
 type: article
 title: "[Article title: Enoch study]"
-date: 2026-11-22
+date: 2000-01-01
 summary: "[One- or two-sentence summary.]"
 topics: ["book-of-enoch"]
 readTime: 10 min read

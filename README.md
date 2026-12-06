@@ -99,3 +99,11 @@ Clean URLs: `/antichrist`, `/news/<slug>`, `/videos/<slug>`, `/tracker/daniel-9-
 ## Deploy (Cloudflare Pages)
 
 Connect this repo in Cloudflare Pages → build command `npm run build`, output `dist`, add the env variables, then point the domain at it.
+
+## Adding YouTube videos
+
+1. Open `scripts/youtube/links.txt`. Under each `## topic-id` heading, paste YouTube links (one per line). Topic ids: `antichrist`, `false-prophet`, `book-of-revelation`, `book-of-enoch`, `nephilim-hybrids`, `ufos-abductions`, `prophecy-tracker`, `news`.
+2. Run `npm run videos`. It reads each video's real title, date, length and description from YouTube and writes one page per video in `src/content/posts/` (`source: youtube`), tagged with every topic it was listed under.
+3. The **first** link under a topic becomes that topic's "Start Here" video (`cornerstoneFor`).
+
+Re-running replaces only the generated video pages; hand-written posts are never touched.
