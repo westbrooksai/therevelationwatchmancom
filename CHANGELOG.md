@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed — Nephilim & Hybrids card
+- New poster generated (Higgsfield, GPT Image 2.6) as a variation of the owner's blue-suit hybrid image: the pair on a starship bridge with rows of identical figures behind them. Alternate version kept at `public/media/posters/alternates/nephilim-a.webp`.
+
 ### Changed — Owner imagery (corrected to match the owner's title cards)
 - Mapping now follows the old site's cards: News = newspaper, False Prophet = marble Pope, Antichrist = crowned portrait, Book of Revelation = The Falling Away full cover, Book of Enoch = giants, Prophecy Tracker = Vatican handshake, UFOs = pyramids craft, Nephilim & Hybrids = golden figure (old "Fulfilled Prophecies" card).
 - Full Falling Away cover (series title, subtitle, author) replaces the cropped cover site-wide.
