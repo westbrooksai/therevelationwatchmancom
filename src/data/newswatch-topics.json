@@ -30,7 +30,11 @@
   {
     "id": "prince-hassan",
     "label": "Prince Hassan bin Talal",
-    "query": "\"Prince Hassan\" Jordan",
+    "query": [
+      "prince hassan bin talal jordan",
+      "prince hassan bin talal israel",
+      "prince hassan bin talal"
+    ],
     "match": [
       "prince hassan",
       "hassan bin talal"
@@ -38,7 +42,8 @@
     "hub": "antichrist",
     "prophecies": [
       "daniel-9-27"
-    ]
+    ],
+    "keepDays": 365
   },
   {
     "id": "jordan",

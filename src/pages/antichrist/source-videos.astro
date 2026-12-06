@@ -1,0 +1,110 @@
+---
+/* Prince Hassan bin Talal: a research library of public videos by other publishers, credited to each channel. */
+import Base from '../../layouts/Base.astro';
+import PageBanner from '../../components/PageBanner.astro';
+import SourceVideoCard from '../../components/SourceVideoCard.astro';
+import Icon from '../../components/Icon.astro';
+import lib from '../../data/source-videos-prince-hassan.json';
+import { getTopicMap } from '../../lib/content';
+
+const topic = (await getTopicMap()).get('antichrist')!;
+const videos = lib.videos;
+const picks = videos.filter((v) => v.pinned).length;
+const channels = new Set(videos.map((v) => v.channel)).size;
+const PAGE = 24;
+---
+<Base title="Prince Hassan bin Talal: Source Videos" description={`${videos.length} public videos of Prince Hassan bin Talal of Jordan in his own words, from ${channels} publishers including news outlets, universities and think tanks. Collected for research by The Revelation Watchman.`} image={topic.data.image}>
+  <PageBanner
+    title="Prince Hassan bin Talal: Source Videos"
+    eyebrow="Research library"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'The Antichrist', href: '/antichrist' }, { label: 'Source videos' }]}
+    intro={`${videos.length} public videos of Prince Hassan bin Talal of Jordan in his own words: interviews, speeches and news reports from ${channels} publishers, 2008 to today.`}
+    image={topic.data.image}
+    imageNote={topic.data.imageNote}
+    size="short"
+  />
+
+  <div class="container lib" data-lib data-page={PAGE}>
+    <p class="notice"><Icon name="info" size={18} /><span>These videos were published by other channels and are credited to them. They are collected here so you can hear Prince Hassan bin Talal in his own words and weigh the evidence yourself. Their publishers do not necessarily share the Watchman’s interpretation of Scripture. <a href="/antichrist">Read the Watchman’s teaching</a>.</span></p>
+
+    <div class="controls">
+      <div class="chips" role="group" aria-label="Show">
+        <button class="chip" aria-pressed="true" data-show="all">All · {videos.length}</button>
+        <button class="chip" aria-pressed="false" data-show="picks">Watchman’s picks · {picks}</button>
+      </div>
+      <div class="right">
+        <label class="visually-hidden" for="lib-q">Search titles and publishers</label>
+        <input id="lib-q" class="input" type="search" placeholder="Search titles and publishers" data-q />
+        <label class="visually-hidden" for="lib-sort">Sort</label>
+        <select id="lib-sort" class="input sort" data-sort>
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="long">Longest first</option>
+        </select>
+      </div>
+    </div>
+    <p class="meta result" aria-live="polite" data-result></p>
+
+    <ul role="list" class="grid" data-grid>
+      {videos.map((v) => (
+        <li data-pick={v.pinned ? '1' : '0'} data-date={v.published ?? ''} data-min={v.minutes} data-text={`${v.title} ${v.channel}`.toLowerCase()}>
+          <SourceVideoCard v={v} />
+        </li>
+      ))}
+    </ul>
+    <p class="empty" data-empty hidden>No videos match that search.</p>
+    <div class="more"><button class="btn" data-more hidden>Load more videos</button></div>
+  </div>
+</Base>
+
+<style>
+  .lib { padding-block: clamp(2rem, 4vw, 3rem) var(--section); }
+  .notice { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.85rem 1rem; border-radius: var(--radius); background: var(--gold-panel); border: 1px solid var(--gold-panel-border); font-size: 0.875rem; color: var(--text-2); }
+  .notice :global(svg) { color: var(--gold); flex: none; margin-top: 1px; }
+  .notice a { color: var(--gold); text-decoration: underline; text-underline-offset: 0.18em; }
+  .controls { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+  .right { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+  .right .input { width: auto; min-width: 220px; }
+  .sort { min-width: 160px !important; }
+  .result { margin-top: 0.75rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .grid > li { display: grid; }
+  .grid > li[hidden] { display: none; }
+  .empty { margin-top: 1rem; padding: 1.25rem; border: 1px dashed var(--border-strong); border-radius: var(--radius); color: var(--text-2); }
+  .more { display: flex; justify-content: center; margin-top: 1.75rem; }
+  @media (max-width: 640px) { .right, .right .input { width: 100%; } }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-lib]')!;
+  const grid = root.querySelector<HTMLElement>('[data-grid]')!;
+  const items = [...grid.children] as HTMLElement[];
+  const chips = [...root.querySelectorAll<HTMLButtonElement>('[data-show]')];
+  const q = root.querySelector<HTMLInputElement>('[data-q]')!;
+  const sort = root.querySelector<HTMLSelectElement>('[data-sort]')!;
+  const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
+  const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+  const result = root.querySelector<HTMLElement>('[data-result]')!;
+  const PAGE = Number(root.dataset.page);
+  let show = 'all', shown = PAGE;
+
+  function render() {
+    const term = q.value.trim().toLowerCase();
+    const by = sort.value;
+    const list = items
+      .filter((li) => (show === 'all' || li.dataset.pick === '1') && (!term || li.dataset.text!.includes(term)))
+      .sort((a, b) => by === 'long' ? +b.dataset.min! - +a.dataset.min! : by === 'old' ? a.dataset.date!.localeCompare(b.dataset.date!) : b.dataset.date!.localeCompare(a.dataset.date!));
+    items.forEach((li) => (li.hidden = true));
+    list.forEach((li) => grid.append(li)); // reorder
+    list.slice(0, shown).forEach((li) => (li.hidden = false));
+    more.hidden = list.length <= shown;
+    empty.hidden = list.length > 0;
+    result.textContent = `${list.length} ${list.length === 1 ? 'video' : 'videos'}`;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.show === show)));
+  }
+  chips.forEach((c) => c.addEventListener('click', () => { show = c.dataset.show!; shown = PAGE; render(); }));
+  q.addEventListener('input', () => { shown = PAGE; render(); });
+  sort.addEventListener('change', () => { shown = PAGE; render(); });
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+  render();
+</script>

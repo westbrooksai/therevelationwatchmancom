@@ -1,0 +1,61 @@
+---
+/* A video published by someone else: credited to its channel, plays in place (YouTube embed), never presented as the Watchman's. */
+import Icon from './Icon.astro';
+export interface SourceVideo { id: string; title: string; channel: string; channelId?: string; published: string | null; minutes: number; embeddable: boolean; pinned?: boolean }
+interface Props { v: SourceVideo }
+const { v } = Astro.props;
+const yt = `https://www.youtube.com/watch?v=${v.id}`;
+const date = v.published ? new Date(v.published + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : '';
+---
+<article class="sv" data-sv={v.id} data-embed={v.embeddable ? '1' : '0'} data-title={v.title}>
+  <div class="sv-media">
+    <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" decoding="async" width="320" height="180" />
+    {v.embeddable
+      ? <button class="sv-play" type="button" aria-label={`Play: ${v.title} (from ${v.channel})`}><Icon name="play" size={22} /></button>
+      : <a class="sv-play" href={yt} target="_blank" rel="noopener" aria-label={`Watch on YouTube: ${v.title} (from ${v.channel})`}><Icon name="play" size={22} /></a>}
+    <span class="sv-len">{v.minutes} min</span>
+  </div>
+  <div class="sv-body">
+    <h3 class="sv-title"><a href={yt} target="_blank" rel="noopener">{v.title}</a></h3>
+    <p class="sv-meta">
+      <span class="sv-by">Published by {v.channelId ? <a href={`https://www.youtube.com/channel/${v.channelId}`} target="_blank" rel="noopener">{v.channel}</a> : v.channel}</span>
+      {date && <span>{date}</span>}
+    </p>
+    {!v.embeddable && <p class="sv-note">The publisher only allows playback on YouTube.</p>}
+  </div>
+</article>
+
+<style>
+  .sv { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); transition: border-color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .sv:hover { border-color: var(--gold-panel-border); } }
+  .sv-media { position: relative; aspect-ratio: 16 / 9; background: var(--surface-raised); border-bottom: 1px solid var(--border); }
+  .sv-media img, .sv-media :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .sv-play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
+    background: var(--play); color: #fff; box-shadow: 0 0 0 3px rgb(255 255 255 / 0.18), 0 10px 26px -6px rgb(0 0 0 / 0.6); transition: transform 160ms var(--ease-out), background-color 200ms ease; }
+  .sv-play :global(svg) { margin-left: 3px; }
+  .sv-play:active { transform: scale(0.94); }
+  @media (hover: hover) and (pointer: fine) { .sv:hover .sv-play { background: var(--play-hover); transform: scale(1.06); } }
+  .sv-len { position: absolute; right: 0.5rem; bottom: 0.5rem; padding: 0.1rem 0.4rem; border-radius: 4px; background: rgb(0 0 0 / 0.75); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+  .sv-body { display: grid; gap: 0.45rem; padding: 0.85rem 0.95rem 1rem; }
+  .sv-title { font-family: var(--font-body); font-size: 0.975rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; }
+  .sv-title a { transition: color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .sv-title a:hover { color: var(--gold-hover); } }
+  .sv-meta { display: flex; flex-wrap: wrap; gap: 0.2rem 0.75rem; font-size: 0.8125rem; color: var(--text-3); }
+  .sv-by a { color: var(--text-2); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-color: var(--border-strong); }
+  .sv-note { font-size: 0.75rem; color: var(--text-3); }
+</style>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.sv button.sv-play');
+    if (!btn) return;
+    const card = btn.closest<HTMLElement>('[data-sv]')!;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${card.dataset.sv}?autoplay=1&rel=0`;
+    f.title = card.dataset.title || 'YouTube video';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    card.querySelector('.sv-media')!.replaceChildren(f);
+    f.focus();
+  });
+</script>

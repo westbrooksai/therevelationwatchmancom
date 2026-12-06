@@ -7,6 +7,8 @@ import YouTube from '../components/YouTube.astro';
 import MediaPlaceholder from '../components/MediaPlaceholder.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import Icon from '../components/Icon.astro';
+import SourceVideoCard from '../components/SourceVideoCard.astro';
+import hassanLib from '../data/source-videos-prince-hassan.json';
 import {
   getNavTopics, getPosts, getTopicMap, getProphecies, postUrl, topicUrl, prophecyUrl,
   displayDate, STATUS_META, type Topic,
@@ -89,6 +91,24 @@ const chapters = Array.from({ length: 22 }, (_, i) => i + 1);
         </aside>
       )}
 
+      {topic.id === 'antichrist' && (
+        <section class="src-vids" aria-labelledby="src-title">
+          <div class="src-head">
+            <div>
+              <p class="eyebrow">In his own words</p>
+              <h2 id="src-title" class="sub-h" data-split>Prince Hassan bin Talal: source videos</h2>
+              <p class="sub-p">Interviews, speeches and news reports by other publishers, credited to each channel, so you can weigh the evidence yourself.</p>
+            </div>
+            <a class="btn" href="/antichrist/source-videos">See all {hassanLib.videos.length} <Icon name="arrow" size={16} /></a>
+          </div>
+          <ul role="list" class="src-grid">
+            {hassanLib.videos.filter((v) => v.pinned).slice(0, 6).map((v) => <li><SourceVideoCard v={v} /></li>)}
+          </ul>
+        </section>
+      )}
+
+
+
       <PostList posts={feed} topics={topicMap} heading={`Latest on ${t.name.startsWith('The ') ? 'the ' + short : t.name}`} headingId="latest-title" />
     </div>
 
@@ -164,6 +184,9 @@ const chapters = Array.from({ length: 22 }, (_, i) => i + 1);
   .promo { padding: 1.5rem; display: grid; gap: 0.6rem; justify-items: start; }
   .promo .btn { margin-top: 0.5rem; }
 
+  .src-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; }
+  .src-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.9rem; margin-top: 1.25rem; }
+  .src-grid > li { display: grid; }
   .side { position: sticky; top: calc(var(--header-h) + 1.25rem); display: grid; gap: 1rem; }
   .box { padding: 1.25rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); display: grid; gap: 0.85rem; }
   .box-gold { background: var(--gold-panel); border-color: var(--gold-panel-border); }

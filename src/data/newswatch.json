@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-06T21:17:19.053Z",
+  "updated": "2026-12-06T21:44:02.877Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "847f0b617aab",
+      "title": "Netanyahu's Rival Says He Has Formed Government to Oust Him",
+      "summary": "Israeli opposition leader Gadi Eisenkot says he has formed a government and that Israel's Prime Minster Benjamin Netanyahu could be out of a job this week.",
+      "source": "TMZ",
+      "url": "https://www.tmz.com/2026/12/06/bibi-netanyahu-may-be-ousted-by-gadi-eisenkot/",
+      "image": "http://www.bing.com/th?id=ONUT.XJvJgx5wTWAxLnLzC3jI2w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T13:08:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
+      "id": "7ad9c13cf4ac",
+      "title": "Israel's Eisenkot forms government, moving closer to ousting Netanyahu",
+      "summary": "Former Israeli military chief Gadi Eisenkot said he had formed a government, moving him closer to ousting Prime Minister Benjamin Netanyahu.",
+      "source": "USA TODAY on MSN",
+      "url": "https://www.msn.com/en-us/news/other/israels-eisenkot-forms-government-moving-closer-to-ousting-netanyahu/ar-AA2iYMdi",
+      "image": "http://www.bing.com/th?id=ONUT.yWjg4fzfTeVGyydslE97Ag&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T12:46:02.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
     {
       "id": "a9cf053d5c70",
       "title": "BREAKING: Netanyahu Could Be Unseated as Israel’s Prime Minister Within Days, As Opposition Leader Declares He’s Formed New Government",
@@ -159,6 +185,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "35a7e747549e",
+      "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain",
+      "summary": "Former Israeli military chief Gadi Eisenkot announced that he has formed a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power following the country’s first ...",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl",
+      "image": "http://www.bing.com/th?id=ONUT.PGkIvJGkyOhwq9DxizkdUQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T11:14:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
       "id": "e78d6919b005",
       "title": "Avi Loeb: Secret aircraft may explain some UFO sightings",
       "summary": "Avi Loeb: Secret Aircraft May Explain Some UFO Sightings ...",
@@ -300,6 +339,45 @@
         "russia-iran"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
+    },
+    {
+      "id": "f404e3ffd220",
+      "title": "Israel's Eisenkot says ready for minority government to oust Netanyahu",
+      "summary": "Gadi Eisenkot, a former general who has vowed to unite a polarised Israel, said Sunday he had won enough support to unseat veteran leader Benjamin Netanyahu through an emergency, minority ...",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/live-news/20261206-israel-s-eisenkot-scrambles-as-deadline-approaches-on-unseating-netanyahu",
+      "image": "http://www.bing.com/th?id=ONUT.pvRqNvuFvu7DVTTvOjZiCg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-05T23:58:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
+      "id": "67306d557eb2",
+      "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
+      "summary": "Pope Leo on Sunday condemned recent attacks on civilians in Ukraine and renewed his call for an end to the war with Russia, while calling for an urgent humanitarian response to flooding in the Gaza ...",
+      "source": "Miami Herald",
+      "url": "https://www.miamiherald.com/news/nation-world/world/article318420787.html",
+      "image": "http://www.bing.com/th?id=ONUT.5uK0Oi1Tth8BqMPN6xbElg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-05T23:11:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
+      "id": "d9ebf32882d0",
+      "title": "IRAN SPY RING: Five Israelis, Including IDF Soldier, Indicted For Photographing Military Bases And Sensitive Sites",
+      "summary": "Five Israelis have been indicted on charges of spying for Iran after allegedly carrying out intelligence-gathering missions targeting Israeli military installations, sensitive security facilities, and the residences of security officials in exchange for cryptocurrency payments.",
+      "source": "The Yeshiva World",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2632736/iran-spy-ring-five-israelis-including-idf-soldier-indicted-for-photographing-military-bases-and-sensitive-sites.html",
+      "image": null,
+      "published": "2026-12-05T23:00:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
       "id": "eb3e847d9f7e",
@@ -458,6 +536,19 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
+      "id": "27d4152d2e56",
+      "title": "European Commission disburses nearly €1.8bn to Ukraine for drones and air defence",
+      "summary": "The European Commission has released €1.79 billion to help Ukraine procure drones, ammunition and air and missile defence systems, including European-made equipment.",
+      "source": "Ukrainska Pravda on MSN",
+      "url": "https://www.msn.com/en-us/news/other/european-commission-disburses-nearly-1-8bn-to-ukraine-for-drones-and-air-defence/ar-AA2iRjrF",
+      "image": "http://www.bing.com/th?id=ONUT.ujoxMdN6dB-vGQ_tsI76zg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-04T03:49:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
       "id": "10231e004a47",
       "title": "Six EU public banks to team up to create €500 million defence infrastructure funds",
       "summary": "BRUSSELS, Dec 4 (Reuters) - The European Investment Bank and five other EU state-owned promotional banks are expected to announce on Friday a plan to invest at least €500 million ($547 million) in two ...",
@@ -547,6 +638,19 @@
         "ufo"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
+    },
+    {
+      "id": "84055de2ad4a",
+      "title": "Russia reportedly aids Iran’s RD-250 engine push after Tehran drops 2,000 km missile cap",
+      "summary": "Russian engineers are helping Iran work on rocket-engine technology that could one day underpin ...",
+      "source": "Interesting Engineering on MSN",
+      "url": "https://www.msn.com/en-us/news/other/russia-reportedly-aids-iran-s-rd-250-engine-push-after-tehran-drops-2000-km-missile-cap/ar-AA2iM51f",
+      "image": "http://www.bing.com/th?id=ONUT.LVmJQQrO870Ur_9ELi8T8A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-03T03:53:56.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
       "id": "0f1dbb41a684",
@@ -939,6 +1043,32 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "7b9e5efe9ff6",
+      "title": "EU leaders fail to agree on Ukraine funding and long term budget deal",
+      "summary": "EU summit discussions concluded without a deal on a 45 billion euro loan for Ukraine or the 2028-2034 budget. Member states remain divided over spending priorities, deferring key financial decisions ...",
+      "source": "Asianet Newsable on MSN",
+      "url": "https://www.msn.com/en-in/news/other/eu-leaders-fail-to-agree-on-ukraine-funding-and-long-term-budget-deal/ar-AA2il2sH",
+      "image": "http://www.bing.com/th?id=ONUT.zyfO3-fL2XRR1fJWfHy1iA&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-26T23:30:07.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
+      "id": "e0dba7ad3272",
+      "title": "Thanksgiving dinner in Jerusalem brings a taste of home to lone soldiers serving Israel",
+      "summary": "More than 250 lone soldiers and National Service volunteers celebrated ‘Friendsgiving’ at the Nefesh B’Nefesh Aliyah Campus.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/thanksgiving-dinner-in-jerusalem-brings-a-taste-of-home-to-lone-soldiers-serving-israel",
+      "image": "http://www.bing.com/th?id=ONUT.yaOg89TFnmVSlk0kdzSZuw&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-26T16:00:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
       "id": "2dfa5bc7bffd",
       "title": "At odds over the EU budget, European leaders cut summit short - DW has more",
       "summary": "Even before they met, it was clear the gap between European leaders' demands for the EU budget would make negotiations difficult. They ended a summit meeting early and aim to agree on EU funding in ...",
@@ -976,6 +1106,19 @@
         "european-union"
       ],
       "firstSeen": "2026-12-06T21:17:19.053Z"
+    },
+    {
+      "id": "6731e577f49f",
+      "title": "EU Leaders Seek Bloc Consensus on $1.7 Trillion Budget, Ukraine Funding",
+      "summary": "Several member states have rejected European Council President António Costa’s revised seven-year budget proposal.",
+      "source": "NTD News",
+      "url": "https://www.ntd.com/eu-leaders-seek-bloc-consensus-on-1-7-trillion-budget-ukraine-funding_1187672.html",
+      "image": "http://www.bing.com/th?id=ONUT.BWLd69L5BLbjX-qxWWuYEQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-25T22:59:00.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
       "id": "31c92154c609",
@@ -1329,6 +1472,19 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
+      "id": "3b3573e4a02c",
+      "title": "Pentagon Releases New UFO Video, Secret Skinwalker Ranch Files And Bizarre Eyewitness Sketches",
+      "summary": "UFO passing over a US warship The Pentagon has released another batch of UFO files, including footage of a mysterious object flying past a Navy warship, ...",
+      "source": "BroBible",
+      "url": "https://brobible.com/culture/article/pentagon-releases-warship-skinwalker-ranch-ufo-files/",
+      "image": null,
+      "published": "2026-11-20T03:34:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
       "id": "59f2fd0af53d",
       "title": "After meeting Putin, Trump pressures Europe to defund Ukraine, accept Russian terms",
       "summary": "After the trilateral summit in Shenzhen, US President Donald Trump urged European leaders to defund Ukraine — a longstanding demand of Russian leader Vladimir Putin. In recent weeks, Trump has ...",
@@ -1457,6 +1613,84 @@
         "prince-hassan"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
+    },
+    {
+      "id": "7a8fe8e7aafc",
+      "title": "Jordan's Prince Hassan bin Talal: 'We are surrounded by frenemies'",
+      "summary": "Prince Hassan bin Talal of Jordan warns Sky's Yalda Hakim that his country risks being drawn into a regional conflict in the Middle East \"not of its own making\".",
+      "source": "Sky News",
+      "url": "https://news.sky.com/video/jordans-prince-hassan-bin-talal-we-are-surrounded-by-frenemies-13596330",
+      "image": null,
+      "published": "2026-10-07T16:46:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "36b6cacdd563",
+      "title": "Gaza conflict has been ‘managed rather than resolved’, says Prince Hassan",
+      "summary": "Sky’s Yalda Hakim spoke to Jordan’s Prince Hassan bin Talal about the conflict and how relations stand between the neighbouring countries.",
+      "source": "Sky News",
+      "url": "https://news.sky.com/video/gaza-conflict-has-been-managed-rather-than-resolved-says-prince-hassan-13596314",
+      "image": "http://www.bing.com/th?id=ONUT.zMa4xzw_MbSfaTDhQMXKkA&pid=News&w=640&h=360&c=14",
+      "published": "2026-10-07T15:20:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "78a738194625",
+      "title": "PRINCE EL HASSAN BIN TALAL",
+      "summary": "Follow this author to personalize your feed and get instant alerts. WHY FOLLOW? Update your preferences in Account Settings Personalized Content Follow this author to personalize your feed and get ...",
+      "source": "Time",
+      "url": "https://time.com/author/prince-el-hassan-bin-talal/",
+      "image": null,
+      "published": "2026-05-14T23:49:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "79f2aa91eadd",
+      "title": "Prince Hassan visits Circassian Tribal Council, discusses key issues",
+      "summary": "AMMAN — The Circassian Tribal Council of Jordan on Wednesday hosted HRH Prince Hassan bin Talal for an interactive dialogue. Prince Hassan was received by Council Chairman Kheiriddin Hakouz, Senator ...",
+      "source": "MSN",
+      "url": "https://www.msn.com/en-ae/news/featured/prince-hassan-visits-circassian-tribal-council-discusses-key-issues/ar-AA21zGOD",
+      "image": null,
+      "published": "2026-04-23T12:34:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "97a7b1555a65",
+      "title": "Prince Hassan attends launch of ‘National Scientific Research Priorities (2026–2035)’ project",
+      "summary": "AMMAN — HRH Prince El Hassan Bin Talal, president of the Higher Council for Science and Technology (HCST), on Monday attended the launch of the “National Scientific Research Priorities (2026–2035)” ...",
+      "source": "MSN",
+      "url": "https://www.msn.com/en-ae/society-culture-and-history/human-rights/prince-hassan-attends-launch-of-national-scientific-research-priorities-2026-2035-project/ar-AA1WxyDF",
+      "image": null,
+      "published": "2026-02-17T13:02:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "ae5256ea3533",
+      "title": "Prince Hassan, Princess Sarvath attend opening of photo exhibition, book launch on Gaza",
+      "summary": "AMMAN — HRH Prince El Hassan bin Talal, accompanied by HRH Princess Sarvath El Hassan, attended on Tuesday the opening of the photography exhibition and the launch of the book “Gaza: the Arab Gateway ...",
+      "source": "MSN",
+      "url": "https://www.msn.com/en-ae/news/featured/prince-hassan-princess-sarvath-attend-opening-of-photo-exhibition-book-launch-on-gaza/ar-AA1VbI9D",
+      "image": null,
+      "published": "2026-01-28T10:02:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-06T21:44:02.877Z"
     }
   ]
 }

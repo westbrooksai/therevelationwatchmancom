@@ -117,3 +117,10 @@ Re-running replaces only the generated video pages; hand-written posts are never
 - **Daily refresh:** `.github/workflows/newswatch.yml` runs at 6 AM Eastern, commits the updated file and the host redeploys. Run it any time from GitHub → Actions → "NewsWatch daily refresh" → Run workflow.
 - **Bookmarks** are personal to each visitor's browser.
 - Tests: `node tests/newswatch.test.mjs` (dev server running).
+
+## Source video libraries (other publishers)
+
+Videos published by other channels are never turned into "The Watchman" posts. They live in research libraries, credited to each channel and played via YouTube embed:
+
+- `/antichrist/source-videos`: Prince Hassan bin Talal (data: `src/data/source-videos-prince-hassan.json`; `pinned: true` = the Watchman's own picks, shown first on the Antichrist page).
+- To rebuild: put links in `scripts/source-videos/direct.txt` (and playlist entries in `playlist.json`), run `node scripts/source-videos/meta.mjs`, then regenerate the JSON. Videos from The Revelation Watchman channel go into `scripts/youtube/links.txt` instead.

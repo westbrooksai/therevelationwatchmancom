@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Added — Prince Hassan bin Talal research
+- NewsWatch searches for Prince Hassan are now "prince hassan bin talal jordan", "prince hassan bin talal israel" and "prince hassan bin talal" (19 relevant stories found); his stories are kept for a year (`keepDays`, new per-topic option).
+- Two more of the Watchman's own videos added to the Antichrist topic (77 video pages).
+- New `/antichrist/source-videos`: 100 public videos of Prince Hassan by 65 other publishers (2008–2026), credited to each channel, playable in place, with search, sort and "Watchman's picks". The Antichrist page shows six picks with a See all link. One off-topic playlist item (an audio Bible of Genesis) excluded.
+
 ### Added — NewsWatch daily news curation
 - `/newswatch`: keyword-curated headlines (Pope Francis, Vatican, Prince Hassan bin Talal, Jordan, 10 Kings of Europe, European Union, Israel, Iran + Israel, Russia + Iran, Netanyahu, Third Temple, UFO/UAP) with topic strip + counts (click again to reset), search, card grid, "Why it's on the watch" links to the related teaching and Tracker entries, per-browser bookmarks with a Saved view, Load more.
 - Free daily pipeline: `scripts/newswatch/fetch.mjs` (Bing News RSS, keyword-verified, de-duplicated, 30-day rolling archive) + GitHub Actions cron. Editable topics in `src/data/newswatch-topics.json`.

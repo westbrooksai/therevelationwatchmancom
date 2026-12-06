@@ -11,3 +11,4 @@ dist/
 .impeccable/review/
 .impeccable/config.local.json
 scripts/youtube/meta.json
+scripts/source-videos/meta.json

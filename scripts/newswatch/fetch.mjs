@@ -101,8 +101,10 @@ for (const topic of TOPICS) {
 }
 
 // Rolling archive: drop old stories, cap each topic, newest first.
-const cutoff = now.getTime() - KEEP_DAYS * 864e5;
-let items = [...byId.values()].filter((a) => new Date(a.published).getTime() >= cutoff);
+// Each topic may keep stories longer (keepDays), e.g. people who are rarely in the news.
+const keepFor = new Map(TOPICS.map((t) => [t.id, t.keepDays ?? KEEP_DAYS]));
+const age = (a) => (now.getTime() - new Date(a.published).getTime()) / 864e5;
+let items = [...byId.values()].filter((a) => age(a) <= Math.max(...a.topics.map((t) => keepFor.get(t) ?? KEEP_DAYS)));
 items.sort((a, b) => new Date(b.published) - new Date(a.published));
 const perTopic = {};
 items = items.filter((a) => {
