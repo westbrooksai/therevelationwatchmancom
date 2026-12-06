@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed — Video play button
+- Play buttons are red (`--play` token) with a white arrow and a soft halo, so they stand out on busy thumbnails; slightly larger (72px).
+- Large video embeds use YouTube's HD thumbnail (maxresdefault), falling back to the standard one when a video has none.
+
 ### Added — 75 YouTube videos
 - One video page per unique video from the owner's lists (Antichrist, False Prophet, Revelation, Enoch, Nephilim, UFOs, Prophecy Tracker, News), with real titles, dates, lengths and descriptions from YouTube; each tagged with every topic it was listed under. First link per topic = that hub's Start Here video.
 - `npm run videos` re-imports from `scripts/youtube/links.txt`.

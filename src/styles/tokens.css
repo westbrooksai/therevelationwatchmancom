@@ -30,6 +30,10 @@
   --pending: #d9a84e;
   --live: #e0645a;
 
+  /* Video play button (red for instant recognition on busy thumbnails) */
+  --play: #e02424;
+  --play-hover: #f23b3b;
+
   /* Type */
   --font-display: 'Cinzel Variable', 'Cinzel', 'Times New Roman', serif;
   --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
