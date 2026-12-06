@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Added — Portrait
+- West Brooks headshot (circle crop, `public/brand/west-brooks.webp`) on the About page and the home About strip.
+
 ### Fixed — Topic banners cropped heads
 - Hub banners now show the poster artwork whole at its 3:4 shape on the right, fading into the page over a blurred copy of itself, so heads and faces are never cut off. On phones the artwork sits above the title.
 
