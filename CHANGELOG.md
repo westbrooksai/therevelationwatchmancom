@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Fixed — Topic banners cropped heads
+- Hub banners now show the poster artwork whole at its 3:4 shape on the right, fading into the page over a blurred copy of itself, so heads and faces are never cut off. On phones the artwork sits above the title.
+
 ### Changed — Nephilim & Hybrids card
 - New poster generated (Higgsfield, GPT Image 2.6) as a variation of the owner's blue-suit hybrid image: the pair on a starship bridge with rows of identical figures behind them. Alternate version kept at `public/media/posters/alternates/nephilim-a.webp`.
 
