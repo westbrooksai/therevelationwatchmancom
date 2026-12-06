@@ -1,0 +1,203 @@
+---
+/**
+ * NewsWatch: daily keyword-curated headlines on the topics the Watchman follows.
+ * Data: src/data/newswatch.json (refreshed daily by scripts/newswatch/fetch.mjs via GitHub Actions).
+ * Every card links out to the original reporting. "Why it's on the watch" is rules-based (topic → teaching
+ * page and Tracker entries), never AI-written commentary. Bookmarks are personal (this browser only).
+ */
+import Base from '../layouts/Base.astro';
+import PageBanner from '../components/PageBanner.astro';
+import Icon from '../components/Icon.astro';
+import topicsCfg from '../data/newswatch-topics.json';
+import data from '../data/newswatch.json';
+import { getTopicMap, getProphecies, topicUrl, prophecyUrl } from '../lib/content';
+
+type Item = { id: string; title: string; summary: string; source: string; url: string; image: string | null; published: string; topics: string[] };
+const items = (data.items as Item[]).slice().sort((a, b) => +new Date(b.published) - +new Date(a.published));
+const siteTopics = await getTopicMap();
+const prophecies = new Map((await getProphecies()).map((p) => [p.id, p]));
+const cfg = new Map(topicsCfg.map((t) => [t.id, t]));
+const counts = Object.fromEntries(topicsCfg.map((t) => [t.id, items.filter((i) => i.topics.includes(t.id)).length]));
+const strip = topicsCfg.filter((t) => counts[t.id] > 0);
+
+/* Story with no photo (or a broken one) gets a topic-colored gradient, never an illustration. */
+const HUE: Record<string, number> = { 'pope-francis': 38, vatican: 45, 'prince-hassan': 12, jordan: 22, 'ten-kings': 215, 'european-union': 225, israel: 205, 'iran-israel': 0, 'russia-iran': 355, netanyahu: 200, 'third-temple': 42, ufo: 165 };
+const hueFor = (it: Item) => HUE[it.topics[0]] ?? 40;
+const updated = new Date(data.updated);
+const fmtUpdated = updated.toLocaleString('en-US', { month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York', timeZoneName: 'short' });
+const PAGE = 24;
+---
+<Base title="NewsWatch: Daily Headlines Through Scripture" description="The headlines the Watchman is following, gathered each morning by keyword: Pope Francis, Prince Hassan bin Talal, Jordan, the 10 kings of Europe, Israel, the Third Temple, UFOs and more.">
+  <PageBanner
+    title="NewsWatch"
+    eyebrow="Daily news curation"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'News', href: '/news' }, { label: 'NewsWatch' }]}
+    intro="The headlines the Watchman is following, gathered every morning by keyword and linked to the teaching and prophecies they touch. Read the original reporting, then test everything by Scripture."
+    video={{ src: '/media/stars.mp4', poster: '/media/stars.jpg' }}
+    size="short"
+  >
+    <p class="updated" data-after-title><span class="live" aria-hidden="true"></span>Updated {fmtUpdated} · {items.length} stories from the last 30 days</p>
+  </PageBanner>
+
+  <div class="container nw" data-nw data-page={PAGE}>
+    <p class="notice"><Icon name="info" size={18} /><span>Stories are selected automatically by keyword from public news sources. Inclusion is not endorsement, and the topic links point to the Watchman’s related teaching. Weigh everything against the Word (Acts 17:11).</span></p>
+
+    <div class="controls">
+      <div class="chips strip" role="group" aria-label="Filter by topic" data-strip>
+        <button class="chip" aria-pressed="true" data-topic="all">All · {items.length}</button>
+        {strip.map((t) => <button class="chip" aria-pressed="false" data-topic={t.id}>{t.label} · {counts[t.id]}</button>)}
+        <button class="chip saved" aria-pressed="false" data-topic="saved"><Icon name="bookmark" size={14} /> Saved · <span data-saved-count>0</span></button>
+      </div>
+      <div class="field search">
+        <label for="nw-q" class="visually-hidden">Search headlines and summaries</label>
+        <input id="nw-q" class="input" type="search" placeholder="Search headlines and summaries" autocomplete="off" data-q />
+      </div>
+    </div>
+    <p class="meta result" aria-live="polite" data-result></p>
+
+    <ul role="list" class="grid" data-grid>
+      {items.map((it) => {
+        const first = cfg.get(it.topics[0]);
+        const hubs = [...new Set(it.topics.map((t) => cfg.get(t)?.hub).filter(Boolean))] as string[];
+        const tracker = [...new Set(it.topics.flatMap((t) => cfg.get(t)?.prophecies ?? []))].map((id) => prophecies.get(id)).filter(Boolean);
+        return (
+          <li class="card" data-id={it.id} data-topics={it.topics.join(' ')} data-text={`${it.title} ${it.summary} ${it.source}`.toLowerCase()} data-published={it.published}>
+            <a class="img" href={it.url} target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true" style={`--h:${hueFor(it)}`}>
+              <span class="fb-art"><span class="fb-label">{cfg.get(it.topics[0])?.label}</span></span>
+              {it.image && <img src={it.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />}
+            </a>
+            <div class="body">
+              <p class="top">
+                {it.topics.map((t) => <span class="badge">{cfg.get(t)?.label}</span>)}
+                <time class="when" datetime={it.published} data-when>{new Date(it.published).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time>
+              </p>
+              <h2 class="title"><a href={it.url} target="_blank" rel="noopener nofollow">{it.title}</a></h2>
+              {it.summary && <p class="sum">{it.summary}</p>}
+              <p class="why"><span class="why-l">Why it’s on the watch:</span> matched <strong>{it.topics.map((t) => cfg.get(t)?.label).join(', ')}</strong>{(hubs.length > 0 || tracker.length > 0) && (<span>. Related: {[...hubs.map((h) => ({ href: topicUrl(h), label: siteTopics.get(h)?.data.name })), ...tracker.map((p) => ({ href: prophecyUrl(p!.id), label: p!.data.scripture }))].map((l, i) => (<span>{i > 0 ? ' · ' : ''}<a href={l.href}>{l.label}</a></span>))}</span>)}</p>
+              <div class="foot">
+                <span class="src">{it.source}</span>
+                <a class="read" href={it.url} target="_blank" rel="noopener nofollow">Read full article <Icon name="arrow" size={14} /><span class="visually-hidden"> (opens {it.source} in a new tab)</span></a>
+                <button class="bm" type="button" aria-pressed="false" data-bm aria-label={`Save “${it.title}”`}><Icon name="bookmark" size={18} /></button>
+              </div>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+    <div class="empty panel" data-empty hidden>
+      <p data-empty-text>No stories match. Try another word or topic.</p>
+    </div>
+    <div class="more"><button class="btn" data-more hidden>Load more stories</button></div>
+  </div>
+</Base>
+
+<style>
+  .updated { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.25rem; font-size: 0.875rem; color: var(--text-2); }
+  .live { width: 8px; height: 8px; border-radius: 50%; background: var(--fulfilled); box-shadow: 0 0 0 0 rgb(111 199 180 / 0.5); animation: pulse 2.4s var(--ease-out) infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(111 199 180 / 0.45); } 70%, 100% { box-shadow: 0 0 0 8px rgb(111 199 180 / 0); } }
+  .nw { padding-block: clamp(2rem, 4vw, 3rem) var(--section); }
+  .notice { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.85rem 1rem; border-radius: var(--radius); background: var(--gold-panel); border: 1px solid var(--gold-panel-border); font-size: 0.875rem; color: var(--text-2); }
+  .notice :global(svg) { color: var(--gold); flex: none; margin-top: 1px; }
+  .controls { display: grid; grid-template-columns: 1fr minmax(220px, 320px); gap: 1rem; align-items: start; margin-top: 1.5rem; }
+  .strip { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.4rem; scrollbar-width: thin; mask-image: linear-gradient(90deg, #000 92%, transparent); }
+  .strip .chip { flex: none; display: inline-flex; align-items: center; gap: 0.35rem; }
+  .saved { border-color: var(--gold-panel-border); }
+  .result { margin-top: 0.75rem; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem; margin-top: 1rem; }
+  .card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); transition: border-color 200ms ease, transform 240ms var(--ease-out); }
+  .card[hidden] { display: none; }
+  @media (hover: hover) and (pointer: fine) { .card:hover { border-color: var(--gold-panel-border); transform: translateY(-2px); } .card:hover .title a { color: var(--gold-hover); } }
+  .img { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--border); }
+  .img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fb-art { position: absolute; inset: 0; display: grid; place-items: end start; padding: 0.9rem 1rem;
+    background: radial-gradient(120% 90% at 100% 0%, hsl(var(--h) 45% 32% / 0.85), transparent 60%), linear-gradient(135deg, hsl(var(--h) 30% 14%), #0f1218 70%); }
+  .fb-art::after { content: ''; position: absolute; right: 0.9rem; top: 0.9rem; width: 44px; height: 44px; opacity: 0.35; background: url(/brand/logo-badge-112.webp) center / contain no-repeat; }
+  .fb-label { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: 0.04em; color: rgb(236 232 223 / 0.85); }
+  .body { display: flex; flex-direction: column; gap: 0.6rem; padding: 1rem 1.1rem 1.1rem; flex: 1; }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; }
+  .badge { padding: 0.15rem 0.45rem; border-radius: 4px; background: var(--gold-tint); color: var(--gold); font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .when { margin-left: auto; font-size: 0.75rem; color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .title { font-family: var(--font-body); font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; }
+  .title a { transition: color 200ms ease; }
+  .sum { font-size: 0.9rem; color: var(--text-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .why { padding: 0.55rem 0.7rem; border-radius: var(--radius-sm); background: rgb(217 168 78 / 0.08); border: 1px solid rgb(217 168 78 / 0.2); font-size: 0.8125rem; color: #e8cf94; }
+  .why-l { font-weight: 700; color: var(--gold); }
+  .why strong { font-weight: 600; color: var(--text); }
+  .why a { color: var(--gold); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-color: rgb(217 168 78 / 0.4); }
+  .foot { display: flex; align-items: center; gap: 0.75rem; margin-top: auto; padding-top: 0.4rem; }
+  .src { font-size: 0.8125rem; color: var(--text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .read { margin-left: auto; display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.8125rem; font-weight: 600; color: var(--gold); white-space: nowrap; transition: gap 200ms var(--ease-out), color 200ms ease; }
+  @media (hover: hover) and (pointer: fine) { .read:hover { gap: 0.5rem; color: var(--gold-hover); } }
+  .bm { display: grid; place-items: center; width: 36px; height: 36px; flex: none; border-radius: 50%; border: 1px solid var(--border-strong); color: var(--text-2); transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 140ms var(--ease-out); }
+  .bm:active { transform: scale(0.92); }
+  .bm[aria-pressed='true'] { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); }
+  .bm[aria-pressed='true'] :global(path) { fill: currentColor; }
+  .empty { margin-top: 1rem; padding: 1.5rem; color: var(--text-2); }
+  .more { display: flex; justify-content: center; margin-top: 1.75rem; }
+  @media (max-width: 760px) { .controls { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-nw]')!;
+  const cards = [...root.querySelectorAll<HTMLElement>('.card')];
+  const chips = [...root.querySelectorAll<HTMLButtonElement>('[data-strip] .chip')];
+  const q = root.querySelector<HTMLInputElement>('[data-q]')!;
+  const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
+  const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+  const emptyText = root.querySelector<HTMLElement>('[data-empty-text]')!;
+  const result = root.querySelector<HTMLElement>('[data-result]')!;
+  const savedCount = root.querySelector<HTMLElement>('[data-saved-count]')!;
+  const PAGE = Number(root.dataset.page);
+  const KEY = 'trw-newswatch-saved';
+  let topic = 'all', shown = PAGE;
+  let saved = new Set<string>();
+  try { const s = JSON.parse(localStorage.getItem(KEY) ?? '[]'); if (Array.isArray(s)) saved = new Set(s.filter((x) => typeof x === 'string')); } catch {}
+
+  // Friendly relative dates in the reader's own time zone.
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  root.querySelectorAll<HTMLTimeElement>('[data-when]').forEach((t) => {
+    const d = new Date(t.dateTime); const day = new Date(d); day.setHours(0, 0, 0, 0);
+    const diff = Math.round((+today - +day) / 864e5);
+    t.textContent = diff === 0 ? 'Today' : diff === 1 ? 'Yesterday' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  });
+
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {} savedCount.textContent = String(saved.size); }
+
+  function render() {
+    const term = q.value.trim().toLowerCase();
+    const match = cards.filter((c) =>
+      (topic === 'all' || (topic === 'saved' ? saved.has(c.dataset.id!) : c.dataset.topics!.split(' ').includes(topic))) &&
+      (!term || c.dataset.text!.includes(term)));
+    cards.forEach((c) => (c.hidden = true));
+    match.slice(0, shown).forEach((c) => (c.hidden = false));
+    more.hidden = match.length <= shown;
+    empty.hidden = match.length > 0;
+    emptyText.textContent = topic === 'saved' && !term ? 'Nothing saved yet. Tap the bookmark on any story to keep it here.' : 'No stories match. Try another word or topic.';
+    result.textContent = `${match.length} ${match.length === 1 ? 'story' : 'stories'}${term ? ` matching “${q.value.trim()}”` : ''}`;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.topic === topic)));
+  }
+
+  chips.forEach((c) => c.addEventListener('click', () => {
+    topic = c.dataset.topic === topic && topic !== 'all' ? 'all' : c.dataset.topic!; // click again to return to All
+    shown = PAGE; render();
+  }));
+  q.addEventListener('input', () => { shown = PAGE; render(); });
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+
+  cards.forEach((c) => {
+    const b = c.querySelector<HTMLButtonElement>('[data-bm]')!;
+    const title = c.querySelector('.title')!.textContent!.trim();
+    const set = (on: boolean) => { b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', `${on ? 'Remove from saved' : 'Save'}: ${title}`); };
+    set(saved.has(c.dataset.id!));
+    b.addEventListener('click', () => {
+      const id = c.dataset.id!;
+      saved.has(id) ? saved.delete(id) : saved.add(id);
+      set(saved.has(id)); persist();
+      if (topic === 'saved') render(); // un-saving removes it from the Saved view instantly
+    });
+  });
+
+  persist(); render();
+</script>

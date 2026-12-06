@@ -107,3 +107,13 @@ Connect this repo in Cloudflare Pages → build command `npm run build`, output 
 3. The **first** link under a topic becomes that topic's "Start Here" video (`cornerstoneFor`).
 
 Re-running replaces only the generated video pages; hand-written posts are never touched.
+
+## NewsWatch (daily headlines)
+
+`/newswatch` shows the headlines the Watchman follows, gathered by keyword every morning.
+
+- **Topics** live in `src/data/newswatch-topics.json`: a label, one or more Bing News searches (`query`), the words a story must contain (`match`, optional `requireAll`), and the related teaching page (`hub`) and Tracker entries (`prophecies`). Edit this file to add, remove or retune topics.
+- **Fetching:** `npm run news` searches each topic, keeps only stories whose headline or summary contains the keywords, merges duplicates (one card, several topic badges) and keeps a rolling 30-day archive in `src/data/newswatch.json`. Headlines, summaries (publisher excerpts), sources, dates and links come straight from the feed; nothing is AI-written.
+- **Daily refresh:** `.github/workflows/newswatch.yml` runs at 6 AM Eastern, commits the updated file and the host redeploys. Run it any time from GitHub → Actions → "NewsWatch daily refresh" → Run workflow.
+- **Bookmarks** are personal to each visitor's browser.
+- Tests: `node tests/newswatch.test.mjs` (dev server running).

@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "videos": "node scripts/youtube/fetch.cjs && node scripts/youtube/generate.cjs src/content/posts"
+    "videos": "node scripts/youtube/fetch.cjs && node scripts/youtube/generate.cjs src/content/posts",
+    "news": "node scripts/newswatch/fetch.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

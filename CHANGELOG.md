@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added — NewsWatch daily news curation
+- `/newswatch`: keyword-curated headlines (Pope Francis, Vatican, Prince Hassan bin Talal, Jordan, 10 Kings of Europe, European Union, Israel, Iran + Israel, Russia + Iran, Netanyahu, Third Temple, UFO/UAP) with topic strip + counts (click again to reset), search, card grid, "Why it's on the watch" links to the related teaching and Tracker entries, per-browser bookmarks with a Saved view, Load more.
+- Free daily pipeline: `scripts/newswatch/fetch.mjs` (Bing News RSS, keyword-verified, de-duplicated, 30-day rolling archive) + GitHub Actions cron. Editable topics in `src/data/newswatch-topics.json`.
+- Stories without a photo get a topic-colored gradient card; illustrations are never used as news images. Links from the News page and footer.
+- Test: `tests/newswatch.test.mjs` (12/12 passing).
+
 ### Added — Revelation & Daniel 8 Timeline Explorer
 - Interactive explorer on the Tracker page (`/tracker#timeline-explorer`), built to `docs/timeline-explorer-spec.pdf`: two timelines on one shared day scale (2,520 days; 220-day lead-in + 2,300 days), 42 selectable markers, vector icons (crowned rider, Solomon's Temple, two witnesses, seals, trumpets, bowls) with wheat, solar-eclipse and blood-moon association markers.
 - Synchronized selection (mouse, touch, keyboard incl. arrow keys), day slider with cursor and Daniel-day readout, zoom (Fit/150/200/300%) with horizontal scroll, numeric placement editing with order/phase validation, S3 locked at day 220, saved in this browser with validation on load, Reset, Export JSON (`watchman-timeline.json`), 2028/2033 calendar reference cards.

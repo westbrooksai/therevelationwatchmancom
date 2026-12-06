@@ -20,6 +20,10 @@ const chips = (await getNavTopics()).filter((t) => used.has(t.id)).map((t) => ({
     image={topicMap.get('news')?.data.image}
   />
   <div class="container wrap">
+    <a class="nw-call panel-gold" href="/newswatch">
+      <span><span class="eyebrow">Updated every morning</span><span class="nw-t">NewsWatch: today’s headlines on the watch</span><span class="nw-p">Pope Francis, Prince Hassan, Jordan, the 10 kings of Europe, Israel, the Third Temple, UFOs and more, gathered daily and linked to the prophecies they touch.</span></span>
+      <span class="btn btn-gold">Open NewsWatch</span>
+    </a>
     <PostList posts={posts} topics={topicMap} heading="Latest briefs" headingId="briefs-title" filter="topic" topicChips={chips} page={8} />
     <aside class="side panel-gold">
       <h2 class="h">News alerts</h2>
@@ -30,6 +34,11 @@ const chips = (await getNavTopics()).filter((t) => used.has(t.id)).map((t) => ({
 </Base>
 
 <style>
+  .nw-call { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding: 1.25rem 1.4rem; transition: border-color 200ms ease; }
+  .nw-call > span:first-child { display: grid; gap: 0.35rem; max-width: 62ch; }
+  .nw-t { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; }
+  .nw-p { color: var(--text-2); font-size: 0.9375rem; }
+  @media (hover: hover) and (pointer: fine) { .nw-call:hover { border-color: var(--gold); } }
   .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(2rem, 4vw, 3.5rem); padding-block: clamp(2.5rem, 5vw, 4rem) var(--section); align-items: start; }
   .side { position: sticky; top: calc(var(--header-h) + 1.25rem); padding: 1.4rem; display: grid; gap: 0.75rem; }
   .h { font-size: 1.25rem; }

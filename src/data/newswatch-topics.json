@@ -1,0 +1,183 @@
+[
+  {
+    "id": "pope-francis",
+    "label": "Pope Francis",
+    "query": "\"Pope Francis\"",
+    "match": [
+      "pope francis",
+      "francis"
+    ],
+    "hub": "false-prophet",
+    "prophecies": [
+      "2-thessalonians-2-3",
+      "revelation-13-16"
+    ]
+  },
+  {
+    "id": "vatican",
+    "label": "Vatican",
+    "query": "Vatican pope",
+    "match": [
+      "vatican",
+      "holy see",
+      "pope"
+    ],
+    "hub": "false-prophet",
+    "prophecies": [
+      "2-thessalonians-2-3"
+    ]
+  },
+  {
+    "id": "prince-hassan",
+    "label": "Prince Hassan bin Talal",
+    "query": "\"Prince Hassan\" Jordan",
+    "match": [
+      "prince hassan",
+      "hassan bin talal"
+    ],
+    "hub": "antichrist",
+    "prophecies": [
+      "daniel-9-27"
+    ]
+  },
+  {
+    "id": "jordan",
+    "label": "Jordan",
+    "query": "Jordan Amman \"King Abdullah\"",
+    "match": [
+      "jordan",
+      "amman",
+      "king abdullah"
+    ],
+    "hub": "antichrist",
+    "prophecies": [
+      "daniel-9-27"
+    ]
+  },
+  {
+    "id": "ten-kings",
+    "label": "10 Kings of Europe",
+    "query": [
+      "\"European army\"",
+      "\"coalition of the willing\" Europe",
+      "\"ten kings\" Europe",
+      "EU defence leaders summit"
+    ],
+    "match": [
+      "ten kings",
+      "10 kings",
+      "european army",
+      "coalition of the willing",
+      "european leaders",
+      "eu leaders"
+    ],
+    "hub": "book-of-revelation",
+    "prophecies": []
+  },
+  {
+    "id": "european-union",
+    "label": "European Union",
+    "query": [
+      "\"European Union\" leaders",
+      "EU defence"
+    ],
+    "match": [
+      "european union",
+      " eu ",
+      "eu's",
+      "brussels",
+      "european commission"
+    ],
+    "hub": "book-of-revelation",
+    "prophecies": []
+  },
+  {
+    "id": "israel",
+    "label": "Israel",
+    "query": "Israel Jerusalem",
+    "match": [
+      "israel",
+      "jerusalem"
+    ],
+    "hub": null,
+    "prophecies": [
+      "isaiah-66-8",
+      "luke-21-24"
+    ]
+  },
+  {
+    "id": "iran-israel",
+    "label": "Iran + Israel",
+    "query": "Iran Israel",
+    "match": [
+      "iran"
+    ],
+    "requireAll": [
+      "israel"
+    ],
+    "hub": null,
+    "prophecies": []
+  },
+  {
+    "id": "russia-iran",
+    "label": "Russia + Iran",
+    "query": "Russia Iran",
+    "match": [
+      "russia",
+      "moscow",
+      "putin"
+    ],
+    "requireAll": [
+      "iran"
+    ],
+    "hub": null,
+    "prophecies": []
+  },
+  {
+    "id": "netanyahu",
+    "label": "Netanyahu",
+    "query": "Netanyahu",
+    "match": [
+      "netanyahu"
+    ],
+    "hub": null,
+    "prophecies": []
+  },
+  {
+    "id": "third-temple",
+    "label": "Third Temple",
+    "query": [
+      "\"Temple Mount\"",
+      "\"Third Temple\"",
+      "\"red heifer\" Israel"
+    ],
+    "match": [
+      "third temple",
+      "temple mount",
+      "red heifer"
+    ],
+    "hub": "book-of-revelation",
+    "prophecies": [
+      "revelation-11-1"
+    ]
+  },
+  {
+    "id": "ufo",
+    "label": "UFO / UAP",
+    "query": [
+      "UFO",
+      "UAP disclosure"
+    ],
+    "match": [
+      "ufo",
+      "uap",
+      "unidentified anomalous",
+      "unidentified aerial",
+      "alien"
+    ],
+    "hub": "ufos-abductions",
+    "prophecies": [
+      "matthew-24-37"
+    ]
+  }
+]

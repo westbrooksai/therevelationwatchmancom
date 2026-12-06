@@ -1,0 +1,37 @@
+# NewsWatch: refresh the daily headlines every morning and commit them, which redeploys the site.
+name: NewsWatch daily refresh
+
+on:
+  schedule:
+    - cron: '0 11 * * *'   # 11:00 UTC = 6:00 AM Eastern (standard time)
+  workflow_dispatch: {}     # "Run workflow" button in GitHub → Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newswatch
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch today's headlines
+        run: node scripts/newswatch/fetch.mjs
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- src/data/newswatch.json; then
+            echo "No new stories."
+            exit 0
+          fi
+          git config user.name "newswatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/newswatch.json
+          git commit -m "NewsWatch: daily refresh $(date -u +%Y-%m-%d)"
+          git push
