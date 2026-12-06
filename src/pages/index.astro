@@ -22,8 +22,8 @@ const PAGE = 6;
 
 const posters = [
   ...navTopics.map((t) => ({ name: t.data.name, sub: t.data.short, href: topicUrl(t.id), img: t.data.image, note: t.data.imageNote })),
-  { name: 'Prophecy Tracker', sub: 'Fulfilled & unfulfilled prophecy', href: '/tracker', img: '/media/posters/tracker.webp', note: 'Illustration' },
-  { name: 'News', sub: 'Current events through Scripture', href: '/news', img: topicMap.get('news')?.data.image },
+  { name: 'Prophecy Tracker', sub: 'Fulfilled & unfulfilled prophecy', href: '/tracker', img: '/media/posters/tracker.webp' },
+  { name: 'News', sub: 'Current events through Scripture', href: '/news', img: topicMap.get('news')?.data.image, note: topicMap.get('news')?.data.imageNote },
 ];
 const scriptureRefs = ['Mark 13:37', 'Daniel 9:27', 'Revelation 13', '2 Thessalonians 2:3', 'Matthew 24:37', 'Isaiah 66:8', 'Luke 21:24', 'Revelation 19:11', 'Genesis 6:4', 'Daniel 12:4'];
 const stats = [
@@ -158,7 +158,7 @@ const stats = [
     <div class="container book">
       <div class="book-stage">
         <div class="book-cover" data-tilt>
-          <MediaPlaceholder type="cover" ratio="579 / 730" src="/media/book/the-falling-away.webp" alt="The Falling Away book cover" />
+          <MediaPlaceholder type="cover" ratio="571 / 856" src="/media/book/the-falling-away.webp" alt="The Falling Away book cover" />
           <span class="book-spine" aria-hidden="true"></span>
         </div>
       </div>

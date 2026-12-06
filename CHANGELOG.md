@@ -2,7 +2,10 @@
 
 ## Unreleased
 
-### Changed — Owner imagery
+### Changed — Owner imagery (corrected to match the owner's title cards)
+- Mapping now follows the old site's cards: News = newspaper, False Prophet = marble Pope, Antichrist = crowned portrait, Book of Revelation = The Falling Away full cover, Book of Enoch = giants, Prophecy Tracker = Vatican handshake, UFOs = pyramids craft, Nephilim & Hybrids = golden figure (old "Fulfilled Prophecies" card).
+- Full Falling Away cover (series title, subtitle, author) replaces the cropped cover site-wide.
+- "Illustration" tags now on News, False Prophet and Antichrist; removed from the book cover and the real handshake photo.
 - Topic posters replaced with the owner's images (False Prophet, Antichrist, Revelation, Enoch, Nephilim, UFOs, Tracker, News), cropped to 3:4 and compressed to WebP.
 - AI-made scenes depicting real people carry a visible "Illustration" tag on tiles and hub banners (`imageNote` field on topics), per the brief's "label interpretation" standard.
 - The Falling Away cover now appears on the home book block, Resources, the book page and post sidebars.

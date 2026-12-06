@@ -58,8 +58,7 @@
       "Revelation 16",
       "Revelation 19–22"
     ],
-    "image": "/media/posters/revelation.webp",
-    "imageNote": "Illustration"
+    "image": "/media/posters/revelation.webp"
   },
   {
     "id": "book-of-enoch",
@@ -152,6 +151,7 @@
     "inNav": false,
     "intro": "Current events seen through Scripture.",
     "keyScriptures": [],
-    "image": "/media/posters/news.webp"
+    "image": "/media/posters/news.webp",
+    "imageNote": "Illustration"
   }
 ]
