@@ -22,6 +22,7 @@ const topics = defineCollection({
     order: z.number(),
     inNav: z.boolean().default(true),
     image: z.string().optional(),     // poster artwork for tiles and hub banners
+    imageNote: z.string().optional(), // e.g. "Illustration" for artwork depicting real people
   }),
 });
 

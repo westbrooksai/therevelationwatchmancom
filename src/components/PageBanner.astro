@@ -11,10 +11,11 @@ interface Props {
   chips?: string[];
   note?: boolean;          // "Watchman's interpretation… Acts 17:11"
   image?: string;
+  imageNote?: string;      // e.g. "Illustration" when the artwork depicts real people
   video?: { src: string; poster: string };
   size?: 'tall' | 'short';
 }
-const { title, crumbs = [], eyebrow, intro, chips = [], note = false, image, video, size = 'tall' } = Astro.props;
+const { title, crumbs = [], eyebrow, intro, chips = [], note = false, image, imageNote, video, size = 'tall' } = Astro.props;
 ---
 <section class:list={['banner', size]} aria-labelledby="page-title">
   {video ? <BgVideo src={video.src} poster={video.poster} eager dim={0.55} /> : image && (
@@ -44,6 +45,7 @@ const { title, crumbs = [], eyebrow, intro, chips = [], note = false, image, vid
     )}
     <slot />
   </div>
+  {image && imageNote && <span class="img-note">{imageNote}</span>}
 </section>
 
 <style>
@@ -57,6 +59,7 @@ const { title, crumbs = [], eyebrow, intro, chips = [], note = false, image, vid
       linear-gradient(90deg, rgb(11 14 19 / 0.94) 0%, rgb(11 14 19 / 0.7) 45%, rgb(11 14 19 / 0.25) 100%),
       linear-gradient(180deg, rgb(11 14 19 / 0.6) 0%, transparent 30%, var(--bg) 100%); }
   .inner { width: min(100% - 2 * var(--gutter), var(--max)); padding-block: calc(var(--header-h) + 3.5rem) clamp(2.5rem, 6vw, 4rem); }
+  .img-note { position: absolute; right: var(--gutter); bottom: 1rem; padding: 0.2rem 0.5rem; border-radius: 4px; background: rgb(7 9 12 / 0.72); border: 1px solid rgb(236 232 223 / 0.18); font-size: 0.625rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-2); }
   .crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 0.875rem; color: var(--text-3); }
   .crumbs li + li::before { content: '/'; margin-right: 0.4rem; color: var(--border-strong); }
   .crumbs a { transition: color 160ms ease; }

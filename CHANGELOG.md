@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Changed — Owner imagery
+- Topic posters replaced with the owner's images (False Prophet, Antichrist, Revelation, Enoch, Nephilim, UFOs, Tracker, News), cropped to 3:4 and compressed to WebP.
+- AI-made scenes depicting real people carry a visible "Illustration" tag on tiles and hub banners (`imageNote` field on topics), per the brief's "label interpretation" standard.
+- The Falling Away cover now appears on the home book block, Resources, the book page and post sidebars.
+
 ### Added — All remaining pages (34 pages total)
 - **Topic hub template** (`/false-prophet`, `/antichrist`, `/book-of-revelation`, `/book-of-enoch`, `/nephilim-hybrids`, `/ufos-abductions`): poster banner, Start Here intro, Scripture chips, standing Acts 17:11 note (False Prophet, Antichrist), featured Case File, cornerstone video, filterable latest posts, sidebar (related prophecies, key Scriptures, other topics, topic alerts). Revelation gets a chapter study index; Enoch a Son of Enoch card; Antichrist a waitlist for the upcoming book.
 - **Post template** (`/videos/…`, `/articles/…`, `/news/…`, `/case-files/…`): breadcrumb, tags, chapters, Scripture blockquotes, "What this means for you", sources, Prophetic Connection, case-file changelog, share bar, discussion section, related posts and book promo. schema.org Article/NewsArticle/VideoObject.

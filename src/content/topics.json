@@ -17,7 +17,8 @@
       "Revelation 17:8–11",
       "Revelation 19:20"
     ],
-    "image": "/media/posters/false-prophet.webp"
+    "image": "/media/posters/false-prophet.webp",
+    "imageNote": "Illustration"
   },
   {
     "id": "antichrist",
@@ -38,7 +39,8 @@
       "2 Thessalonians 2:3–4",
       "Revelation 13:1–8"
     ],
-    "image": "/media/posters/antichrist.webp"
+    "image": "/media/posters/antichrist.webp",
+    "imageNote": "Illustration"
   },
   {
     "id": "book-of-revelation",
@@ -56,7 +58,8 @@
       "Revelation 16",
       "Revelation 19–22"
     ],
-    "image": "/media/posters/revelation.webp"
+    "image": "/media/posters/revelation.webp",
+    "imageNote": "Illustration"
   },
   {
     "id": "book-of-enoch",
