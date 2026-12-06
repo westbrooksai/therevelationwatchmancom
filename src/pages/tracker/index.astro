@@ -5,6 +5,7 @@ import Timeline from '../../components/Timeline.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Icon from '../../components/Icon.astro';
 import PostList from '../../components/PostList.astro';
+import TimelineExplorer from '../../components/TimelineExplorer.astro';
 import { getProphecies, getStatusCounts, getTopicMap, getPosts, prophecyUrl, STATUS_META } from '../../lib/content';
 
 const prophecies = (await getProphecies()).sort((a, b) => {
@@ -45,6 +46,8 @@ const statuses = [
     <h2 id="tl-title" class="h2" data-split>The Prophetic Timeline</h2>
     <div class="tl-panel panel"><Timeline /></div>
   </section>
+
+  <div class="container section-sm"><TimelineExplorer /></div>
 
   <section class="container section-sm table-wrap" aria-labelledby="all-title" data-tracker>
     <div class="tools">

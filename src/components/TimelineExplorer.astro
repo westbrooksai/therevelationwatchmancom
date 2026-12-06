@@ -1,0 +1,451 @@
+---
+/**
+ * Interactive Timeline Explorer — Revelation (2,520 days) vs Daniel 8 (220-day lead-in + 2,300 days).
+ * Built to docs/timeline-explorer-spec.pdf (Developer specification, Dec 6, 2026).
+ * Client-side SVG + vanilla TS. All styles are namespaced under .twx so nothing leaks into the site.
+ * Placements are personal: saved in this browser only (localStorage), never shared with other visitors.
+ */
+---
+<section class="twx" id="timeline-explorer" aria-labelledby="twx-title" data-twx>
+  <header class="twx-intro">
+    <div>
+      <p class="twx-eyebrow">Interactive study · Proposed model</p>
+      <h2 id="twx-title" class="twx-h">Two timelines. One endpoint.</h2>
+      <p class="twx-lede">Explore the seals, trumpets and bowls across 2,520 days of Revelation and the 2,300 days of Daniel 8, aligned at the third seal.</p>
+    </div>
+    <div class="twx-actions">
+      <button type="button" class="twx-btn" data-export>Export JSON</button>
+      <button type="button" class="twx-btn" data-reset>Reset placements</button>
+    </div>
+  </header>
+
+  <p class="twx-disclaimer">This interactive chart presents a proposed prophetic chronology. Event positions are schematic unless otherwise noted. Calendar references show proposed associations and are not mapped to a verified calendar start date.</p>
+
+  <div class="twx-card">
+    <div class="twx-toolbar">
+      <ul class="twx-legend" aria-label="Legend">
+        <li><span class="twx-dot" style="--c:var(--twx-gold)"></span>Seals &amp; trumpets</li>
+        <li><span class="twx-dot" style="--c:var(--twx-lav)"></span>Bowls &amp; Daniel period</li>
+        <li><span class="twx-dot" style="--c:var(--twx-sage)"></span>220-day lead-in</li>
+      </ul>
+      <div class="twx-zoom" role="group" aria-label="Zoom both timelines">
+        <span class="twx-label">Zoom</span>
+        <button type="button" class="twx-btn twx-sm" data-zoom="1" aria-pressed="true">Fit</button>
+        <button type="button" class="twx-btn twx-sm" data-zoom="1.5" aria-pressed="false">150%</button>
+        <button type="button" class="twx-btn twx-sm" data-zoom="2" aria-pressed="false">200%</button>
+        <button type="button" class="twx-btn twx-sm" data-zoom="3" aria-pressed="false">300%</button>
+      </div>
+    </div>
+
+    <div class="twx-scroll" data-scroll tabindex="0" aria-label="Timeline chart. Scroll horizontally when zoomed.">
+      <svg class="twx-chart" data-chart viewBox="0 0 1400 700" role="group" aria-label="Revelation and Daniel 8 timelines"></svg>
+    </div>
+
+    <div class="twx-slider">
+      <label for="twx-day" class="twx-label">Explore day</label>
+      <input id="twx-day" type="range" min="1" max="2520" value="220" data-day aria-describedby="twx-reading" />
+      <p id="twx-reading" class="twx-reading" aria-live="polite"><strong data-day-out>220</strong> overall · <span data-day-t2>Lead-in · day 220</span></p>
+    </div>
+  </div>
+
+  <div class="twx-lower">
+    <section class="twx-panel" aria-labelledby="twx-detail-h">
+      <h3 id="twx-detail-h" class="twx-eyebrow">Selected event</h3>
+      <div data-detail aria-live="polite"></div>
+      <form class="twx-edit" data-edit novalidate>
+        <label>Overall day <input type="number" inputmode="numeric" min="1" max="2520" step="1" data-edit-day /></label>
+        <button type="submit" class="twx-btn twx-gold" data-apply>Apply</button>
+      </form>
+      <p class="twx-msg" data-msg role="status"></p>
+    </section>
+
+    <section class="twx-panel" aria-labelledby="twx-cal-h">
+      <div class="twx-panel-head">
+        <div>
+          <h3 id="twx-cal-h" class="twx-eyebrow">Calendar references</h3>
+          <p class="twx-sub">Feasts &amp; heavenly signs</p>
+        </div>
+        <label class="twx-year">Year
+          <select data-year>
+            <option value="2028">2028</option>
+            <option value="2033">2033</option>
+          </select>
+        </label>
+      </div>
+      <div class="twx-refs" data-refs></div>
+      <p class="twx-note">These are linked references, not a calendar axis: changing the year never moves events. Shavuot dates follow diaspora observance, including the opening evening; lunar-eclipse dates can vary by location.</p>
+    </section>
+  </div>
+
+  <p class="twx-note twx-foot">Study model: Seal 3 is fixed at overall day 220. The 2,300-day count begins on overall day 221 and ends on day 2,520. Other placements are editable and saved in this browser only.</p>
+</section>
+
+<style is:global>
+  .twx {
+    --twx-bg: #101513; --twx-panel: #19201c; --twx-deep: #101713; --twx-line: #354237; --twx-grid: #222b24;
+    --twx-ink: #f2ecdc; --twx-muted: #a7b1a7; --twx-gold: #d6b772; --twx-lav: #bca2e6; --twx-sage: #94bca2; --twx-err: #ffb2a1;
+    color: var(--twx-ink); font-family: var(--font-body, system-ui, sans-serif); font-size: 15px; line-height: 1.5;
+  }
+  .twx *, .twx *::before, .twx *::after { box-sizing: border-box; }
+  .twx-intro { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.25rem 2rem; }
+  .twx-eyebrow { margin: 0; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--twx-gold); }
+  .twx-h { margin: 0.6rem 0 0; font-family: var(--font-display, Georgia, serif); font-weight: 600; font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem); line-height: 1.05; color: var(--twx-ink); }
+  .twx-lede { margin: 0.75rem 0 0; max-width: 60ch; color: var(--twx-muted); }
+  .twx-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .twx-disclaimer { margin: 1.25rem 0 0; padding: 0.85rem 1rem; border: 1px solid var(--twx-line); border-radius: 10px; background: var(--twx-deep); color: var(--twx-muted); font-size: 0.875rem; font-style: italic; }
+
+  .twx-btn { min-height: 40px; padding: 0.5rem 0.95rem; border-radius: 7px; border: 1px solid #465143; background: #222b24; color: var(--twx-ink); font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer;
+    transition: border-color 160ms ease, background-color 160ms ease, transform 140ms cubic-bezier(.23,1,.32,1); }
+  .twx-btn:active:not(:disabled) { transform: scale(0.97); }
+  .twx-btn[aria-pressed='true'], .twx-gold { background: var(--twx-gold); border-color: var(--twx-gold); color: #161c17; }
+  .twx-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .twx-sm { min-height: 34px; padding: 0.3rem 0.7rem; font-size: 0.8125rem; }
+  @media (hover: hover) and (pointer: fine) { .twx-btn:hover:not(:disabled) { border-color: var(--twx-gold); } }
+  .twx :is(button, select, input, [tabindex]):focus-visible { outline: 2px solid var(--twx-gold); outline-offset: 3px; }
+
+  .twx-card { margin-top: 1.25rem; background: var(--twx-panel); border: 1px solid var(--twx-line); border-radius: 12px; overflow: hidden; }
+  .twx-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; padding: 0.9rem 1.1rem; border-bottom: 1px solid var(--twx-line); }
+  .twx-legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0; padding: 0; list-style: none; font-size: 0.8125rem; color: var(--twx-muted); }
+  .twx-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 0.45rem; background: var(--c); }
+  .twx-zoom { display: flex; align-items: center; gap: 0.35rem; }
+  .twx-label { font-size: 0.8125rem; color: var(--twx-muted); margin-right: 0.25rem; }
+
+  .twx-scroll { overflow-x: auto; overflow-y: hidden; scrollbar-color: var(--twx-line) transparent; }
+  .twx-chart { display: block; width: 100%; min-width: 1000px; height: auto; background: var(--twx-bg); }
+  .twx-chart text { fill: var(--twx-ink); font-family: var(--font-body, system-ui, sans-serif); font-size: 13px; }
+  .twx-chart .twx-ttl { font-family: var(--font-display, Georgia, serif); font-size: 20px; font-weight: 600; }
+  .twx-chart .twx-sub { fill: var(--twx-muted); font-size: 12px; }
+  .twx-chart .twx-ev { cursor: pointer; }
+  .twx-chart .twx-ev circle.twx-ring { transition: stroke 160ms ease, fill 160ms ease; }
+  .twx-chart .twx-ev:hover circle.twx-ring, .twx-chart .twx-ev:focus-visible circle.twx-ring { stroke: var(--twx-ink); stroke-width: 2; }
+  .twx-chart .twx-ev:focus { outline: none; }
+  .twx-chart .twx-ev:focus-visible circle.twx-ring { stroke: var(--twx-gold); stroke-width: 3; }
+
+  .twx-slider { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: 0.9rem 1.1rem; border-top: 1px solid var(--twx-line); }
+  .twx-slider input[type='range'] { width: 100%; accent-color: var(--twx-gold); }
+  .twx-reading { margin: 0; font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--twx-muted); white-space: nowrap; }
+  .twx-reading strong { color: var(--twx-ink); }
+
+  .twx-lower { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.25rem; margin-top: 1.25rem; }
+  .twx-panel { padding: 1.4rem; border: 1px solid var(--twx-line); border-radius: 12px; background: var(--twx-panel); }
+  .twx-panel-head { display: flex; justify-content: space-between; align-items: start; gap: 1rem; margin-bottom: 1rem; }
+  .twx-sub { margin: 0.35rem 0 0; font-family: var(--font-display, Georgia, serif); font-size: 1.25rem; color: var(--twx-ink); }
+  .twx-year { display: grid; gap: 0.3rem; font-size: 0.75rem; color: var(--twx-muted); }
+  .twx select, .twx input[type='number'] { min-height: 40px; padding: 0.45rem 0.7rem; border-radius: 7px; border: 1px solid #465143; background: var(--twx-deep); color: var(--twx-ink); font: inherit; }
+
+  .twx-dt { display: flex; align-items: center; gap: 0.85rem; margin-top: 0.75rem; }
+  .twx-dt svg { width: 56px; height: 56px; flex: none; border-radius: 50%; background: #253027; border: 1px solid var(--twx-line); padding: 6px; }
+  .twx-dt-name { margin: 0; font-family: var(--font-display, Georgia, serif); font-size: 1.6rem; line-height: 1.1; }
+  .twx-dt-icon { margin: 0.2rem 0 0; color: var(--twx-muted); font-size: 0.875rem; }
+  .twx-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1rem; margin: 1.1rem 0 0; }
+  .twx-grid2 dt { font-size: 0.75rem; color: var(--twx-muted); }
+  .twx-grid2 dd { margin: 0.15rem 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .twx-assoc { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .twx-assoc li { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.6rem; border-radius: 999px; border: 1px solid var(--twx-line); background: var(--twx-deep); font-size: 0.8125rem; }
+  .twx-assoc svg { width: 18px; height: 18px; }
+
+  .twx-edit { display: flex; flex-wrap: wrap; align-items: end; gap: 0.6rem; margin-top: 1.25rem; }
+  .twx-edit label { display: grid; gap: 0.3rem; font-size: 0.75rem; color: var(--twx-muted); }
+  .twx-edit input { width: 140px; }
+  .twx-msg { min-height: 1.4em; margin: 0.6rem 0 0; font-size: 0.8125rem; color: var(--twx-muted); }
+  .twx-msg[data-tone='err'] { color: var(--twx-err); }
+  .twx-msg[data-tone='ok'] { color: var(--twx-sage); }
+
+  .twx-refs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+  .twx-ref { display: grid; gap: 0.3rem; align-content: start; padding: 0.9rem 0.8rem; border-radius: 9px; border: 1px solid var(--twx-line); background: var(--twx-deep); color: var(--twx-ink); font: inherit; text-align: left; cursor: pointer;
+    transition: border-color 160ms ease, transform 140ms cubic-bezier(.23,1,.32,1); }
+  .twx-ref:active { transform: scale(0.98); }
+  .twx-ref[aria-pressed='true'] { border-color: var(--twx-gold); }
+  @media (hover: hover) and (pointer: fine) { .twx-ref:hover { border-color: var(--twx-gold); } }
+  .twx-ref svg { width: 30px; height: 30px; margin-bottom: 0.35rem; }
+  .twx-ref strong { font-size: 0.875rem; }
+  .twx-ref small { color: var(--twx-muted); font-size: 0.8125rem; }
+  .twx-ref em { margin-top: 0.4rem; font-style: normal; font-size: 0.75rem; color: var(--twx-gold); }
+  .twx-note { margin: 0.9rem 0 0; font-size: 0.8125rem; color: var(--twx-muted); }
+  .twx-foot { margin-top: 1rem; }
+
+  @media (max-width: 860px) {
+    .twx-lower { grid-template-columns: 1fr; }
+    .twx-refs { grid-template-columns: 1fr; }
+    .twx-ref { grid-template-columns: 40px 1fr; column-gap: 0.75rem; }
+    .twx-ref svg { grid-row: 1 / 4; margin: 0; }
+    .twx-slider { grid-template-columns: 1fr; gap: 0.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .twx-btn, .twx-ref, .twx-chart .twx-ev circle.twx-ring { transition: none; } }
+</style>
+
+<script>
+  /* ================= Data ================= */
+  const TOTAL = 2520, LEAD = 220, DANIEL = 2300, MID = 1260, S3 = 2;
+  const DEFAULTS = [1, 110, 220, 320, 420, 520, 620, 700, 793, 887, 980, 1073, 1167, 1260, 1340, 1537, 1733, 1930, 2127, 2323, 2520];
+  const STORE = 'trw-timeline-placements-v1';
+  const GOLD = '#d6b772', LAV = '#bca2e6', SAGE = '#94bca2';
+
+  type Ev = { id: string; name: string; kind: 'seal' | 'trumpet' | 'bowl'; icon: string; iconLabel: string; color: string; assoc: string[] };
+  const EVENTS: Ev[] = Array.from({ length: 21 }, (_, i) => {
+    const kind = i < 7 ? 'seal' : i < 14 ? 'trumpet' : 'bowl';
+    const n = (i % 7) + 1;
+    const id = (kind === 'seal' ? 'S' : kind === 'trumpet' ? 'T' : 'B') + n;
+    let icon = kind === 'seal' ? 'seal' : kind === 'trumpet' ? 'trumpet' : 'bowl';
+    let iconLabel = kind === 'seal' ? 'Scroll and seal' : kind === 'trumpet' ? 'Trumpet' : 'Bowl';
+    const assoc: string[] = [];
+    if (id === 'S1') { icon = 'rider'; iconLabel = 'White horse with a crowned rider'; assoc.push('rider'); }
+    if (id === 'S3') { icon = 'temple'; iconLabel = 'White Solomon’s Temple'; assoc.push('temple', 'weeks'); }
+    if (id === 'S6') assoc.push('eclipse', 'bloodmoon');
+    if (id === 'T7') { icon = 'witnesses'; iconLabel = 'Two witnesses'; assoc.push('witnesses'); }
+    return { id, name: `${kind[0].toUpperCase()}${kind.slice(1)} ${n}`, kind, icon, iconLabel, color: kind === 'bowl' ? LAV : GOLD, assoc };
+  });
+  const ASSOC: Record<string, { label: string; icon: string }> = {
+    rider: { label: 'White horse & crowned rider', icon: 'rider' },
+    temple: { label: 'Solomon’s Temple (proposed)', icon: 'temple' },
+    weeks: { label: 'Feast of Weeks (Shavuot)', icon: 'wheat' },
+    eclipse: { label: 'Total solar eclipse', icon: 'eclipse' },
+    bloodmoon: { label: 'Blood moon (total lunar eclipse)', icon: 'bloodmoon' },
+    witnesses: { label: 'Two witnesses (proposed)', icon: 'witnesses' },
+  };
+  const REFS: Record<string, { key: string; title: string; date: string; event: number; icon: string }[]> = {
+    '2028': [
+      { key: 'weeks', title: 'Feast of Weeks / Shavuot', date: 'May 30 – June 1, 2028', event: 2, icon: 'wheat' },
+      { key: 'eclipse', title: 'Total solar eclipse', date: 'July 22, 2028', event: 5, icon: 'eclipse' },
+      { key: 'bloodmoon', title: 'Total lunar eclipse / blood moon', date: 'December 31, 2028', event: 5, icon: 'bloodmoon' },
+    ],
+    '2033': [
+      { key: 'weeks', title: 'Feast of Weeks / Shavuot', date: 'June 2–4, 2033', event: 2, icon: 'wheat' },
+      { key: 'eclipse', title: 'Total solar eclipse', date: 'March 30, 2033', event: 5, icon: 'eclipse' },
+      { key: 'bloodmoon', title: 'Total lunar eclipse / blood moon', date: 'April 14–15, 2033', event: 5, icon: 'bloodmoon' },
+    ],
+  };
+
+  /* ================= Vector icons (viewBox 0 0 64 64) ================= */
+  const ICONS: Record<string, string> = {
+    rider: `<g stroke="#b7bdc6" stroke-width="1.3" stroke-linejoin="round"><path fill="#fff" d="M8 35L14 28H34L39 17L43 13L44 19L51 25L49 30L42 28L39 39L35 43L34 55H30L29 43H19L16 55H12L13 39L8 42Z"/><path d="M10 32Q4 34 5 44" fill="none"/><path fill="#eee8db" d="M23 24L29 22L34 34L30 39L27 32L22 35Z"/><circle cx="26" cy="17" r="5" fill="#ead2b2"/><path fill="#e4bd59" stroke="#e4bd59" d="M21 12L20 6L24 9L27 4L30 9L33 6L31 12Z"/><path d="M29 26L40 25" fill="none"/><circle cx="45" cy="23" r="1" fill="#253027"/></g>`,
+    temple: `<g fill="#fff" stroke="#bbc3cc" stroke-width="1.2"><path d="M8 51H56V56H8Z M12 46H52V51H12Z M17 24H47V46H17Z M14 18H50V24H14Z M20 12H44V18H20Z"/><path d="M27 28H37V46H27Z" fill="#29342c"/><path d="M11 26H16V46H11Z M48 26H53V46H48Z"/><path d="M9 23H18V27H9Z M46 23H55V27H46Z" fill="#e4bd59"/><path d="M23 9H41V13H23Z"/></g>`,
+    witnesses: `<g stroke="#cbb998" stroke-width="1.4" stroke-linejoin="round"><circle cx="21" cy="17" r="6" fill="#e6c6a1"/><circle cx="43" cy="17" r="6" fill="#bc8e65"/><path d="M16 23L26 23L30 52H12Z" fill="#ddd6c5"/><path d="M38 23L48 23L52 52H34Z" fill="#b9a68a"/><path d="M16 15Q21 7 26 15M38 15Q43 7 48 15" fill="#eae3d4"/><path d="M16 27L9 34M48 27L55 34M8 24V56M56 24V56" fill="none" stroke="#e4bd59"/><path d="M18 53V57M24 53V57M40 53V57M46 53V57"/></g>`,
+    seal: `<g stroke-linejoin="round"><rect x="13" y="16" width="38" height="32" rx="2" fill="#efe4c8" stroke="#b9a983" stroke-width="1.5"/><rect x="8" y="12" width="9" height="40" rx="4.5" fill="#d9c9a0" stroke="#b9a983" stroke-width="1.5"/><rect x="47" y="12" width="9" height="40" rx="4.5" fill="#d9c9a0" stroke="#b9a983" stroke-width="1.5"/><path d="M21 24H43M21 30H43M21 36H35" stroke="#9c8a62" stroke-width="2" stroke-linecap="round"/><circle cx="41" cy="42" r="8" fill="#b8322a" stroke="#7d1f19" stroke-width="1.5"/><circle cx="41" cy="42" r="4" fill="none" stroke="#e7a59c" stroke-width="1.3"/></g>`,
+    trumpet: `<g stroke="#9c7d3e" stroke-width="1.5" stroke-linejoin="round"><path d="M10 29H33L49 18V46L33 35H10Z" fill="#d6b772"/><path d="M49 18Q57 32 49 46" fill="#ecd394"/><rect x="5" y="27" width="7" height="10" rx="2" fill="#b8954f"/><path d="M19 35V42H28V35" fill="none"/><path d="M14 32H30" stroke="#f2dfa8" stroke-width="1.2"/></g>`,
+    bowl: `<g stroke="#7d64a8" stroke-width="1.5" stroke-linejoin="round"><path d="M9 30H55Q53 49 32 50Q11 49 9 30Z" fill="#bca2e6"/><ellipse cx="32" cy="30" rx="23" ry="5" fill="#ddd0f4"/><path d="M24 50H40V55H24Z" fill="#8f76bb"/><path d="M25 23Q27 18 25 13M32 22Q34 17 32 12M39 23Q41 18 39 13" fill="none" stroke="#e6dcf7" stroke-linecap="round"/></g>`,
+    wheat: `<g fill="#e4c46e" stroke="#b8954f" stroke-width="1"><path d="M32 60V10" stroke="#d6b772" stroke-width="2.5" stroke-linecap="round" fill="none"/>${[14, 22, 30, 38].map((y) => `<ellipse cx="26" cy="${y}" rx="4" ry="7.5" transform="rotate(-32 26 ${y})"/><ellipse cx="38" cy="${y}" rx="4" ry="7.5" transform="rotate(32 38 ${y})"/>`).join('')}<ellipse cx="32" cy="9" rx="3.5" ry="6.5"/></g>`,
+    eclipse: `<g><circle cx="32" cy="32" r="22" fill="none" stroke="#f3d27a" stroke-width="2" opacity=".5"/><circle cx="32" cy="32" r="18.5" fill="#f3d27a"/><circle cx="32" cy="32" r="17" fill="#0b0f0c"/><path d="M8 32H14M50 32H56M32 8V14M32 50V56" stroke="#f3d27a" stroke-width="2" stroke-linecap="round" opacity=".7"/></g>`,
+    bloodmoon: `<g><circle cx="32" cy="32" r="19" fill="#b8322a" stroke="#7d1f19" stroke-width="1.5"/><circle cx="25" cy="26" r="4" fill="#9e2a22"/><circle cx="38" cy="36" r="5" fill="#9e2a22"/><circle cx="36" cy="22" r="2.5" fill="#d24a3f"/><path d="M19 40Q24 46 32 46" fill="none" stroke="#d96257" stroke-width="1.5" stroke-linecap="round"/></g>`,
+  };
+  const icon = (name: string, x: number, y: number, s: number) =>
+    `<svg x="${x - s / 2}" y="${y - s / 2}" width="${s}" height="${s}" viewBox="0 0 64 64" aria-hidden="true">${ICONS[name]}</svg>`;
+  const iconImg = (name: string, label: string) => `<svg viewBox="0 0 64 64" role="img" aria-label="${label}">${ICONS[name]}</svg>`;
+
+  /* ================= State ================= */
+  const fmt = (n: number) => n.toLocaleString('en-US');
+  const t2 = (d: number) => (d <= LEAD ? `Lead-in · day ${fmt(d)}` : `Daniel day ${fmt(d - LEAD)}`);
+  const valid = (a: unknown): a is number[] =>
+    Array.isArray(a) && a.length === 21 &&
+    a.every((v, i) => Number.isInteger(v) && v >= 1 && v <= TOTAL && (i === 0 || v > a[i - 1]) && (i < 14 ? v <= MID : v > MID)) &&
+    a[S3] === LEAD;
+
+  let days = DEFAULTS.slice();
+  try { const s = JSON.parse(localStorage.getItem(STORE) ?? 'null'); if (valid(s)) days = s; } catch {}
+  let selected = S3, year = '2028', zoom = 1, focusKey = '';
+
+  /* ================= Elements ================= */
+  const root = document.querySelector<HTMLElement>('[data-twx]')!;
+  const q = <T extends Element>(s: string) => root.querySelector<T>(s)!;
+  const chart = q<SVGSVGElement>('[data-chart]');
+  const scroller = q<HTMLElement>('[data-scroll]');
+  const dayIn = q<HTMLInputElement>('[data-day]');
+  const editDay = q<HTMLInputElement>('[data-edit-day]');
+  const applyBtn = q<HTMLButtonElement>('[data-apply]');
+  const msg = q<HTMLElement>('[data-msg]');
+  const say = (t: string, tone = '') => { msg.textContent = t; msg.dataset.tone = tone; };
+
+  /* ================= Chart ================= */
+  const W = 1400, L = 64, R = 64;
+  const x = (d: number) => L + ((d - 1) / (TOTAL - 1)) * (W - L - R);
+
+  function draw() {
+    const cursorDay = Number(dayIn.value);
+    let s = '';
+    // subtle vertical grid every 140 days
+    for (let d = 1; d <= TOTAL; d += 140) s += `<line x1="${x(d)}" y1="58" x2="${x(d)}" y2="660" stroke="#222b24" stroke-width="1"/>`;
+
+    [0, 1].forEach((tl) => {
+      const y = 82 + tl * 318, base = y + 232;
+      s += `<text x="${L - 30}" y="${y - 36}" class="twx-ttl">${tl === 0 ? 'The Book of Revelation' : 'The Book of Daniel 8'}</text>`;
+      s += `<text x="${W - R + 30}" y="${y - 36}" text-anchor="end" class="twx-sub">${tl === 0 ? '2,520 days' : '220-day lead-in + 2,300 days'}</text>`;
+      if (tl === 0) {
+        s += `<rect x="${L}" y="${y}" width="${x(MID + 0.5) - L}" height="8" rx="2" fill="${GOLD}"/><rect x="${x(MID + 0.5)}" y="${y}" width="${W - R - x(MID + 0.5)}" height="8" rx="2" fill="${LAV}"/>`;
+        s += `<text x="${(L + x(MID)) / 2}" y="${y + 28}" text-anchor="middle" class="twx-sub">Days 1–1,260 · seven seals &amp; seven trumpets</text>`;
+        s += `<text x="${(x(MID) + W - R) / 2}" y="${y + 28}" text-anchor="middle" class="twx-sub">Days 1,261–2,520 · seven bowls</text>`;
+      } else {
+        s += `<rect x="${L}" y="${y}" width="${x(LEAD + 0.5) - L}" height="8" rx="2" fill="${SAGE}"/><rect x="${x(LEAD + 0.5)}" y="${y}" width="${W - R - x(LEAD + 0.5)}" height="8" rx="2" fill="${LAV}"/>`;
+        s += `<text x="${(L + x(LEAD)) / 2}" y="${y + 28}" text-anchor="middle" class="twx-sub" style="fill:${SAGE}">Lead-in · 220 days</text>`;
+        s += `<text x="${(x(LEAD) + W - R) / 2}" y="${y + 28}" text-anchor="middle" class="twx-sub">Daniel 8:14 · 2,300 days · seals 4–7, trumpets &amp; bowls</text>`;
+      }
+      s += `<line x1="${L}" y1="${base}" x2="${W - R}" y2="${base}" stroke="#687363"/>`;
+
+      days.forEach((d, i) => {
+        const e = EVENTS[i], px = x(d), cy = y + 82 + (i % 3) * 46, on = i === selected;
+        s += `<line x1="${px}" y1="${cy + 22}" x2="${px}" y2="${base}" stroke="${on ? GOLD : '#3d493e'}" stroke-width="${on ? 2 : 1}"/>`;
+        s += `<circle cx="${px}" cy="${base}" r="${on ? 4 : 2.5}" fill="${on ? GOLD : '#687363'}"/>`;
+        if (e.assoc.includes('weeks')) s += icon('wheat', px, cy - 38, 26);
+        if (e.assoc.includes('eclipse')) s += icon('eclipse', px - 13, cy - 38, 22) + icon('bloodmoon', px + 13, cy - 38, 22);
+        const label = `${e.name} (${e.id}), ${e.iconLabel}, overall day ${fmt(d)}, ${t2(d)}`;
+        s += `<g class="twx-ev" role="button" tabindex="0" data-ev="${i}" data-tl="${tl}" aria-label="${label}" aria-pressed="${on}">`;
+        s += `<title>${label}</title>`;
+        s += `<circle class="twx-ring" cx="${px}" cy="${cy}" r="${on ? 23 : 20}" fill="${on ? '#4b402a' : '#253027'}" stroke="${on ? GOLD : '#53614f'}" stroke-width="${on ? 2.5 : 1}"/>`;
+        s += icon(e.icon, px, cy, 30);
+        s += `<text x="${px}" y="${cy + 38}" text-anchor="middle" style="fill:${e.color};font-weight:700;font-size:12px">${e.id}</text></g>`;
+      });
+
+      if (tl === 0) {
+        [1, LEAD, MID, TOTAL].forEach((d) => {
+          const anchor = d === 1 ? 'start' : d === TOTAL ? 'end' : 'middle';
+          s += `<text x="${x(d)}" y="${base + 22}" text-anchor="${anchor}" class="twx-sub">Day ${fmt(d)}</text>`;
+        });
+      } else {
+        s += `<text x="${x(1)}" y="${base + 22}" class="twx-sub" style="fill:${SAGE}">Lead-in</text>`;
+        s += `<text x="${x(LEAD + 1) + 8}" y="${base + 22}" class="twx-sub">Daniel day 1 = overall day 221</text>`;
+        s += `<text x="${x(MID)}" y="${base + 22}" text-anchor="middle" class="twx-sub">Daniel day ${fmt(MID - LEAD)}</text>`;
+        s += `<text x="${x(TOTAL)}" y="${base + 22}" text-anchor="end" class="twx-sub">Daniel day ${fmt(DANIEL)}</text>`;
+      }
+    });
+
+    // aligned third seals guide + day cursor
+    s += `<line x1="${x(LEAD)}" y1="50" x2="${x(LEAD)}" y2="668" stroke="${SAGE}" stroke-width="1.5" stroke-dasharray="5 6" opacity=".75"/>`;
+    s += `<text x="${x(LEAD) + 8}" y="${682}" class="twx-sub" style="fill:${SAGE}">↑ Seal 3 aligned on both timelines · overall day 220</text>`;
+    s += `<line data-cursor x1="${x(cursorDay)}" y1="50" x2="${x(cursorDay)}" y2="660" stroke="#eee3c9" stroke-width="1.5" opacity=".45"/>`;
+    chart.innerHTML = s;
+
+    chart.querySelectorAll<SVGGElement>('[data-ev]').forEach((g) => {
+      const i = Number(g.dataset.ev);
+      g.addEventListener('click', () => select(i, `${i}-${g.dataset.tl}`));
+      g.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(i, `${i}-${g.dataset.tl}`); }
+        if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+          ev.preventDefault();
+          const n = Math.min(20, Math.max(0, i + (ev.key === 'ArrowRight' ? 1 : -1)));
+          select(n, `${n}-${g.dataset.tl}`);
+        }
+      });
+    });
+    if (focusKey) {
+      const [i, tl] = focusKey.split('-');
+      chart.querySelector<SVGGElement>(`[data-ev="${i}"][data-tl="${tl}"]`)?.focus({ preventScroll: true });
+    }
+  }
+
+  function moveCursor() {
+    const d = Number(dayIn.value);
+    q<HTMLElement>('[data-day-out]').textContent = fmt(d);
+    q<HTMLElement>('[data-day-t2]').textContent = t2(d);
+    const c = chart.querySelector('[data-cursor]');
+    c?.setAttribute('x1', String(x(d))); c?.setAttribute('x2', String(x(d)));
+  }
+
+  /* ================= Details & editing ================= */
+  function bounds(i: number) {
+    const low = Math.max(i > 0 ? days[i - 1] + 1 : 1, i >= 14 ? MID + 1 : 1);
+    const high = Math.min(i < 20 ? days[i + 1] - 1 : TOTAL, i < 14 ? MID : TOTAL);
+    return { low, high };
+  }
+
+  function detail() {
+    const e = EVENTS[selected], d = days[selected];
+    const phase = e.kind === 'bowl' ? 'Days 1,261–2,520 (bowls)' : 'Days 1–1,260 (seals & trumpets)';
+    const assoc = e.assoc.map((a) => `<li>${iconImg(ASSOC[a].icon, '')}${ASSOC[a].label}</li>`).join('');
+    q<HTMLElement>('[data-detail]').innerHTML = `
+      <div class="twx-dt">${iconImg(e.icon, e.iconLabel)}<div><p class="twx-dt-name">${e.name} <span style="color:${e.color};font-size:.9rem">${e.id}</span></p><p class="twx-dt-icon">${e.iconLabel}</p></div></div>
+      <dl class="twx-grid2">
+        <div><dt>Revelation · overall day</dt><dd>Day ${fmt(d)}</dd></div>
+        <div><dt>Daniel 8 timeline</dt><dd>${t2(d)}</dd></div>
+        <div><dt>Phase</dt><dd>${phase}</dd></div>
+        <div><dt>Placement</dt><dd>${selected === S3 ? 'Fixed (alignment)' : 'Schematic, editable'}</dd></div>
+      </dl>
+      ${assoc ? `<ul class="twx-assoc" aria-label="Associations">${assoc}</ul>` : ''}`;
+    editDay.value = String(d);
+    const locked = selected === S3;
+    editDay.disabled = locked; applyBtn.disabled = locked;
+    if (locked) say('Seal 3 is fixed at overall day 220 to keep the third seals aligned.');
+    else { const { low, high } = bounds(selected); say(`Allowed range for ${e.id}: day ${fmt(low)}–${fmt(high)}.`); }
+    root.querySelectorAll<HTMLButtonElement>('.twx-ref').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.event) === selected)));
+  }
+
+  function select(i: number, key = '') {
+    selected = i; focusKey = key;
+    draw(); detail();
+    // keep the selected event in view when zoomed
+    if (zoom > 1) {
+      const px = (x(days[i]) / W) * chart.clientWidth;
+      scroller.scrollTo({ left: px - scroller.clientWidth / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  }
+
+  q<HTMLFormElement>('[data-edit]').addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    if (selected === S3) return;
+    const raw = editDay.value.trim(), d = Number(raw);
+    const { low, high } = bounds(selected);
+    if (!/^\d+$/.test(raw) || d < low || d > high) {
+      editDay.setAttribute('aria-invalid', 'true');
+      say(`${EVENTS[selected].id} must be a whole day from ${fmt(low)} to ${fmt(high)}, to keep the sequence and phase boundaries.`, 'err');
+      editDay.focus();
+      return;
+    }
+    editDay.removeAttribute('aria-invalid');
+    days[selected] = d;
+    try { localStorage.setItem(STORE, JSON.stringify(days)); } catch {}
+    focusKey = ''; draw(); detail();
+    say(`${EVENTS[selected].id} moved to day ${fmt(d)}. Saved in this browser.`, 'ok');
+  });
+
+  q<HTMLButtonElement>('[data-reset]').addEventListener('click', () => {
+    days = DEFAULTS.slice();
+    try { localStorage.removeItem(STORE); } catch {}
+    focusKey = ''; draw(); detail();
+    say('Placements reset to the default positions.', 'ok');
+  });
+
+  /* ================= Calendar references ================= */
+  function refs() {
+    q<HTMLElement>('[data-refs]').innerHTML = REFS[year].map((r) =>
+      `<button type="button" class="twx-ref" data-event="${r.event}" aria-pressed="${r.event === selected}">${iconImg(r.icon, '')}<strong>${r.title}</strong><small>${r.date}</small><em>Selects ${EVENTS[r.event].name} (${EVENTS[r.event].id}) on both timelines</em></button>`).join('');
+    root.querySelectorAll<HTMLButtonElement>('.twx-ref').forEach((b) => b.addEventListener('click', () => select(Number(b.dataset.event))));
+  }
+  q<HTMLSelectElement>('[data-year]').addEventListener('change', (ev) => { year = (ev.target as HTMLSelectElement).value; refs(); });
+
+  /* ================= Zoom & slider ================= */
+  root.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
+    zoom = Number(b.dataset.zoom);
+    chart.style.width = `${zoom * 100}%`;
+    root.querySelectorAll('[data-zoom]').forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    const px = (x(days[selected]) / W) * chart.clientWidth;
+    scroller.scrollLeft = zoom > 1 ? px - scroller.clientWidth / 2 : 0;
+  }));
+  dayIn.addEventListener('input', moveCursor);
+
+  /* ================= Export ================= */
+  q<HTMLButtonElement>('[data-export]').addEventListener('click', () => {
+    const data = {
+      title: 'The Revelation Watchman: proposed Revelation and Daniel 8 timeline',
+      note: 'Proposed prophetic chronology. Event positions are schematic. Calendar references are proposed associations, not mapped to a verified calendar start date.',
+      timelines: {
+        revelation: { title: 'The Book of Revelation', durationDays: TOTAL, phases: [{ days: '1-1260', contains: 'seals S1-S7, trumpets T1-T7' }, { days: '1261-2520', contains: 'bowls B1-B7' }] },
+        daniel8: { title: 'The Book of Daniel 8', leadInDays: LEAD, durationDays: DANIEL, startsAtOverallDay: LEAD + 1, endsAtOverallDay: TOTAL },
+      },
+      offsetDays: LEAD,
+      events: EVENTS.map((e, i) => ({
+        id: e.id, name: e.name, type: e.kind, icon: e.iconLabel, overallDay: days[i],
+        danielDay: days[i] > LEAD ? days[i] - LEAD : null,
+        leadInDay: days[i] <= LEAD ? days[i] : null,
+        fixed: i === S3,
+        associations: e.assoc.map((a) => ASSOC[a].label),
+      })),
+      calendarReferences: Object.fromEntries(Object.entries(REFS).map(([y, list]) => [y, list.map((r) => ({ reference: r.title, date: r.date, event: EVENTS[r.event].id }))])),
+      exportedAt: new Date().toISOString(),
+    };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+    const a = Object.assign(document.createElement('a'), { href: url, download: 'watchman-timeline.json' });
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    say('Exported watchman-timeline.json.', 'ok');
+  });
+
+  draw(); detail(); refs(); moveCursor();
+</script>

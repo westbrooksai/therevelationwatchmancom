@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added — Revelation & Daniel 8 Timeline Explorer
+- Interactive explorer on the Tracker page (`/tracker#timeline-explorer`), built to `docs/timeline-explorer-spec.pdf`: two timelines on one shared day scale (2,520 days; 220-day lead-in + 2,300 days), 42 selectable markers, vector icons (crowned rider, Solomon's Temple, two witnesses, seals, trumpets, bowls) with wheat, solar-eclipse and blood-moon association markers.
+- Synchronized selection (mouse, touch, keyboard incl. arrow keys), day slider with cursor and Daniel-day readout, zoom (Fit/150/200/300%) with horizontal scroll, numeric placement editing with order/phase validation, S3 locked at day 220, saved in this browser with validation on load, Reset, Export JSON (`watchman-timeline.json`), 2028/2033 calendar reference cards.
+- Styles namespaced under `.twx`; colors from the owner's original app. Acceptance test: `node tests/timeline-explorer.test.mjs` with the dev server running (23/23 passing).
+- Resources: the planned "Seals, trumpets & bowls chart" is now the live Timeline Explorer.
+
 ### Changed — Video play button
 - Play buttons are red (`--play` token) with a white arrow and a soft halo, so they stand out on busy thumbnails; slightly larger (72px).
 - Large video embeds use YouTube's HD thumbnail (maxresdefault), falling back to the standard one when a video has none.
