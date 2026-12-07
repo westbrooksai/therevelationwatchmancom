@@ -69,7 +69,7 @@ const orgSchema = {
       import('../scripts/motion').catch((err) => {
         console.error('Motion failed to load', err);
         document.querySelectorAll('[data-tl-stop]').forEach((s) => s.classList.add('lit'));
-        document.querySelectorAll<HTMLElement>('[data-tl-fill]').forEach((f) => (f.style.transform = 'none'));
+        document.querySelectorAll<HTMLElement>('[data-tl-fill]').forEach((f) => (f.style.clipPath = 'none'));
       });
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -6,6 +6,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
+- Modern-era prophecy timeline (owner's content): 17 stops from Israel 1948 through Revelation 17 to the falling away, with a "Revelation 17 prophecy initiated" era divider and the five fallen popes listed. Home: the pinned scene now glides the track sideways while the line draws and stops light; vertical on phones. Tracker: full vertical timeline with each stop's summary. New prophecy fields `era` and `details`; the line now reveals (clip-path) instead of stretching so the fulfilled/pending colour split sits in the right place.
 - The Jordanian Man of Sin: owner's book cover on Resources (replaces the Coming Soon placeholder) and in the Antichrist hub waitlist box.
 - Home: "Why watch" section after the book: four Scripture-referenced benefits of studying prophecy for the Christian walk, plus a real-time callout linking NewsWatch and the Tracker.
 

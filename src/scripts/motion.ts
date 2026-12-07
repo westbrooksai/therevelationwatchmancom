@@ -113,28 +113,41 @@ if (!reduce) {
 document.querySelectorAll<HTMLElement>('[data-timeline]').forEach((tl) => {
   const fill = tl.querySelector<HTMLElement>('[data-tl-fill]')!;
   const stops = [...tl.querySelectorAll<HTMLElement>('[data-tl-stop]')];
+  const track = tl.querySelector<HTMLElement>('[data-tl-track]');
+  const viewport = tl.querySelector<HTMLElement>('[data-tl-viewport]');
   const scene = tl.closest<HTMLElement>('[data-scene]');
-  if (reduce) { stops.forEach((s) => s.classList.add('lit')); fill.style.transform = 'none'; return; }
+  if (reduce) { stops.forEach((s) => s.classList.add('lit')); fill.style.clipPath = 'none'; return; }
 
-  const mm = gsap.matchMedia();
-  const build = (pin: boolean) => {
+  // Desktop: pin the scene, glide the track sideways and draw the line across it; stops light as the line reaches them.
+  const buildHorizontal = () => {
+    viewport!.style.overflowX = 'hidden';
+    viewport!.scrollLeft = 0;
+    const dist = () => Math.max(0, track!.scrollWidth - viewport!.clientWidth);
     const t = gsap.timeline({
       defaults: { ease: 'none' },
-      scrollTrigger: pin
-        ? { trigger: scene!, start: 'top top', end: '+=120%', pin: true, scrub: 0.8, anticipatePin: 1 }
-        : { trigger: tl, start: 'top 80%', end: 'bottom 45%', scrub: 0.8 },
+      scrollTrigger: { trigger: scene!, start: 'top top', end: () => `+=${dist() + innerHeight * 0.6}`, pin: true, scrub: 0.8, anticipatePin: 1, invalidateOnRefresh: true },
     });
-    t.fromTo(fill, { scaleX: 0, scaleY: 0 }, { scaleX: 1, scaleY: 1, duration: stops.length });
-    // each stop lights as the line reaches it, and dims again when scrubbing back
+    t.fromTo(track!, { x: 0 }, { x: () => -dist(), duration: 1 }, 0);
+    t.fromTo(fill, { clipPath: 'inset(0% 100% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1 }, 0); // reveal, not stretch, so the colour split stays put
     t.eventCallback('onUpdate', () => {
-      const reached = t.progress() * stops.length;
-      stops.forEach((s, i) => s.classList.toggle('lit', reached >= i + 0.35));
+      const reach = t.progress() * fill.parentElement!.offsetWidth + 24;
+      stops.forEach((s) => s.classList.toggle('lit', s.offsetLeft <= reach));
     });
-    return () => t.scrollTrigger?.kill();
+    return () => { t.scrollTrigger?.kill(); t.kill(); gsap.set(track!, { clearProps: 'transform' }); gsap.set(fill, { clearProps: 'clipPath' }); viewport!.style.overflowX = ''; };
   };
-  if (!scene) { build(false); return; }
-  mm.add('(min-width: 1024px)', () => build(true));
-  mm.add('(max-width: 1023px)', () => build(false));
+  // Vertical (phones/tablets, or no scene): the line draws down as you scroll.
+  const buildVertical = () => {
+    const t = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: tl, start: 'top 75%', end: 'bottom 55%', scrub: 0.8 } });
+    t.fromTo(fill, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1 });
+    t.eventCallback('onUpdate', () => {
+      const reach = t.progress() * fill.parentElement!.offsetHeight + 12;
+      stops.forEach((s) => s.classList.toggle('lit', s.offsetTop <= reach));
+    });
+    return () => { t.scrollTrigger?.kill(); t.kill(); gsap.set(fill, { clearProps: 'clipPath' }); };
+  };
+  const mm = gsap.matchMedia();
+  if (scene && track && viewport) mm.add('(min-width: 1024px)', buildHorizontal);
+  mm.add(scene && track && viewport ? '(max-width: 1023px)' : 'all', buildVertical);
 });
 
 /* Refresh measurements once media and fonts settle */

@@ -37,6 +37,8 @@ const prophecies = defineCollection({
     status: z.enum(STATUS),
     date: z.string().optional(),     // display date, e.g. "1948"
     timeline: z.number().optional(), // position on the visual timeline; omit to leave off
+    era: z.string().optional(),      // timeline divider shown before this stop, e.g. "Revelation 17 prophecy initiated"
+    details: z.array(z.string()).default([]), // short list shown on the Tracker, e.g. the five fallen kings
     summary: z.string(),
     evidence: z.array(z.object({ label: z.string(), url: z.string().url().optional() })).default([]),
     updated: z.coerce.date(),
