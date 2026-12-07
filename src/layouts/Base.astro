@@ -65,7 +65,12 @@ const orgSchema = {
     <Footer />
 
     <script>
-      import '../scripts/motion';
+      // Cinematic motion loads on its own: if it ever fails, content must still appear.
+      import('../scripts/motion').catch((err) => {
+        console.error('Motion failed to load', err);
+        document.querySelectorAll('[data-tl-stop]').forEach((s) => s.classList.add('lit'));
+        document.querySelectorAll<HTMLElement>('[data-tl-fill]').forEach((f) => (f.style.transform = 'none'));
+      });
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       // Reveal sections once as they enter the viewport.

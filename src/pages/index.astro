@@ -179,6 +179,54 @@ const stats = [
     </div>
   </section>
 
+  <!-- ============ WHY WATCH ============ -->
+  <section class="section why" aria-labelledby="why-title">
+    <div class="container">
+      <div class="why-head">
+        <p class="eyebrow">Why watch</p>
+        <h2 id="why-title" class="big" data-split>Prophecy that changes how you live</h2>
+        <p class="lede">Jesus told His followers to discern the signs of the times (Matthew 16:3) and to stay awake (Matthew 24:42). Studying prophecy is not about fear or guessing dates. It is about knowing the Word well enough to recognize what is unfolding, and living ready for His return.</p>
+      </div>
+      <ol role="list" class="why-list">
+        <li data-reveal style="--i:0">
+          <span class="why-n" aria-hidden="true">01</span>
+          <h3>Know the Word, not the headlines</h3>
+          <p>Work through Daniel, Revelation and the prophets passage by passage, so your understanding of the end times rests on Scripture rather than on speculation or sensationalism.</p>
+          <p class="why-ref">2 Timothy 3:16–17</p>
+        </li>
+        <li data-reveal style="--i:1">
+          <span class="why-n" aria-hidden="true">02</span>
+          <h3>Discern deception</h3>
+          <p>Scripture warns of a falling away, false prophets and a coming lawless one. Learning what the Bible says about them helps you test every teaching and every claim, as the Bereans did.</p>
+          <p class="why-ref">Acts 17:11 · 2 Thessalonians 2:3</p>
+        </li>
+        <li data-reveal style="--i:2">
+          <span class="why-n" aria-hidden="true">03</span>
+          <h3>Grow in faith, not fear</h3>
+          <p>Seeing God’s Word come to pass strengthens trust in Him. Prophecy is given so believers are not caught off guard, but walk as children of the light, sober and expectant.</p>
+          <p class="why-ref">1 Thessalonians 5:4–6</p>
+        </li>
+        <li data-reveal style="--i:3">
+          <span class="why-n" aria-hidden="true">04</span>
+          <h3>Prepare, and help others prepare</h3>
+          <p>Watching shapes how you pray, how you live and how you share the Gospel. The goal is to be found faithful and ready, and to bring others with you.</p>
+          <p class="why-ref">Luke 21:36</p>
+        </li>
+      </ol>
+      <div class="why-live panel-gold" data-reveal>
+        <div>
+          <p class="eyebrow">Real time</p>
+          <h3>Scripture, read alongside the news</h3>
+          <p>NewsWatch gathers each day’s headlines on the people, nations and events in prophecy, and the Tracker follows where each prophecy stands, so you can weigh current events against the Word as they happen.</p>
+        </div>
+        <div class="why-actions">
+          <a class="btn btn-gold" href="/newswatch">Open NewsWatch <Icon name="arrow" size={16} /></a>
+          <a class="btn btn-ghost" href="/tracker">See the Tracker</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ GO DEEPER ============ -->
   <section class="section" aria-labelledby="deeper-title">
     <div class="container">
@@ -351,6 +399,21 @@ const stats = [
   .book-copy .actions { margin-top: 1.75rem; }
 
   /* ---------- Go deeper ---------- */
+  .why-head { max-width: 62ch; }
+  .why-head .lede { margin-top: 1.1rem; max-width: 60ch; }
+  .why-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem 2rem; margin-top: clamp(2rem, 4vw, 3rem); counter-reset: none; }
+  .why-list li { display: flex; flex-direction: column; gap: 0.55rem; padding-top: 1.1rem; border-top: 1px solid var(--gold-panel-border); }
+  .why-n { font-family: var(--font-display); font-size: 0.875rem; letter-spacing: 0.12em; color: var(--gold); }
+  .why-list h3 { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.2; }
+  .why-list p { color: var(--text-2); font-size: 0.9375rem; }
+  .why-list .why-ref { margin-top: auto; padding-top: 0.25rem; font-size: 0.8125rem; color: var(--text-3); letter-spacing: 0.02em; }
+  .why-live { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-top: clamp(2rem, 4vw, 3rem); padding: clamp(1.25rem, 3vw, 2rem); }
+  .why-live > div:first-child { max-width: 62ch; }
+  .why-live h3 { font-family: var(--font-display); font-size: 1.375rem; line-height: 1.2; margin-top: 0.35rem; }
+  .why-live p:not(.eyebrow) { color: var(--text-2); margin-top: 0.5rem; }
+  .why-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  @media (max-width: 1100px) { .why-list { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) { .why-list { grid-template-columns: 1fr; } }
   .deeper { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
   .deeper .panel { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.75rem 1.5rem 1.5rem; transition: border-color 240ms ease, transform 240ms var(--ease-out); }
   .deeper :global(.d-icon) { color: var(--gold); margin-bottom: 0.4rem; }

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Fixed
+- Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
+
+### Added
+- Home: "Why watch" section after the book: four Scripture-referenced benefits of studying prophecy for the Christian walk, plus a real-time callout linking NewsWatch and the Tracker.
+
 ### Added — Prince Hassan bin Talal research
 - NewsWatch searches for Prince Hassan are now "prince hassan bin talal jordan", "prince hassan bin talal israel" and "prince hassan bin talal" (19 relevant stories found); his stories are kept for a year (`keepDays`, new per-topic option).
 - Two more of the Watchman's own videos added to the Antichrist topic (77 video pages).
