@@ -138,6 +138,7 @@ const chapters = Array.from({ length: 22 }, (_, i) => i + 1);
 
       {topic.id === 'antichrist' && (
         <section class="box box-gold">
+          <img class="box-cover" src="/media/book/jordanian-man-of-sin.webp" alt="The Jordanian Man of Sin book cover" width="640" height="960" loading="lazy" decoding="async" />
           <p class="eyebrow">Coming soon</p>
           <h2 class="box-h display">The Jordanian Man of Sin</h2>
           <p class="box-p">[One-line description of the upcoming book.] Join the waitlist to hear first.</p>
@@ -189,6 +190,7 @@ const chapters = Array.from({ length: 22 }, (_, i) => i + 1);
   .src-grid > li { display: grid; }
   .side { position: sticky; top: calc(var(--header-h) + 1.25rem); display: grid; gap: 1rem; }
   .box { padding: 1.25rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); display: grid; gap: 0.85rem; }
+  .box-cover { width: min(180px, 60%); height: auto; border-radius: 4px; box-shadow: 0 14px 30px -12px rgb(0 0 0 / 0.7); }
   .box-gold { background: var(--gold-panel); border-color: var(--gold-panel-border); }
   .box-h { font-family: var(--font-body); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
   .box-h.display { font-family: var(--font-display); font-size: 1.15rem; letter-spacing: 0.02em; text-transform: none; }

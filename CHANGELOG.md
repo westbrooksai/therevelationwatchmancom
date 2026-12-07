@@ -6,6 +6,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
+- The Jordanian Man of Sin: owner's book cover on Resources (replaces the Coming Soon placeholder) and in the Antichrist hub waitlist box.
 - Home: "Why watch" section after the book: four Scripture-referenced benefits of studying prophecy for the Christian walk, plus a real-time callout linking NewsWatch and the Tracker.
 
 ### Added — Prince Hassan bin Talal research
