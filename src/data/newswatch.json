@@ -1,7 +1,567 @@
 {
-  "updated": "2026-12-06T21:44:02.877Z",
+  "updated": "2026-12-08T00:06:16.482Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "44efc1dfbf6d",
+      "title": "US and Israel have two-year window on Iran, ex-Israeli security adviser says",
+      "summary": "The United States and Israel have a two-year window to achieve substantial change in Iran before President Donald Trump leaves office, former Israeli national security adviser Eyal Hulata told Iran ...",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/202612079957",
+      "image": "http://www.bing.com/th?id=ONUT._xFNNbYPPEi65w92hfKksw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T15:59:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "2a12add460ed",
+      "title": "Trump reportedly snubs Netanyahu's call amid Iran strike push: 'Cook up a war'",
+      "summary": "Tensions remain high following Trump's comments urging Israel to wait for a new government before acting against Iran ...",
+      "source": "Times Now on MSN",
+      "url": "https://www.msn.com/en-in/news/other/trump-reportedly-snubs-netanyahus-call-amid-iran-strike-push-cook-up-a-war/ar-AA2j3OtA",
+      "image": "http://www.bing.com/th?id=ONUT.9nbtxW0EJVFy9OXhQaZxog&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T15:52:27.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "2c7fadea6b61",
+      "title": "Pope Leo XIV explains the Christian symbolism behind the Christmas tree",
+      "summary": "The Vatican unveiled this year's Nativity scene and illuminated a 78-foot Christmas tree in St. Peter's Square on Dec. 7.",
+      "source": "The Catholic Spirit",
+      "url": "https://www.thecatholicspirit.com/news/nation-and-world/from-the-pope/pope-leo-xiv-explains-the-christian-symbolism-behind-the-christmas-tree/",
+      "image": "http://www.bing.com/th?id=ONUT.6ggcrWPbAY7zA1UtZ_m8pg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:46:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "b022f3ea9877",
+      "title": "Would Eisenkot take Israel back to war with Iran?",
+      "summary": "Israel’s prime minister-designate Gadi Eisenkot shares Benjamin Netanyahu’s determination to prevent a nuclear-armed Iran, but could differ over when to use force and whose backing to seek, Israeli ...",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/202612077065",
+      "image": "http://www.bing.com/th?id=ONUT.lHnZrgJC041Csv_1SSAbFQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:38:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "9a44e56ca377",
+      "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu's defense minister issued a stunning statement on Monday accusing Gadi Eisenkot — the opposition leader on the cusp of taking power — of attempting to ...",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack",
+      "image": "http://www.bing.com/th?id=ONUT.DuVcmTHHG64HwY9bPScIyg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:27:00.000Z",
+      "topics": [
+        "iran-israel",
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "41733616f58c",
+      "title": "Child cancer patients light Christmas tree to begin holiday season at the Vatican",
+      "summary": "Pope Leo XIV met with the event organizers on Monday, ahead of the lighting and blessing of the Nativity scene the same day.",
+      "source": "EWTN",
+      "url": "https://www.ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
+      "image": "http://www.bing.com/th?id=ONUT.BT_mkFFYBnVabLX3_50MIg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:23:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "c3be76064550",
+      "title": "Eisenkot Says He’s Formed New Government, But Obstacles Remain to Oust Netanyahu",
+      "summary": "Should Eisenkot fail to win a confidence vote in the Knesset, Netanyahu will have another chance to form a government.",
+      "source": "Truthout",
+      "url": "https://truthout.org/articles/eisenkot-says-hes-formed-new-government-but-obstacles-remain-to-oust-netanyahu/",
+      "image": "http://www.bing.com/th?id=ONUT.t_E1Owf3tRtBQAgzlSYMMA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:19:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "91c2fa2a6872",
+      "title": "At the Vatican, Pope Leo’s Nativity makes a quiet case for giving inmates a second chance",
+      "summary": "VATICAN CITY (RNS) — Inmates at an Italian prison helped build this year’s Nativity scene in St. Peter’s Square, where a black sheep stands beside the Holy Family.",
+      "source": "Religion News Service on MSN",
+      "url": "https://www.msn.com/en-us/news/other/at-the-vatican-pope-leo-s-nativity-makes-a-quiet-case-for-giving-inmates-a-second-chance/ar-AA2j3C1h",
+      "image": "http://www.bing.com/th?id=ORMS.ce6512b0fb0b54df8e3eba9c3d614a13&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T14:18:37.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "43dedf938fc2",
+      "title": "Deputy Prime Minister and Minister of State for Defense Affairs participates in Jordan conference on Preserving Humanity in War",
+      "summary": "Amman: Deputy Prime Minister and Minister of State for Defense Affairs HE Sheikh Saoud bin Abdulrahman bin Hassan bin Ali Al Thani participated ...",
+      "source": "The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/article/07/12/2026/deputy-prime-minister-and-minister-of-state-for-defense-affairs-participates-in-jordan-conference-on-preserving-humanity-in-war",
+      "image": "http://www.bing.com/th?id=ONUT.HPWyei5Jzz5qKS0um0uIEw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T13:58:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "7fb944e6c5bf",
+      "title": "Pope Leo XIV’s late December 2026, early January 2027 liturgical calendar",
+      "summary": "The liturgical celebrations include Christmas; the solemnity of Mary, Mother of God; and Epiphany. The Vatican has released the schedule of liturgies that Pope Leo XIV will celebrate in late December ...",
+      "source": "EWTN",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-s-december-2026-january-2027-liturgical-calendar",
+      "image": "http://www.bing.com/th?id=ONUT.DK4hxvY3-O5FVkmfo_g3pQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T13:42:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "908d72e9fc86",
+      "title": "What Pope Francis’ critics get wrong about his visions of hell",
+      "summary": "Pope Francis’ visions of the devil in no way suggest that he was under the influence of evil or had surrendered to its power, as some of his critics would have us believe.",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/faith-and-reason/2026/12/07/pope-francis-diaries-hell-devil-spiritual-exercises-jesuit-ignatius/",
+      "image": "http://www.bing.com/th?id=ONUT.4w4r3yBbRqdngcDo6Paaxw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T13:01:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "40e9aa510b87",
+      "title": "Jennifer Hudson sings ‘Respect’ for Pope Leo XIV at Vatican Christmas concert",
+      "summary": "*Jennifer Hudson performed for Pope Leo XIV and thousands of guests at the Vatican’s annual Christmas concert on Saturday, Dec. 5, The Associated Press reports. The EGOT winner headlined the evening ...",
+      "source": "EURweb on MSN",
+      "url": "https://www.msn.com/en-us/news/other/jennifer-hudson-sings-respect-for-pope-leo-xiv-at-vatican-christmas-concert/ar-AA2j3V9j",
+      "image": "http://www.bing.com/th?id=ONUT.b8VnXa7DP1OeoBJqmSEPmA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T13:00:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "7ad760861450",
+      "title": "Russia is reportedly helping Iran with the same engine tech it uses on some of its ICBMs",
+      "summary": "Russian engineers are reportedly helping Iran master the RD-250, a Soviet-designed rocket engine that powers some of Russia’s own ICBMs, or intercontinental ballistic missiles. Western officials told ...",
+      "source": "Morning Overview on MSN",
+      "url": "https://www.msn.com/en-us/technology/general/russia-is-reportedly-helping-iran-with-the-same-engine-tech-it-uses-on-some-of-its-icbms/ar-AA2j3w8N",
+      "image": "http://www.bing.com/th?id=ONUT.-7xviZFj7jO_x--Nfq9UYA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T11:55:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "36aafd0bc2d9",
+      "title": "Between St. Louis and the Arkansas border is 'the UFO capital of Missouri' with tasty eats and marinas",
+      "summary": "This small town once received national attention for its reported UFO sightings —today, it celebrates its otherworldly legacy with a unique park and festival.",
+      "source": "Islands on MSN",
+      "url": "https://www.msn.com/en-us/travel/general/between-st-louis-and-the-arkansas-border-is-the-ufo-capital-of-missouri-with-tasty-eats-and-marinas/ar-AA2j397G",
+      "image": "http://www.bing.com/th?id=ONUT.JbhVnIC1BXIRGCLxzTA9vg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T10:45:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "0fb59f4001f5",
+      "title": "Jordan’s king urges global commitment to humanitarian law without double standards",
+      "summary": "Jordan’s King Abdullah II called Monday for stronger international commitment to humanitarian law, urging countries to translate their ...",
+      "source": "Syrian Arab News Agency",
+      "url": "https://sana.sy/en/middle-east/2365837/",
+      "image": "http://www.bing.com/th?id=ONUT.nJGEBShJHbKZaAw3GOTVeQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T09:39:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "ca9410e524fb",
+      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+      "summary": "Israel's parliament is set to vote within seven days on whether to approve a government led by opposition leader Gadi Eisenkot.",
+      "source": "Newsday",
+      "url": "https://www.newsday.com/news/nation/iran-israel-eisenkot-houthis-december-7-2026-v23718",
+      "image": "http://www.bing.com/th?id=ONUT.7TE3lkmT4IGs51r62GMj4g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T08:40:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "3ea85003494c",
+      "title": "Pope Leo XIV will visit Croatia and Slovenia in May in first confirmed trips for 2027",
+      "summary": "In Slovenia, Leo will have to confront one of the biggest sex abuse scandals to roil the Vatican in recent years.",
+      "source": "Los Angeles Daily News",
+      "url": "https://www.dailynews.com/2026/12/07/pope-leo-croatia-slovenia-trip/",
+      "image": "http://www.bing.com/th?id=ONUT.CPOWyWVAbz09GQweJpXw5A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T08:29:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "f019bce8d250",
+      "title": "Israel’s Eisenkot says he would back new joint US-Israeli strike on Iran",
+      "summary": "Gadi Eisenkot, the Yashar party leader trying to form Israel’s next government, is ready to support a new joint Israeli-US military operation against Iran, his party said on December 7. The statement ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/israel-eisenkot-says-back-joint-162129260.html",
+      "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T08:21:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "4ffcbc292d30",
+      "title": "President al-Sharaa, Jordan’s king discuss bilateral ties and regional developments",
+      "summary": "President Ahmad al-Sharaa met with Jordan’s King Abdullah II on Monday to discuss strengthening bilateral relations and expanding ...",
+      "source": "Syrian Arab News Agency",
+      "url": "https://sana.sy/en/politics/2365775/",
+      "image": "http://www.bing.com/th?id=ONUT.DJlzFN2riGEpPFLPwuFneQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T08:15:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "bb7010d68f0e",
+      "title": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
+      "summary": "Former Israeli military chief Gadi Eisenkot has declared himself ready to replace Benjamin Netanyahu as prime minister, but his path to power rests on a fragile coalition that could depend on support ...",
+      "source": "NBC News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/fragile-coalition-will-make-or-break-eisenkot-s-bid-to-replace-netanyahu/ar-AA2j2jHf",
+      "image": "http://www.bing.com/th?id=ONUT.vbHrdFDsveDubdPWLLU0nQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T07:49:56.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "7c17c2fa54bf",
+      "title": "Netanyahu reshares Nick Fuentes clip about PM's personal influence as he faces loss of power",
+      "summary": "\"Without him, Israel is a weaker state. And it's especially weaker relative to the United States,\" Fuentes said.",
+      "source": "Just the News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-reshares-nick-fuentes-clip-about-pms-personal-influence-as-he-faces-loss-of-power/ar-AA2j2rj8",
+      "image": "http://www.bing.com/th?id=ONUT.2hfdt74SZWLro8VHjy4Nuw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T07:30:26.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "6b48f2867e30",
+      "title": "Netanyahu, Israel's longest-serving PM, looks at back seat",
+      "summary": "Benjamin Netanyahu is Israel's consummate political survivor who has been in and out of the top job for three decades.In failing to do so, Netanyahu loses his political leverage to avoid potential ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/netanyahu-israels-longest-serving-pm-152008003.html",
+      "image": "http://www.bing.com/th?id=ONUT.G5DeB55T70DaZz5TxyqdhA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T07:20:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "a54581e5fa90",
+      "title": "President attends 'Humanity in War' conference in Jordan",
+      "summary": "President Mirza Fakhrul Islam Alamgir has participated in an international conference titled \"High-Level Conference on Humanity in War\" at the Dead Sea in Jordan on behalf of Bangladesh at the ...",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "url": "https://www.bssnews.net/news-flash/454180",
+      "image": null,
+      "published": "2026-12-07T06:48:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "04c740c5903b",
+      "title": "Pope Leo XIV to visit Croatia and Slovenia in May next year, Vatican says",
+      "summary": "Pope Leo XIV, the first US pope, travelled to Peru, Uruguay and Argentina in November, shortly after undergoing surgery to remove a cancerous tumour from his lung.View on euronews ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/articles/pope-leo-xiv-visit-croatia-122204946.html",
+      "image": "http://www.bing.com/th?id=ONUT.sUsmtERKksFB1l3muYBv0Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T05:25:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "5c1587ba1238",
+      "title": "Netanyahu’s Rule in Israel on the Line as Eisenkot Unveils Coalition Deal",
+      "summary": "Israeli opposition leader Gadi Eisenkot has formed a new governing coalition and notified President Isaac Herzog before the deadline, taking the first step ...",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/videos/netanyahus-rule-in-israel-on-the-line-as-eisenkot-unveils-coalition-deal",
+      "image": "http://www.bing.com/th?id=ONUT.zyiE9VjwoK9X8QN0Y9LVWA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T04:52:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "38253af8a2f5",
+      "title": "Netanyahu Pushes Nick Fuentes’ Claim That Israel Will Be ‘Weaker’ Without Him as Ouster Looms",
+      "summary": "Fuentes argued that Netanyahu’s network of political allies in the US afforded Israel an advantage that his potential successor would struggle to replicate. The post Netanyahu Pushes Nick Fuentes’ ...",
+      "source": "Mediaite on MSN",
+      "url": "https://www.msn.com/en-us/tv/news/netanyahu-pushes-nick-fuentes-claim-that-israel-will-be-weaker-without-him-as-ouster-looms/ar-AA2j1LFa",
+      "image": "http://www.bing.com/th?id=ORMS.8994bafdea3f0c557ddb73237b74a1ca&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T04:42:13.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "99a9270d30b1",
+      "title": "Kazakh president meets with Jordan king, UN chief in Amman",
+      "summary": "Kazakh President Kassym-Jomart Tokayev held separate meetings with Jordans King Abdullah II and UN Secretary-General Antonio Guterres in Amman to discuss strengthening international humanitarian law ...",
+      "source": "anews",
+      "url": "https://www.anews.com.tr/world/2026/12/07/kazakh-president-meets-with-jordan-king-un-chief-in-amman",
+      "image": "http://www.bing.com/th?id=ONUT.VEZOM2u5DHEGIpJZf6gfhA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T04:30:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "70c8efc2fa39",
+      "title": "Kiren Rijiju leads Indian delegation at Humanity in War conference in Jordan",
+      "summary": "Amman, December 7 (Daily Kiran) : Central Parliamentary and Minority Affairs Minister Kiren Rijiju led an Indian delegation at the high-level 'Humanity in War' conference held on December 7 in the ...",
+      "source": "Newspoint on MSN",
+      "url": "https://www.msn.com/en-in/news/other/kiren-rijiju-leads-indian-delegation-at-humanity-in-war-conference-in-jordan/ar-AA2j25D4",
+      "image": "http://www.bing.com/th?id=ONUT.UKbEGF1XojmWkD94YIa5fg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T04:13:04.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "f40a80c5d3af",
+      "title": "Spoke with Trump: Israel PM hopeful Gadi Eisenkot open to striking Iran",
+      "summary": "Eisenkot's Yashar party also rejected allegations that he tried to halt a new operation on Iran by rushing to form a new government before the December 7 deadline.",
+      "source": "NDTV on MSN",
+      "url": "https://www.msn.com/en-in/news/other/spoke-with-trump-israel-pm-hopeful-gadi-eisenkot-open-to-striking-iran/ar-AA2j1er8",
+      "image": "http://www.bing.com/th?id=ONUT.GttUOFG8wpdDiH0weH0slQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T04:11:51.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "05ec58ee94a1",
+      "title": "Katz says Eisenkot rushed to form Israel coalition to stop Iran strike",
+      "summary": "Outgoing Israeli Defence Minister Israel Katz accused prime minister-designate Gadi Eisenkot on Monday of rushing to form a minority government to head off a possible joint Israeli-US attack on Iran.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/katz-says-eisenkot-rushed-form-114826252.html",
+      "image": "http://www.bing.com/th?id=ONUT.2DmVx7-N9_daqOiSDmSWuQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T03:48:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "d1013c7eeb7b",
+      "title": "Tokayev meets King of Jordan in Amman",
+      "summary": "President of Kazakhstan Kassym-Jomart Tokayev met with King Abdullah II of Jordan, reports Akorda. \"Ahead of the High-Level Conference 'Humanity in ...",
+      "source": "Kazakh Telegraph Agency - KazTAG",
+      "url": "https://kaztag.kz/en/news/tokayev-meets-king-of-jordan-in-amman",
+      "image": null,
+      "published": "2026-12-07T03:18:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "8c661aa75e99",
+      "title": "From spending to strength: How EU defence-industrial policy can be more effective",
+      "summary": "How can the next EU budget best support Europe's defence build-up? EU funding should focus on areas where it can add most value: accelerating defence innovation, fostering effective armaments ...",
+      "source": "iss.europa.eu",
+      "url": "https://www.iss.europa.eu/publications/briefs/spending-strength-how-eu-defence-industrial-policy-can-be-more-effective",
+      "image": "http://www.bing.com/th?id=ONUT.notjuKyLy82OUVtCNam-GA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T02:04:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "7401029211f6",
+      "title": "Jerusalem mayor calls for unity as he lights third Chanukah candle",
+      "summary": "An international delegation, including visitors from Portugal, toured the Old City’s Christian Quarter before joining Moshe Lion for a candle-lighting ceremony at City Hall.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/jerusalem-mayor-lights-chanukah-candles-stresses-unity-during-holiday-season",
+      "image": "http://www.bing.com/th?id=ONUT.aETl1Ob-CC5opT7Pt2SyYQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T01:29:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "482d34b1015f",
+      "title": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era",
+      "summary": "Exactly three years ago, Gadi Eisenkot experienced every parent’s worst nightmare. His son Gal, 25, a combat soldier in the Israeli military’s 699th Battalion, had been killed fighting in Gaza. It was ...",
+      "source": "CNN on MSN",
+      "url": "https://www.msn.com/en-us/news/other/who-is-gadi-eisenkot-the-little-known-israeli-politician-who-could-end-the-netanyahu-era/ar-AA2j0J40",
+      "image": "http://www.bing.com/th?id=ONUT.qt26Cs-RswAe5xzCi3KcLA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T01:10:03.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "73c18b97d562",
+      "title": "‘Before State of Israel, Chanukah was Independence Day,’ National Library of Israel curator says",
+      "summary": "This is the holiday when you can speak with the children, and also with everybody, about rebellion, about our defending our own culture, defending our sovereignty,” Hezi Amiur, National Library of ...",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/feature/before-state-of-israel-chanukah-was-independence-day-national-library-of-israel-curator-says",
+      "image": null,
+      "published": "2026-12-06T23:16:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "dc5c06d47896",
+      "title": "Explainer-Israel's Netanyahu Closer to Losing Power but Rival Eisenkot Still Faces Hurdles",
+      "summary": "JERUSALEM, Dec 7 (Reuters) - Prime Minister Benjamin Netanyahu is close to losing power but his rival Gadi ⁠Eisenkot ⁠is still a few steps away from unseating Israel's longest-serving ⁠leader and his ...",
+      "source": "U.S. News & World Report",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-07/explainer-israels-netanyahu-closer-to-losing-power-but-rival-eisenkot-still-faces-hurdles",
+      "image": "http://www.bing.com/th?id=ONUT.ne11ctAMmDI6q612zRrxDg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T23:05:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "b87c7d78f438",
+      "title": "Hackers claim they stole 149,000 UFO reports from MUFON",
+      "summary": "A new extortion group listed the Mutual UFO Network on its leak site, claiming case files dating back to 2000, witnesses' IP addresses and thousands of accounts with plaintext passwords.",
+      "source": "Clownfish TV on MSN",
+      "url": "https://www.msn.com/en-us/news/other/hackers-claim-they-stole-149000-ufo-reports-from-mufon/ar-AA2iZXgS",
+      "image": "http://www.bing.com/th?id=ONUT.ugucdOc49qXbhHGnF8TEYQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T19:43:02.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "db57f4eda70a",
+      "title": "Pope Leo XIV: We should never get used to war",
+      "summary": "Pope Leo XIV warned against nations becoming accustomed to war and its violations of human dignity and international law. “Let us embrace a peace that is unarmed and disarming, humble and persevering: ...",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/07/pope-leo-xiv-we-should-never-get-used-to-war/",
+      "image": "http://www.bing.com/th?id=ONUT.mzJn0PyR6X39CIX9BajeEg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T16:00:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "7312d1ea1478",
+      "title": "Jennifer Hudson Wows Pope Leo XIV With Aretha Franklin Classics at Vatican Christmas Concert",
+      "summary": "When Jennifer Hudson gave the audience its cue during Aretha Franklin’s “Respect,” Pope Leo XIV joined in from his seat. The pope mouthed the letters of the song’s title from a white chair in the ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/music/concerts/articles/jennifer-hudson-wows-pope-leo-013048112.html",
+      "image": "http://www.bing.com/th?id=ONUT.ZF5FaeLZpHk2pZf5ZX06Tg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T16:00:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "d333486a2468",
+      "title": "Jordan's King Urges Unbiased Enforcement of Humanitarian Law",
+      "summary": "King Abdullah II of Jordan on Monday called for the impartial enforcement of international humanitarian law, warning that global peace has no future without respect for its rules.",
+      "source": "Qatar News Agency",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-12/7/jordans-king-urges-unbiased-enforcement-of-humanitarian-law",
+      "image": "http://www.bing.com/th?id=ONUT.LsrLNIwpQMPz8klvfpMFHA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T16:00:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "91f49bfbabb2",
+      "title": "EU moves to invest €500m in security and defence infrastructure funds",
+      "summary": "Six leading institutions join forces with €500m anchor funding for two defence infrastructure funds. Equity investments and physical upgrades to bolster European security are planned.",
+      "source": "The Brussels Times",
+      "url": "https://www.brusselstimes.com/eu-affairs/2440024/eu-moves-to-invest-e500m-in-security-and-defence-infrastructure-funds/",
+      "image": null,
+      "published": "2026-12-06T16:00:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "373e09d563b1",
+      "title": "Israel’s Netanyahu Faces Ouster: What It Means for Trump",
+      "summary": "Trump warned Israelis against choosing anyone but Netanyahu. Now the man poised to replace him may be days from power.",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/israels-netanyahu-faces-ouster-what-it-means-for-trump-12798720",
+      "image": "http://www.bing.com/th?id=ONUT.mOZcrHHwm5d5f3Pq2RouKA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T14:34:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "c2ecd3769040",
+      "title": "Armenian PM Nikol Pashinyan Arrives in Jordan for Global Summit on Humanitarian Law",
+      "summary": "According to the Armenian government’s press service, Pashinyan landed in Amman on Sunday evening, where he was officially greeted at the international airport by Jordan’s Minister of State for ...",
+      "source": "Hetq",
+      "url": "https://hetq.am/en/article/185992",
+      "image": "http://www.bing.com/th?id=ONUT.2O_5QF9X95k-D-XWU5YIjw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T14:31:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
     {
       "id": "847f0b617aab",
       "title": "Netanyahu's Rival Says He Has Formed Government to Oust Him",
@@ -744,6 +1304,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "0357dba61106",
+      "title": "What does Pope Francis' diary teach us about his successor?",
+      "summary": "Alongside the glimpses Pope Leo XIV has offered into his own interior life, Francis' diary brings into focus differences in the two men's spiritual temperaments and their respective approaches to ...",
+      "source": "National Catholic Reporter",
+      "url": "https://www.ncronline.org/vatican/what-does-pope-francis-diary-teach-us-about-his-successor",
+      "image": "http://www.bing.com/th?id=ONUT.WoAWBmjWi_5dZG04TAl05w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-01T16:00:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
       "id": "81b0cad6da0f",
       "title": "Pope Francis’s Diary and Marko Rupnik",
       "summary": "Following the publication of portions of Pope Francis’s private diary last week, the vast majority of media attention has focused on the late pontiff’s extraordinary and chilling claims of having seen ...",
@@ -1082,6 +1655,19 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
+      "id": "3fe59aa093cf",
+      "title": "Europe Tonight: EU leaders clash over record-high budget amid Ukraine funding standoff",
+      "summary": "EU leaders are clashing at the European Council over a record-high long-term budget, divided on defense, farm subsidies, and Ukraine aid. Germany threatens a veto unless all sign on to Ukraine funding ...",
+      "source": "Euronews (English) on MSN",
+      "url": "https://www.msn.com/en-ie/news/other/europe-tonight-eu-leaders-clash-over-record-high-budget-amid-ukraine-funding-standoff/ar-AA2ij0Pa",
+      "image": "http://www.bing.com/th?id=ONUT.ZDsJpxN5BUm8LJTywCNCDg&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-26T08:59:31.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
       "id": "568552723d5e",
       "title": "EU leaders 'light years' away from deal on bloc's long-term budget",
       "summary": "European Union leaders were discussing the bloc's next seven-year budget at a meeting in Brussels on Thursday in an attempt to find common ground, but widely differing positions make a quick ...",
@@ -1119,6 +1705,19 @@
         "ten-kings"
       ],
       "firstSeen": "2026-12-06T21:41:10.298Z"
+    },
+    {
+      "id": "4dbb3abe6b93",
+      "title": "EU leaders to wrestle with seven-year budget, Ukraine financing as they seek December deal",
+      "summary": "European Union leaders will clash on Thursday over the bloc's nearly €1.6 trillion ($1.76 trillion) budget proposal for 2028 to 2034, hoping to narrow differences in pursuit of a deal in December, ...",
+      "source": "The News & Observer",
+      "url": "https://www.newsobserver.com/news/nation-world/world/article318263444.html",
+      "image": "http://www.bing.com/th?id=ONUT.VJA539Nx8CW9CKYzjBFDGw&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-25T19:41:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
     },
     {
       "id": "31c92154c609",
@@ -1355,6 +1954,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "60e128facb6a",
+      "title": "UFO Researchers Claim They Can Make Mysterious Orbs Appear Just By Thinking About Them",
+      "summary": "A group of UFO researchers in Australia says they have discovered a way to make mysterious objects appear in the sky ...",
+      "source": "BroBible",
+      "url": "https://brobible.com/culture/article/ufo-researchers-claim-they-can-summon-orbs/",
+      "image": null,
+      "published": "2026-11-23T02:10:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
       "id": "c4ebb6b34d6c",
       "title": "European firms warn EU leaders against budget cuts on competitiveness",
       "summary": "BRUSSELS, Nov 23 (Reuters) - European green energy and cleantech firms and industry groups warned EU leaders on Monday against proposed cuts to the European Competitiveness Fund, saying the fund is ...",
@@ -1428,7 +2040,8 @@
       "image": null,
       "published": "2026-11-20T23:51:00.000Z",
       "topics": [
-        "ten-kings"
+        "ten-kings",
+        "european-union"
       ],
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
@@ -1550,6 +2163,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "648ad006fde5",
+      "title": "Did Hakeem Jeffries say Jerusalem is '6th borough' of NYC?",
+      "summary": "The House speaker nominee claimed in 2023 that he had visited Israel more than any other country.",
+      "source": "Snopes on MSN",
+      "url": "https://www.msn.com/en-us/news/other/did-hakeem-jeffries-say-jerusalem-is-6th-borough-of-nyc/ar-AA2hIPuv",
+      "image": null,
+      "published": "2026-11-18T14:16:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
       "id": "5f8d83856456",
       "title": "'Coalition of the Willing' meets in Berlin: In an era of waning support, Europe remains committed to Ukraine",
       "summary": "The \"Coalition of the Willing\" supporting Ukraine is gathering in Berlin. One of the key issues under discussion is whether Europe will be able to play a role in future negotiations over the country's ...",
@@ -1665,6 +2291,19 @@
         "prince-hassan"
       ],
       "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "6b020d5d35dd",
+      "title": "Prince El Hassan launches Hashemite endowment for Jerusalem",
+      "summary": "AMMAN — HRH Prince El Hassan bin Talal has led a major national initiative, under Royal endorsement and oversight, to establish the Hashemite Endowment for Jerusalem.The initiative builds on the ...",
+      "source": "The Jordan Times on MSN",
+      "url": "https://www.msn.com/en-ae/news/featured/prince-el-hassan-launches-hashemite-endowment-for-jerusalem/ar-AA1YVq1f",
+      "image": null,
+      "published": "2026-03-18T11:02:50.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-08T00:06:16.482Z"
     },
     {
       "id": "97a7b1555a65",
