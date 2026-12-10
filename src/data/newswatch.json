@@ -1,7 +1,320 @@
 {
-  "updated": "2026-12-08T22:07:43.042Z",
+  "updated": "2026-12-10T01:10:16.175Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "324e4e12a4b5",
+      "title": "Eisenkot getting closer to ousting Netanyahu",
+      "summary": "Israeli opposition leader Gadi Eisenkot is getting closer to ousting Prime Minister Benjamin Netanyahu. He has secured a coalition deal with an ultra-Orthodox Jewish party one day before parliament ...",
+      "source": "NHK",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261210de89357/",
+      "image": "http://www.bing.com/th?id=ONUT.LIC26aJfIZSeSwoQ4t5Icg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T16:00:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "a25ffed8ee6c",
+      "title": "Israel's 38th government lineup announced ahead of confidence vote",
+      "summary": "Israel's 38th government, led by Gadi Eisenkot, has unveiled its ministerial lineup. As the Knesset prepares for a confidence vote, the new coalition faces internal opposition and criticism from ...",
+      "source": "Asianet Newsable on MSN",
+      "url": "https://www.msn.com/en-in/news/other/israels-38th-government-lineup-announced-ahead-of-confidence-vote/ar-AA2jekPW",
+      "image": null,
+      "published": "2026-12-09T15:00:08.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "285a22985f3c",
+      "title": "Christian Embassy Honors Jerusalem’s Growing Diplomatic Community",
+      "summary": "The International Christian Embassy Jerusalem (ICEJ) hosted a reception at the King David Hotel on Tuesday evening, bringing together representatives of all 10 diplomatic missions based in Jerusalem, ...",
+      "source": "The Media Line",
+      "url": "https://themedialine.org/headlines/christian-embassy-honors-jerusalems-growing-diplomatic-community/",
+      "image": "http://www.bing.com/th?id=ONUT.TmwD7jaCEdqvoNL88-TFMg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T14:23:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "e55b8061eb6d",
+      "title": "Advancing Jordan’s National Water Conveyance Project with key milestone",
+      "summary": "On November 18th, Jordan laid the foundation stone for the National Water Conveyance Project, marking a significant step toward strengthening the Kingdom’s water security and officially launching ...",
+      "source": "Markets Insider",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/09/3418774/0/en/advancing-jordan-s-national-water-conveyance-project-with-key-milestone-g2ttow",
+      "image": "http://www.bing.com/th?id=ONUT.cS9SHLJsGmPjGBqSHyO6WQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T14:12:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "9aab74ac8e5b",
+      "title": "Khamenei accuses US, Israel of stoking divisions as Iran shuts down",
+      "summary": "Khamenei Accuses US, Israel of Stoking Divisions as Iran Shuts Down ...",
+      "source": "Newsmax on MSN",
+      "url": "https://www.msn.com/en-us/news/other/khamenei-accuses-us-israel-of-stoking-divisions-as-iran-shuts-down/ar-AA2jdVF2",
+      "image": "http://www.bing.com/th?id=ONUT.5_m-mrtD4tTeHWVDKZ72Mg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T14:03:11.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "f4367196fc8e",
+      "title": "Did Netanyahu say he won't step down even if opposition forms government? We examined footage",
+      "summary": "Social media users misinterpreted remarks the Israeli prime minister made about the formation of a new government.",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/video-israel-government-netanyahu-opposition/",
+      "image": "http://www.bing.com/th?id=ONUT.ZfDxq0bsfg3ZlttRi1n6lA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T12:40:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "0480287079ca",
+      "title": "The subtle message in Pope Leo's Nativity scene",
+      "summary": "Inmates at an Italian prison helped build this year's Nativity scene in St. Peter's Square, where a black sheep stands beside the Holy Family.",
+      "source": "Texas Public Radio",
+      "url": "https://www.tpr.org/religion/2026-12-09/the-subtle-message-in-pope-leos-nativity-scene",
+      "image": "http://www.bing.com/th?id=ONUT.wVQOSMkBNc8M09v29fWd8w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T11:39:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "e4ca65e12099",
+      "title": "Why Iraq Has Become So Important To Iran Amid Its War With US And Israel",
+      "summary": "Araghchi visits Iraq as Washington seeks to curb Tehran's influence. Here's why Baghdad matters to Iran's economy and regional security ...",
+      "source": "Outlook India",
+      "url": "https://www.outlookindia.com/international/us-iran-war-why-iraq-matters-to-tehran-araghchi-visit-middle-east",
+      "image": "http://www.bing.com/th?id=ONUT.3D8uyQl-wlqg8xlJg5P8kA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T11:25:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "1195b6524110",
+      "title": "Former US UFO official Jay Stratton says missing NDAs convinced him nuclear site black triangle 'wasn't ours'",
+      "summary": "Former US UFO official Jay Stratton told podcast host Dr Mayim Bialik that footage he viewed 26 years ago showing a black triangle over a nuclear missile site 'wasn't ours', explaining that no one he ...",
+      "source": "International Business Times UK on MSN",
+      "url": "https://www.msn.com/en-gb/news/other/former-us-ufo-official-jay-stratton-says-missing-ndas-convinced-him-nuclear-site-black-triangle-wasn-t-ours/ar-AA2jcvcU",
+      "image": "http://www.bing.com/th?id=ONUT.A_9LlffJPL8PFA02NPfnXg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T07:33:08.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "a0ac49c657f4",
+      "title": "Soon-to-be Israeli PM said he'd support a strike against Iran. A top Tehran commander issued a warning.",
+      "summary": "\"You'd be wise to learn from the failures of Netanyahu and Trump, before you make another move you'll regret,\" said Ebrahim Razizi.",
+      "source": "International Business Times on MSN",
+      "url": "https://www.msn.com/en-us/news/other/soon-to-be-israeli-pm-said-he-d-support-a-strike-against-iran-a-top-tehran-commander-issued-a-warning/ar-AA2jciMW",
+      "image": "http://www.bing.com/th?id=ONUT.GYUC4RIfadQ0HgzDcjXwkA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T07:15:53.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "90612e186f3e",
+      "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
+      "summary": "By Maayan Lubell Dec 9 (Reuters) - Israel's ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition ...",
+      "source": "Reuters on MSN",
+      "url": "https://www.msn.com/en-us/news/other/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party/ar-AA2jcdos",
+      "image": "http://www.bing.com/th?id=ONUT.3ZKNdFEuMWenPc3w_qSmZw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T07:07:14.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "8321fb5989c1",
+      "title": "King of Jordan and Irish president discuss cooperation and regional developments",
+      "summary": "During a meeting at Al Husseiniya Palace, Jordanian King Abdullah II and Irish President Catherine Connolly discussed enhancing cooperation, particularly in youth and technology, and reaffirmed their ...",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/king-of-jordan-and-irish-president-discuss-cooperation-and-regional-developments-3015872",
+      "image": "http://www.bing.com/th?id=ONUT.SNH-C0_ClRC5yo9FRLqKKQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T06:14:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "9b88e575e726",
+      "title": "President Connolly meets Jordan’s King Abdullah during four-day visit",
+      "summary": "The President also visited two refugee camps during the State visit.",
+      "source": "TheJournal.ie on MSN",
+      "url": "https://www.msn.com/en-ie/news/other/president-connolly-meets-jordan-s-king-abdullah-during-four-day-visit/ar-AA2jcU3K",
+      "image": "http://www.bing.com/th?id=ONUT.WZFrXD-V7Alna_MdpiSx5A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T06:12:20.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "e1775c3ae424",
+      "title": "Israel’s parliament repeals key part of Netanyahu’s judicial overhaul",
+      "summary": "Israel’s parliament has repealed a central part of Prime Minister Benjamin Netanyahu’s judicial overhaul, the first major step by rival Gadi Eisenkot’s bloc to reverse the government’s legacy.",
+      "source": "CNN on MSN",
+      "url": "https://www.msn.com/en-us/news/other/israel-s-parliament-repeals-key-part-of-netanyahu-s-judicial-overhaul/ar-AA2jbwhe",
+      "image": "http://www.bing.com/th?id=ONUT.hDsC0FhqBj0uWF0uW_X08Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T05:20:29.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "359875307fe1",
+      "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal spiritual deception, not aliens",
+      "summary": "\"The Confessionals\" host Tony Merkel says UAP disclosure is a spiritual deception, not aliens, warning pastors to prepare answers for their congregations.",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/christian-leaders-point-to-bible-prophecy-warn-ufo-disclosures-signal-spiritual-deception-not-aliens/ar-AA2jcclC",
+      "image": "http://www.bing.com/th?id=ONUT.BUgSBioegRXvbv7wK6ZQ_A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T05:00:10.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "d378af2accfc",
+      "title": "What Pope Francis’s Diary Reveals",
+      "summary": "In the privacy of his thoughts, he was fixated on his own smallness.",
+      "source": "The Atlantic",
+      "url": "https://www.theatlantic.com/culture/2026/12/pope-francis-diary/689703/",
+      "image": "http://www.bing.com/th?id=ONUT.KE3ov-zVPk4TSth4njJ-WQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T04:00:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "dc716952c349",
+      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+      "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+      "image": "http://www.bing.com/th?id=ONUT.mSMVBqW1GSpA4FJ5VeK29Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T03:22:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "65b95396dea3",
+      "title": "Ukraine’s Role In European Security Grows As EU Sends New Defense Aid",
+      "summary": "As Ukraine’s role in European security grows, the European Union has sent it €1.79 billion in defense funding. EU leaders will also decide on a new €45 billion loan.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/ukraine-role-european-security-grows-110000807.html",
+      "image": "http://www.bing.com/th?id=ONUT.Z31_J8vBTS5GsI0EAroK6Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T03:00:00.000Z",
+      "topics": [
+        "ten-kings",
+        "european-union"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "54670e6414b1",
+      "title": "News Analysis: Netanyahu, on verge of ouster, leaves trail of political wreckage in U.S.",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu's strategy of sustained military offensives — drawing Israel into conflicts in Gaza, Syria, Lebanon, Yemen and Iran — has tested the patience of an ...",
+      "source": "Los Angeles Times",
+      "url": "https://www.latimes.com/politics/story/2026-12-09/netanyahu-on-verge-of-ouster-leaves-trail-of-political-wreckage-in-u-s",
+      "image": "http://www.bing.com/th?id=ONUT.QMkeJdunWDugrwLeB8HbKA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T03:00:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "2662a0e31a16",
+      "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+      "summary": "Israeli opposition leader Gadi Eisenkot plans to ask parliament to approve his proposed government on Thursday.",
+      "source": "Associated Press News",
+      "url": "https://apnews.com/article/eisenkot-netanyahu-israel-knesset-politics-ultraorthodox-vote-95d79d4a017afabc4f8df77222de9482",
+      "image": "http://www.bing.com/th?id=ONUT.GS1xgTA1TJZEoWaepRheQw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T02:29:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "f98f31f27a81",
+      "title": "France Receives $2.5B in First EU Defense Loan Payment",
+      "summary": "France has received $2.5 billion in its first payment under the European Union’s Security Action for Europe defense loan program.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/09/france-first-eu-defense-loan/",
+      "image": "http://www.bing.com/th?id=ONUT.BP8Pt-JbS7wnreoPOPyKkA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T01:47:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "e5718ead6825",
+      "title": "EU should maintain funding to sustain growth in European defence sector, says trade body",
+      "summary": "The European Union should keep up funding for the growing aerospace and defence sectors, said a leading trade association on Wednesday, given their importance due to ...",
+      "source": "AOL",
+      "url": "https://www.aol.com/articles/eu-maintain-funding-sustain-growth-073354000.html",
+      "image": "http://www.bing.com/th?id=ONUT.l6xMgoWHmRMXNOMwcpfMng&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-08T16:01:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "6064f01bd9a6",
+      "title": "EU public urges independence in energy and defence despite higher costs",
+      "summary": "As inflation bites, over half of EU citizens demand action on cost of living. Meanwhile, faith in the EU’s role and future is beginning to waver.",
+      "source": "The Brussels Times",
+      "url": "https://www.brusselstimes.com/2442742/eu-public-urges-independence-in-energy-and-defence-despite-higher-costs",
+      "image": "http://www.bing.com/th?id=ONUT.pk65ioCS0VI7ei2DqEWRSw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-08T16:01:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "e3883a975808",
+      "title": "Netanyahu urges supporters to ‘stay and object’ new Israeli government set to oust him",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu called on his supporters to join him Wednesday to protest the formation of opposition leader Gadi Eisenkot’s government — which he said will “bring about the ...",
+      "source": "New York Post on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-urges-supporters-to-stay-and-object-new-israeli-government-set-to-oust-him/ar-AA2j9Dhf",
+      "image": "http://www.bing.com/th?id=ORMS.461676bc32b2fbcfd52c9c39d1d7fdeb&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-08T15:31:15.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
     {
       "id": "3da4f674dd08",
       "title": "Netanyahu calls for protests to block Eisenkot government",
@@ -14,6 +327,19 @@
         "netanyahu"
       ],
       "firstSeen": "2026-12-08T22:07:43.042Z"
+    },
+    {
+      "id": "50287bdeec53",
+      "title": "Netanyahu Urges Protest Against Eisenkot Coalition",
+      "summary": "Netanyahu Urges Protest Against Eisenkot Coalition ...",
+      "source": "Newsmax on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-urges-protest-against-eisenkot-coalition/ar-AA2j93gO",
+      "image": "http://www.bing.com/th?id=ONUT.99YgBoxP-3qEgG4ppCn9lw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-08T13:59:28.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
       "id": "170ef0f36b42",
@@ -535,6 +861,19 @@
         "jordan"
       ],
       "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "730014e88fba",
+      "title": "UFO Whistleblower Is Helping Congress Investigate Claims Of Experiments Involving Mysterious Biological Material",
+      "summary": "Remember Jake Barber, the former military helicopter pilot who claimed last year that he participated in a secret government operation ...",
+      "source": "BroBible",
+      "url": "https://brobible.com/culture/article/ufo-whistleblower-congress-secret-biological-experiments/",
+      "image": "http://www.bing.com/th?id=ONUT.F5oZU61-60mRY1SBXYzV5A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-07T07:57:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
       "id": "bb7010d68f0e",
@@ -1317,6 +1656,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "0cdf6870af6f",
+      "title": "Iran evades US blockade, transporting oil products over land, sea to UAE, Asia, Russia",
+      "summary": "Iran's exports include cooking gas to Asia, oil to Iraq transported overland, and refinery feedstock to the United Arab Emirates, the Wall Street Journal reported.",
+      "source": "The Jerusalem Post on MSN",
+      "url": "https://www.msn.com/en-us/money/general/iran-evades-us-blockade-transporting-oil-products-over-land-sea-to-uae-asia-russia/ar-AA2iUsql",
+      "image": "http://www.bing.com/th?id=ONUT.lEfDEBGX30t04FZvVXYWbQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-05T01:00:06.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
       "id": "be41f4693269",
       "title": "Parliamentary Delegation Takes Part In Orthodox Assembly Meeting In Romania",
       "summary": "Parliamentary Delegation Takes Part In Orthodox Assembly Meeting In Romania. Amman, Dec. 5 (Petra) -- Jordan will remain secure and stable despite regional chal ...",
@@ -1731,6 +2083,19 @@
         "iran-israel"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
+    },
+    {
+      "id": "9a02c12e81cd",
+      "title": "Five hidden gems in Pope Francis’ private diary",
+      "summary": "Our Editorial Director points out that the first reactions to The Private Diary of Pope Francis were about the devil, but that the heart of the volume ...",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html",
+      "image": "http://www.bing.com/th?id=ONUT.LtlJadpZTvypPOk5ZcNH2A&pid=News&w=640&h=360&c=14",
+      "published": "2026-11-30T06:00:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
       "id": "cc636165cf32",
@@ -2279,6 +2644,19 @@
       "firstSeen": "2026-12-08T22:07:43.042Z"
     },
     {
+      "id": "5c20d9dbc9d0",
+      "title": "‘Menacing eyes’: Pope Francis’s diary details three encounters with the devil",
+      "summary": "Late pontiff’s innermost thoughts, reflections and fears are revealed in published passages from his private diary ...",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/24/pope-francis-gates-of-hell-clerical-sexual-abuse-scandal-diary-excerpts-reveal",
+      "image": null,
+      "published": "2026-11-23T21:09:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
       "id": "f1442eb15c46",
       "title": "Mirziyoyev arrives in Amman for state visit to Jordan",
       "summary": "Uzbek President Shavkat Mirziyoyev and his wife arrived in Amman for a state visit, where they were welcomed by King Abdullah II and Queen Rania.",
@@ -2475,6 +2853,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "1b8e36f37341",
+      "title": "New UFO files show contractor planned vault for \"exotic material\"",
+      "summary": "The Pentagon's latest batch of UFO files includes a report from a government contractor detailing plans for an underground vault to store \"exotic material or tissue\" it was seeking.",
+      "source": "CBS News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/new-ufo-files-show-contractor-planned-vault-for-exotic-material/ar-AA2hRm0t",
+      "image": null,
+      "published": "2026-11-20T07:57:55.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
       "id": "94455d6cb569",
       "title": "'Coalition of the Willing': Ukraine's allies meet in Berlin after Trump-Putin-Xi talks",
       "summary": "Ukraine's allies met Thursday for a \"Coalition of the Willing\" summit in Berlin with President Volodymyr Zelensky to stress solid wartime support for Kyiv and to push for a European role in any ...",
@@ -2618,19 +3009,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "8aac0cf6f9c9",
-      "title": "Russia Pledges Eight More Nuclear Reactors To Iran, Aiding Ayatollahs",
-      "summary": "Amid America's campaign to degrade Iranian nuclear capabilities, Moscow has publicly thrown Tehran a lifeline for its nuclear ambitions: a decade defining development.",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/arielcohen/2026/11/09/russia-pledges-eight-more-nuclear-reactors-to-iran-aiding--ayatollahs/",
-      "image": null,
-      "published": "2026-11-09T18:55:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "5886fb24888f",
       "title": "Prince Hassan participates in Cyprus summit, calls for regional cooperation, just political solutions",
       "summary": "AMMAN — HRH Prince Hassan on Monday took part via video conference in the opening plenary session of the 22nd annual Cyprus Summit, being organised by The Economist in Nicosia on Monday and Tuesday, ...",
@@ -2668,6 +3046,19 @@
         "prince-hassan"
       ],
       "firstSeen": "2026-12-06T21:44:02.877Z"
+    },
+    {
+      "id": "2099ae5ecf66",
+      "title": "Prince El Hassan receives Governor General of Canada",
+      "summary": "His Royal Highness Prince El Hassan bin Talal received Governor General of Canada Louise Arbour on Tuesday, in ...",
+      "source": "Ammon News",
+      "url": "https://en.ammonnews.net/article/98012",
+      "image": "http://www.bing.com/th?id=ONUT.mwYdSzfvDsL2STBll9dSsQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-09-12T04:54:00.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
       "id": "78a738194625",
