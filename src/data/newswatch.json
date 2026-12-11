@@ -1,7 +1,424 @@
 {
-  "updated": "2026-12-10T01:10:16.175Z",
+  "updated": "2026-12-11T03:57:05.748Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "b6752f37242d",
+      "title": "Israel New Prime Minster Live Updates: Netanyahu urges Eisenkot to strike Iran, calls for protests",
+      "summary": "Updates as Israel's Knesset votes on Gadi Eisenkot's new government. Follow the confidence vote, Netanyahu's reaction and the final numbers.",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/world/israel-live-updates-gadi-eisenkot-wins-netanyahu-out-as-pm-iran-india-oil-prices-11000638/",
+      "image": "http://www.bing.com/th?id=ONUT.XQ6yvp316eWyILzPUOT0xw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T19:46:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "e1d23d1925d3",
+      "title": "Israel's new government under Eisenkot, and its positions on the Iran war, Gaza and military service",
+      "summary": "Gadi Eisenkot, the former army chief who took over as Israel's prime minister on Thursday, has promised to heal the country’s divisions and repair its ties with allies, while keeping close to Benjamin ...",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/ht-explainers/israel-new-government-explained-eisenkot-stand-on-iran-war-gaza-conflict-benjamin-netanyahu-ousted-israel-electios-israel-pm-gadi-eisenkot-explained-101796959317116.html",
+      "image": "http://www.bing.com/th?id=ONUT.1Jbl81GCEzD_IdOqDSl2bw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T19:40:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "4efee8a1bb0e",
+      "title": "Iran hails 'defeat' of Benjamin Netanyahu, calls new Israel PM Gadi Eisenkot 'butcher of Gaza'",
+      "summary": "Iranian security chief Mohsen Rezaei welcomed Benjamin Netanyahu's ouster as Israel's prime minister, calling him the 'butcher of Gaza' and describing his departure as a defeat for Israel's ...",
+      "source": "India TV News",
+      "url": "https://www.indiatvnews.com/news/world/iran-hails-defeat-of-benjamin-netanyahu-calls-new-israel-pm-gadi-eisenkot-butcher-of-gaza-2026-12-11-1061562",
+      "image": "http://www.bing.com/th?id=ONUT.iIzqS9n_ea810NDS-XRsmw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T19:36:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "b358ae0823de",
+      "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+      "summary": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "image": "http://www.bing.com/th?id=ONUT.5xPBdguHIJ7AyCG5dtuUvQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T18:23:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "6d957d506d45",
+      "title": "Netanyahu is out of power. He’s already planning a comeback",
+      "summary": "For nearly a quarter of Israel’s 78-year history, Benjamin Netanyahu has served as the country’s prime minister. He was both its leader and its international face. For many, he was synonymous with the ...",
+      "source": "CNN on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-is-out-of-power-he-s-already-planning-a-comeback/ar-AA2jjd1U",
+      "image": "http://www.bing.com/th?id=ONUT.Sxzk9svtDh8bMOcYn7FH5Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T16:30:20.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "32495b31b7a7",
+      "title": "A UFO hunter says NASA caught a moon-sized cube leaving the sun",
+      "summary": "Scott Waring says a Dec.",
+      "source": "Clownfish TV on MSN",
+      "url": "https://www.msn.com/en-us/news/other/a-ufo-hunter-says-nasa-caught-a-moon-sized-cube-leaving-the-sun/ar-AA2jiLsZ",
+      "image": "http://www.bing.com/th?id=ONUT.vxQMWnbbRMcKwujhukocEg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T16:07:28.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "c2cec9f3dcac",
+      "title": "Israeli Lawmakers Vote to Oust Netanyahu From Power",
+      "summary": "Centrist Gadi Eisenkot gained enough support for his coalition, bringing down the curtain on the rule of Israel’s longest-serving prime minister.",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732",
+      "image": "http://www.bing.com/th?id=ONUT.YVdyA1HrXpXArEeibzospw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T16:03:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "0aae90d9fdd9",
+      "title": "Who Is Israel's New PM Gadi Eisenkot and What Does He Mean for US Markets and Oil",
+      "summary": "Gadi Eisenkot replaced Netanyahu as Israel's PM. See who he is and how Iran, oil and the shekel could affect US markets.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/israels-pm-gadi-eisenkot-does-010000689.html",
+      "image": "http://www.bing.com/th?id=ONUT.Zo2Hji9AWROinpgpbCI4nw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T16:00:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "4aac89293cc0",
+      "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+      "summary": "Oil fell in early trade Friday after a House vote to curb the Iran war and Netanyahu's ouster as Israel's PM eroded some of the geopolitical risk premium underpinning markets.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+      "image": null,
+      "published": "2026-12-10T16:00:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "f95df074e0e6",
+      "title": "Gadi Eisenkot Becomes Israel’s New Prime Minister, Ousting Netanyahu",
+      "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.” ...",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "image": "http://www.bing.com/th?id=ONUT.ulzEsbl4F4nG2W7eLfagFw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T15:36:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "62b9c7962df6",
+      "title": "Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran War Is Now Testing Their Oil Alliance.",
+      "summary": "Russia's military relationship with Tehran is putting its decade-long oil partnership with Riyadh under pressure, raising questions about the future of OPEC+ and global crude prices.",
+      "source": "International Business Times on MSN",
+      "url": "https://www.msn.com/en-us/news/other/putin-once-said-nothing-can-prevent-friendly-ties-with-saudi-arabia-the-iran-war-is-now-testing-their-oil-alliance/ar-AA2jj2su",
+      "image": null,
+      "published": "2026-12-10T15:23:02.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "bcd4fecd599c",
+      "title": "Pope Leo doubles down on Vatican control as SSPX declares group \"united\"",
+      "summary": "Pope Leo XIV offered praise for Pope Francis' text on family, Amoris Laetitia, which drew criticism from traditionalist groups.",
+      "source": "Newsweek on MSN",
+      "url": "https://www.msn.com/en-us/news/other/pope-leo-doubles-down-on-vatican-control-as-sspx-declares-group-united/ar-AA2jjcvU",
+      "image": "http://www.bing.com/th?id=ONUT.3cd9CwQH6J17bxF1s8v2_w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T15:18:47.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "334893568ea7",
+      "title": "ICEJ hosts reception at King David Hotel honoring Jerusalem’s global diplomats",
+      "summary": "Your presence is like a breath of fresh air, encouraging the people of Israel, knowing that there are nations that are standing with them,” said ICEJ president Dr. Jürgen Bühler.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/wire/icej/icej-hosts-reception-at-king-david-hotel-honoring-jerusalems-global-diplomats",
+      "image": "http://www.bing.com/th?id=ONUT.r4m9BGmZwmvInkUugKQqCw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T15:00:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "64911cba0575",
+      "title": "Where Israel’s new government stands on Iran after Netanyahu’s ouster",
+      "summary": "Gadi Eisenkot was sworn in as prime minister on Thursday after Israel’s parliament approved his minority government by 58 votes to 50, ending Benjamin Netanyahu’s latest term in office.",
+      "source": "Iran International",
+      "url": "https://www.iranintl.com/en/202612103341",
+      "image": "http://www.bing.com/th?id=ONUT.Q23OlJ40pti8aDD52rxIjg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T14:45:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "53423d89bba3",
+      "title": "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister",
+      "summary": "The former top commander of the IDF won a pivotal confidence vote in Israel’s parliament after forming a minority coalition government.",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+      "image": "http://www.bing.com/th?id=ONUT.SMDBJRDK916fP8LRj1KfiQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T14:30:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "da6a6c848703",
+      "title": "Eisenkot wins vote to become Israel’s prime minister, ousting Netanyahu",
+      "summary": "The ascent of Gadi Eisenkot to the helm of Israel’s government gives President Donald Trump a new partner in his war against Iran.",
+      "source": "USA TODAY",
+      "url": "https://www.usatoday.com/story/news/world/2026/12/10/gadi-eisenkot-israel-prime-minister/93172187007/",
+      "image": "http://www.bing.com/th?id=ONUT.a-O4Y7rCIfbQiGtvfaiiCA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T14:13:00.000Z",
+      "topics": [
+        "iran-israel",
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "f74d417b9ccb",
+      "title": "Netanyahu’s long rule has reshaped Israel and the region. Is this the end?",
+      "summary": "Benjamin Netanyahu has returned to the opposition after 17 nearly unbroken years as prime minister. His record tenure has reshaped Israel and the wider region.",
+      "source": "Associated Press News",
+      "url": "https://apnews.com/article/israel-elections-netanyahu-palestinians-gaza-iran-c0ac5ea49fc019dc99c759b87634c9e4",
+      "image": "http://www.bing.com/th?id=ONUT.th19sw-pgYZ3E8roJTBiwg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T13:00:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "c2d9faf30a66",
+      "title": "Pope Francis’ challenge for priests: Read more",
+      "summary": "In the last year of his pontificate, Pope Francis wrote a letter titled “On the Role of Literature in Formation” (July 17, 2024), in which he argued for ...",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/ideas/2026/12/10/pope-francis-literature-priests-formation/",
+      "image": "http://www.bing.com/th?id=ONUT.z6fSBCUU5ka_cI9lsB_n6g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T12:45:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "6376d1586659",
+      "title": "How Gadi Eisenkot will change Israel’s stance on Iran, the US and Gaza after Benjamin Netanyahu’s ouster",
+      "summary": "Israel will undergo several subtle but key changes after Gadi Eisenkot booted former Prime Minister Benjamin Netanyahu on Thursday, experts said.",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/10/world-news/how-gadi-eisenkot-will-change-israels-stance-on-iran-the-us-and-gaza/",
+      "image": "http://www.bing.com/th?id=ONUT.W8BBP3N9EvYfa_Z-8DZ9Fw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T12:38:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "642101f05799",
+      "title": "Netanyahu ousted as rival Gadi Eisenkot forms new Israeli government",
+      "summary": "If Gadi Eisenkot wins the Knesset vote of confidence, he will be Israel’s next prime minister, ending Benjamin Netanyahu’s grip on power. Follow for live updates.",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
+      "image": "http://www.bing.com/th?id=ONUT.Veuf177kay407L9MM4Ne6A&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T12:34:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "c763bfe14792",
+      "title": "Israel learns from Iran wars, must prepare for future threats, IDF officers tell Post",
+      "summary": "If we ever make peace with Iran, we'll need to be ready for the next threat; each time we attack Iran, we improve our ability to target them effectively, the operations officers told the 'Post.' ...",
+      "source": "The Jerusalem Post on MSN",
+      "url": "https://www.msn.com/en-ca/news/other/israel-learns-from-iran-wars-must-prepare-for-future-threats-idf-officers-tell-post/ar-AA2jiyYz",
+      "image": "http://www.bing.com/th?id=ONUT.a3vPBZgsyuNQ3BzsBMbzww&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T10:06:27.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "3ae9a6062b96",
+      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+      "summary": "Analysts say the new Israeli ‌leader's more restrained style — compared with Netanyahu's confrontational approach — could mean less public friction with Washington and a greater willingness to turn ...",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-leader-offers-trump-openings-gaza-iran-diplomacy-1629821",
+      "image": "http://www.bing.com/th?id=ONUT.kG0tSR6B9EOV-N9uSAKCNw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T09:48:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "8ebf1e5c4abc",
+      "title": "Explainer-The challenges awaiting Gadi Eisenkot, Israel's new leader",
+      "summary": "Israel's new Prime Minister Gadi Eisenkot may have succeeded in dislodging Benjamin Netanyahu from power, but he will have to confront the same major security and political issues that have defined ...",
+      "source": "The State",
+      "url": "https://www.thestate.com/news/nation-world/world/article318483442.html",
+      "image": "http://www.bing.com/th?id=ONUT.-9bCrC_WvKojb6cB8AKVPg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T09:39:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "f8fd84760343",
+      "title": "Donald Trump Reveals His Thoughts on Eisenkot as Netanyahu Ousted",
+      "summary": "President Donald Trump has praised Gadi Eisenkot as Israel 's potential next prime minister, responding to a Newsweek question this morning: \"I think he'll do a great job,\" as the former military ...",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/donald-trump-gadi-eisenkot-benjamin-netanyahu-israel-prime-minister-12812606",
+      "image": "http://www.bing.com/th?id=ONUT.cCc720idRh-T6sia2hiryg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T09:02:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "00cc520c9fe9",
+      "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Netanyahu",
+      "summary": "Lawmakers in the Knesset, or Israeli parliament, voted in favor of Eisenkot’s government 58 to 50. He won with the support of Arab members who were outside his coalition and ultra-Orthodox Jewish ...",
+      "source": "Orlando Sentinel",
+      "url": "https://www.orlandosentinel.com/2026/12/10/israel-knesset-eisenkot-government/",
+      "image": "http://www.bing.com/th?id=ONUT.WqkDXcFDoNq25HBvZsGJaA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T08:40:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "49a918bcd92b",
+      "title": "Hashemite Endowment for Jerusalem launches to protect holy sites, empower residents",
+      "summary": "AMMAN, Dec. 10 (Petra) -- Deputizing for His Majesty King Abdullah II, His Royal Highness Prince Hassan bin Talal on Thursday patronized the launch of the Hashemite Endowment for Jerusalem at the King ...",
+      "source": "Jordan News Agency (Petra) on MSN",
+      "url": "https://www.msn.com/en-ae/news/other/hashemite-endowment-for-jerusalem-launches-to-protect-holy-sites-empower-residents/ar-AA2jiens",
+      "image": null,
+      "published": "2026-12-10T08:01:22.000Z",
+      "topics": [
+        "prince-hassan"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "231c2cd8bd23",
+      "title": "What Gadi Eisenkot leading Israel would mean for the Iran war",
+      "summary": "Benjamin Netanyahu's main rival faces a tight Knesset vote on his proposed coalition government on Thursday.",
+      "source": "Newsweek on MSN",
+      "url": "https://www.msn.com/en-us/news/other/what-gadi-eisenkot-leading-israel-would-mean-for-the-iran-war/ar-AA2ji8T3",
+      "image": "http://www.bing.com/th?id=ONUT.RCBpaN1iLafsSho2UcI4hA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T07:43:03.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "6c4afe29934e",
+      "title": "Eisenkot replaces Netanyahu as Israel's PM after his new government wins confidence vote",
+      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote to replace Israel's longest-serving prime minister.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/live/c63rg2x951qwt?page=3",
+      "image": "http://www.bing.com/th?id=ONUT.gcIgqPQ4MekzVTzKeWxKOQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T05:58:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "3749948d73ed",
+      "title": "International Christian Embassy Jerusalem honors growing diplomatic presence in Israel’s capital",
+      "summary": "According to the ICEJ, the event marked the first time representatives of all Jerusalem-based embassies had gathered together for such a reception.",
+      "source": "The Jerusalem Post on MSN",
+      "url": "https://www.msn.com/en-us/news/other/international-christian-embassy-jerusalem-honors-growing-diplomatic-presence-in-israel-s-capital/ar-AA2jhlui",
+      "image": "http://www.bing.com/th?id=ONUT.Tu9AJDFx6UJ0nnBnT7_-DA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-10T04:16:29.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "059ad246daa1",
+      "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
+      "summary": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war.",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/exclusive-russian-documents-reveal-moscows-push-to-deepen-iran-ties-after-war-began/ar-AA2jgrOj",
+      "image": null,
+      "published": "2026-12-10T03:00:11.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "8a1f40508ada",
+      "title": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+      "summary": "Former Israeli military chief Gadi Eisenkot’s bid to become the next prime minister will face its final test Thursday, with lawmakers voting on whether his minority coalition government has the ...",
+      "source": "NBC News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/eisenkot-faces-crucial-vote-to-oust-netanyahu-and-form-new-israeli-government/ar-AA2jhwBt",
+      "image": null,
+      "published": "2026-12-10T00:41:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "d710c679f45f",
+      "title": "Netanyahu ousted by Eisenkot as Israeli prime minister, ending tenure marked by Oct. 7, Gaza",
+      "summary": "The retired general's coalition triumphed after making a deal with an ultra-Orthodox party, but he already faces some of the same criticism that had been aimed at Netanyahu.",
+      "source": "ms",
+      "url": "https://www.ms.now/news/israel-netanyahu-eisenkot-prime-minister",
+      "image": "http://www.bing.com/th?id=ONUT.SIRRzf3-V2XIfzocg6cGbw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T19:46:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
     {
       "id": "324e4e12a4b5",
       "title": "Eisenkot getting closer to ousting Netanyahu",
@@ -14,6 +431,19 @@
         "netanyahu"
       ],
       "firstSeen": "2026-12-10T01:10:16.175Z"
+    },
+    {
+      "id": "797b99070337",
+      "title": "Jerusalem Chanukah event honors lone soldiers who crossed oceans to defend Israel",
+      "summary": "The annual gathering highlighted the sacrifices of immigrants and reservists who continue to defend Israel while living abroad.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/jerusalem-chanukah-event-honors-lone-soldiers-who-crossed-oceans-to-defend-israel",
+      "image": "http://www.bing.com/th?id=ONUT.hcOdZeJoKj5LPiDSbOxnlw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-09T16:00:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
     },
     {
       "id": "a25ffed8ee6c",
@@ -574,6 +1004,19 @@
         "jordan"
       ],
       "firstSeen": "2026-12-08T22:07:43.042Z"
+    },
+    {
+      "id": "46e9cfeb8029",
+      "title": "UAP | What is the current status of the Disclosure Act?",
+      "summary": "This article summarizes the overview of the UAP Disclosure Act and its progress as of December 9, 2026 (Japan Standard Time), based on publicly available information.* AI assistance was used in ...",
+      "source": "note",
+      "url": "https://note.com/wataboshi/n/nbb50bb857475?hl=en",
+      "image": "http://www.bing.com/th?id=ONUT.FSdK_iFijvFsBMsqKMsaWg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-08T00:29:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
     },
     {
       "id": "722f352f7521",
@@ -1318,71 +1761,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "d7eaef04fcac",
-      "title": "Eisenkot Set To Become Israel's New PM, Ending Netanyahu's 19-Year Rule",
-      "summary": "Gadi Eisenkot plans to present the 38th government to the Knesset for a confidence vote, needing support from 61 lawmakers for a majority., Middle East, Times Now ...",
-      "source": "Times Now",
-      "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500",
-      "image": "http://www.bing.com/th?id=ONUT.0tpOAZlbFogxB4iJuCsJFA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:56:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "c59f18c48828",
-      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-      "summary": "He faces a corruption trial and is wanted by the ICC, yet the former PM will be poised to return if the new government fails ...",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-      "image": null,
-      "published": "2026-12-06T11:50:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "60111a422719",
-      "title": "Israeli opposition agrees to a government that will oust Netanyahu",
-      "summary": "The diverse coalition led by Eisenkot will lack a majority in the Knesset, but believes it has the support to win approval of its plan.",
-      "source": "The Wall Street Journal on MSN",
-      "url": "https://www.msn.com/en-us/news/other/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu/ar-AA2iYZvb",
-      "image": "http://www.bing.com/th?id=ONUT.cjJjPP7CxuMLPbSOy-dcEg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:47:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "cf10967249ce",
-      "title": "Israel’s Eisenkot says he has formed a coalition to oust Benjamin Netanyahu",
-      "summary": "Former military chief Gadi Eisenkot said Sunday he had secured enough support to form a government, bringing him a step closer to replacing Benjamin Netanyahu, Israel’s longest-serving prime minister.",
-      "source": "NBC News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/israel-s-eisenkot-says-he-has-formed-a-coalition-to-oust-benjamin-netanyahu/ar-AA2iYP6h",
-      "image": "http://www.bing.com/th?id=ONUT.Ltd2GKaFDe_5uc6ODqX4RA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:30:18.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "09e8d1baf3c9",
-      "title": "Eisenkot announces new Israeli government to oust Netanyahu",
-      "summary": "Gadi Eisenkot has announced he has formed a new coalition to replace Benjamin Netanyahu as Israel’s prime minister.",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/politics/articles/eisenkot-announces-israeli-government-oust-192924253.html",
-      "image": "http://www.bing.com/th?id=ONUT.hFRIW6Zfr5BVYsKqNCwuXg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:29:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "36794b31e085",
       "title": "Pope Leo sings along as Jennifer Hudson performs Aretha Franklin hit at Vatican Christmas concert",
       "summary": "On Saturday, December 5, Jennifer Hudson performed two of Aretha Franklin's biggest hits for Pope Leo XIV and guests at a Christmas concert at the Vatican in Italy ...",
@@ -1394,32 +1772,6 @@
         "vatican"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "5e2a1b8fb40b",
-      "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new Israeli government",
-      "summary": "Former Israeli military chief Gadi Eisenkot announced that he has formed a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power following the country’s first ...",
-      "source": "CNN on MSN",
-      "url": "https://www.msn.com/en-us/news/other/netanyahu-on-course-to-be-ousted-as-gadi-eisenkot-announces-new-government-but-challenges-remain/ar-AA2iZ6vE",
-      "image": "http://www.bing.com/th?id=ORMS.0b9b68fd5ac6e6a4a77e832b76f0dcca&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:14:27.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "35a7e747549e",
-      "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain",
-      "summary": "Former Israeli military chief Gadi Eisenkot announced that he has formed a new government, a move that could end Prime Minister Benjamin Netanyahu’s grip on power following the country’s first ...",
-      "source": "CNN",
-      "url": "https://www.cnn.com/2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl",
-      "image": "http://www.bing.com/th?id=ONUT.PGkIvJGkyOhwq9DxizkdUQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:14:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
       "id": "e78d6919b005",
@@ -1487,19 +1839,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "c6d7ec00c3c3",
-      "title": "Netanyahu set to be ousted as rival Eisenkot says he has reached deal to become Israel’s next PM",
-      "summary": "GADI Eisenkot has reached a deal to replace Benjamin Netanyahu as Israel’s prime minister just hours before a deadline was set to expire. The Yashar party leader is now one step closer to ...",
-      "source": "The US Sun",
-      "url": "https://www.the-sun.com/news/17407488/netanyahu-ousted-eisenkot-israel-prime-minister/",
-      "image": "http://www.bing.com/th?id=ONUT.-l9CSRDmanigoStXw_hcTA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T06:33:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "269b6d9a5c9a",
       "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
       "summary": "Jennifer Hudson has serenaded Pope Leo XIV with the songs \"Respect\" and \"(You Make Me Feel Like) A Natural Woman\" popularized by Aretha Franklin during a Christmas concert at the Vatican.",
@@ -1539,19 +1878,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "23a1322e5081",
-      "title": "Gadi Eisenkot Announces New Government, Set To End Netanyahu’s Rule",
-      "summary": "Gadi Eisenkot has moved to form Israel’s next government, he needs Knesset approval to replace Benjamin Netanyahu as prime minister ...",
-      "source": "Outlook India",
-      "url": "https://www.outlookindia.com/international/gadi-eisenkot-announces-new-government-set-to-end-netanyahus-rule",
-      "image": "http://www.bing.com/th?id=ONUT.T6uW6ujqidv9Eh3e5hqa5w&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T03:52:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "86dd569488ed",
       "title": "Russia unlikely to end Ukraine war this winter; Trump shows 'strategic patience' on Iran, says CIA chief",
       "summary": "CIA Director John Ratcliffe says Russia is unlikely to end its war against Ukraine this winter and explains Trump's strategy of economic pressure on Iran.",
@@ -1563,19 +1889,6 @@
         "russia-iran"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "f404e3ffd220",
-      "title": "Israel's Eisenkot says ready for minority government to oust Netanyahu",
-      "summary": "Gadi Eisenkot, a former general who has vowed to unite a polarised Israel, said Sunday he had won enough support to unseat veteran leader Benjamin Netanyahu through an emergency, minority ...",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/live-news/20261206-israel-s-eisenkot-scrambles-as-deadline-approaches-on-unseating-netanyahu",
-      "image": "http://www.bing.com/th?id=ONUT.pvRqNvuFvu7DVTTvOjZiCg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-05T23:58:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
       "id": "67306d557eb2",
@@ -2384,6 +2697,19 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
+      "id": "1489f0250990",
+      "title": "Leaders wrestle over EU's budget, Ukraine financing, as Le Pen focuses minds",
+      "summary": "By Jan Strupczewski and Andreas Rinke BRUSSELS, Nov 26 (Reuters) - European Union leaders were wrestling over the bloc's nearly €1.6 trillion ($1.76 trillion) budget proposal for 2028 to 2034 and ...",
+      "source": "Reuters on MSN",
+      "url": "https://www.msn.com/en-us/news/other/leaders-wrestle-over-eu-s-budget-ukraine-financing-as-le-pen-focuses-minds/ar-AA2ihu7C",
+      "image": null,
+      "published": "2026-11-26T04:30:33.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
       "id": "12b2d070baba",
       "title": "EU leaders wrestle to 'Le Pen-proof' budget and lock in Ukraine funding",
       "summary": "European Union leaders were wrestling over the bloc's nearly €1.6 trillion ($1.76 trillion) budget proposal for 2028 to 2034 and financing for Ukraine at a summit on Thursday, seeking to narrow ...",
@@ -2410,6 +2736,32 @@
       "firstSeen": "2026-12-06T21:41:10.298Z"
     },
     {
+      "id": "5a486e4a65f6",
+      "title": "EU leaders seek to bridge their differences and agree on a budget deal and a new loan for Ukraine",
+      "summary": "BRUSSELS (AP) — European Union leaders will seek on Thursday to bridge major differences over the bloc’s long-term budget and agree on a big new loan to help Ukraine meet its economic and military ...",
+      "source": "MSN",
+      "url": "https://www.msn.com/en-us/news/other/eu-leaders-seek-to-bridge-their-differences-and-agree-on-a-budget-deal-and-a-new-loan-for-ukraine/ar-AA2igx50",
+      "image": null,
+      "published": "2026-11-25T22:18:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
+      "id": "523c8b5d081d",
+      "title": "EU leaders to seek common ground on long-term budget",
+      "summary": "Add Yahoo as a preferred source to see more of our stories on Google. EU heads of state and government gather for the European Council summit at the Europa building in Brussels, Belgium. They are ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/eu-leaders-seek-common-ground-043337132.html",
+      "image": null,
+      "published": "2026-11-25T20:33:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
+    },
+    {
       "id": "4dbb3abe6b93",
       "title": "EU leaders to wrestle with seven-year budget, Ukraine financing as they seek December deal",
       "summary": "European Union leaders will clash on Thursday over the bloc's nearly €1.6 trillion ($1.76 trillion) budget proposal for 2028 to 2034, hoping to narrow differences in pursuit of a deal in December, ...",
@@ -2421,6 +2773,19 @@
         "european-union"
       ],
       "firstSeen": "2026-12-08T00:06:16.482Z"
+    },
+    {
+      "id": "ef07ed5a0686",
+      "title": "EU leaders split over budget spending and a $49 billion loan to Ukraine",
+      "summary": "BRUSSELS (AP) — European Union leaders struggled on Thursday to bridge major differences over the bloc’s long-term budget and agree a new $49 billion loan to help Ukraine meet its economic and ...",
+      "source": "Rutland Herald",
+      "url": "https://www.rutlandherald.com/news/business/eu-leaders-split-over-budget-spending-and-a-49-billion-loan-to-ukraine/article_5da3f798-8b6c-514d-8b0f-2946906ec886.html",
+      "image": null,
+      "published": "2026-11-25T16:00:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
     },
     {
       "id": "31c92154c609",
@@ -2590,6 +2955,19 @@
         "pope-francis"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
+    },
+    {
+      "id": "e25fdd51e694",
+      "title": "Private diaries of Pope Francis reveal spiritual crisis and visions of the devil",
+      "summary": "The late Pope Francis suffered a two-year spiritual crisis starting in 2021 when he felt tempted by the devil and struggled with how to wield power over the Catholic Church, a new collection of his ...",
+      "source": "CBC.ca",
+      "url": "https://www.cbc.ca/news/world/pope-francis-crisis-devil-hell-9.7433668",
+      "image": null,
+      "published": "2026-11-24T02:53:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-11T03:57:05.748Z"
     },
     {
       "id": "581e317f666c",
@@ -2990,19 +3368,6 @@
       "url": "https://in.mashable.com/science/116188/jellyfish-ufo-video-amid-pentagons-silence-harvard-astrophysicist-avi-loeb-says-it-could-be-a-watch",
       "image": null,
       "published": "2026-11-16T02:01:00.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "64602af80885",
-      "title": "UFO Hunter Jon Stewart Believes Donald Trump Will Throw a 'Hail Mary' for 'Catastrophic Disclosure'",
-      "summary": "Filmmaker Jon Stewart speculated that Donald Trump could announce alleged evidence of extraterrestrial life after Republican midterm losses, but provided no evidence of such plans.",
-      "source": "International Business Times UK",
-      "url": "https://www.ibtimes.co.uk/ufo-researcher-trump-catastrophic-disclosure-midterm-losses-1831447",
-      "image": null,
-      "published": "2026-11-10T08:17:00.000Z",
       "topics": [
         "ufo"
       ],
