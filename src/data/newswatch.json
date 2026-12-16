@@ -1,7 +1,371 @@
 {
-  "updated": "2026-12-16T04:52:53.534Z",
+  "updated": "2026-12-16T20:04:16.826Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "6066aaf432d9",
+      "title": "Excluded from G20, Zelenskyy turns to European allies in Brussels",
+      "summary": "After European leaders rallied behind Ukraine at the G20 summit in Miami, Volodymyr Zelenskyy is in Brussels for talks on the outstanding €45 billion EU financial package, Kyiv's accession prospects ...",
+      "source": "Euronews on MSN",
+      "url": "https://www.msn.com/en-au/news/other/excluded-from-g20-zelenskyy-turns-to-european-allies-in-brussels/ar-AA2jIibz",
+      "image": "http://www.bing.com/th?id=ONUT.CAk8aaPcBhYwRSgggDVlew&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T11:42:28.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "ead09426ef03",
+      "title": "PM Modi meets EU leaders to advance landmark India-EU trade pact",
+      "summary": "PM Modi visited Brussels to advance the landmark India-EU Free Trade Agreement. The visit included signing key pacts on research, climate, and naval security, setting a blueprint for future bilateral ...",
+      "source": "Asianet Newsable on MSN",
+      "url": "https://www.msn.com/en-in/news/other/pm-modi-meets-eu-leaders-to-advance-landmark-india-eu-trade-pact/ar-AA2jHLFP",
+      "image": "http://www.bing.com/th?id=ONUT.wXJUavU38D865THr3tl_Og&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T10:30:06.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "f77c3d64d849",
+      "title": "Pope Leo tells Israeli president of his concern for Gaza and West Bank",
+      "summary": "By Joshua McElwee VATICAN CITY, Dec 16 (Reuters) - Pope Leo held a phone call on Wednesday with Israeli President Isaac Herzog, the Vatican said, and expressed concern for the humanitarian situation ...",
+      "source": "Reuters on MSN",
+      "url": "https://www.msn.com/en-us/news/news/pope-leo-tells-israeli-president-of-his-concern-for-gaza-and-west-bank/ar-AA2jHtWQ",
+      "image": "http://www.bing.com/th?id=ONUT.ol8nNLTmNqeBg4w7AvmoIg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T10:11:34.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "662e22baffe9",
+      "title": "Netanyahu Vows ‘I’ll Be Back’ In Bizarre Terminator TikTok Video",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu teased a political return with an AI-generated video of him as the character from the Hollywood blockbuster The Terminator. The message on his TikTok ...",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/netanyahu-vows-ill-be-back-in-bizarre-terminator-tiktok-video-12831278",
+      "image": "http://www.bing.com/th?id=ONUT.BkSaUVP8GHtCjCwiqTw7FA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T09:51:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "f644ea0bcdfb",
+      "title": "Pope Leo XIV, speaking with Israeli president, urges end to violence in West Bank",
+      "summary": "Pope Leo XIV, in a phone call with Israeli President Isaac Herzog, raised concerns over civilian violence in the West Bank and the humanitarian crisis in Gaza. The two held a telephone conversation on ...",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/16/pope-leo-xiv-speaking-with-israeli-president-urges-end-to-violence-in-west-bank/",
+      "image": "http://www.bing.com/th?id=ONUT.PO5IgMEbn0uVw0w3mB0njA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T09:11:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "6bc2c1c3bd8d",
+      "title": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down",
+      "summary": "EU and India seal a landmark trade deal as PM Modi joins EU leaders in Brussels. Plus, Zelenskyy slams US missile delays and offers to resign for peace, and Euronews speaks exclusively to US ...",
+      "source": "Euronews on MSN",
+      "url": "https://www.msn.com/en-xl/news/other/europe-tonight-eu-seals-landmark-india-trade-deal-as-zelenskyy-offers-to-step-down/ar-AA2jHbTQ",
+      "image": "http://www.bing.com/th?id=ONUT.b7IghT9P56YXsCAUfihzjA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T09:04:25.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "e9d42cf967d8",
+      "title": "Eisenkot, Netanyahu will continue to clash over whether Iran is imminent threat, strike possibility",
+      "summary": "Since Eisenkot took the premier's chair on Thursday, nearly every day either Netanyahu, Katz, or anonymous leaks from Netanyahu cabinet meetings have slammed the new government for not attacking.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/eisenkot-netanyahu-continue-clash-over-164004236.html",
+      "image": "http://www.bing.com/th?id=ONUT.GqQgg25UyfA8--BV2xOLkw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T08:40:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "bfa1b325234f",
+      "title": "Why Pope Leo XIV Says AI in Nuclear Command Systems Could Trigger Unpredictable Chain Reactions",
+      "summary": "Pope Leo XIV warns that integrating AI into nuclear command systems could accelerate escalation, weaken human judgment and make responsibility for lethal decisions harder to establish.",
+      "source": "Latin Times",
+      "url": "https://www.latintimes.com/pope-leo-xiv-ai-nuclear-weapons-warning-602873",
+      "image": "http://www.bing.com/th?id=ONUT.19Q8bsQxPWXlnWGlDOmZUg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T08:17:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "249e1be6a6f7",
+      "title": "Iran is blaming Israeli strikes for its worsening gas crisis. But its gas exports to Turkey have jumped 25%.",
+      "summary": "Iran's natural gas exports to Turkey reached 7.9 billion cubic meters in the first 10 months of 2026 despite mounting domestic supply problems and longstanding production challenges.",
+      "source": "International Business Times on MSN",
+      "url": "https://www.msn.com/en-us/news/other/iran-is-blaming-israeli-strikes-for-its-worsening-gas-crisis-but-its-gas-exports-to-turkey-have-jumped-25/ar-AA2jH3GN",
+      "image": "http://www.bing.com/th?id=ONUT.cmGzRTxHT8mAp7csf9dsfw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T08:03:10.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "6a7b7ce59eb3",
+      "title": "Declassified government files show unexplained Indiana UFO encounter",
+      "summary": "A well-respected Indiana couple saw something unexplainable in the sky in 1953, recently declassified documents show.",
+      "source": "The Indianapolis Star on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/declassified-government-files-show-unexplained-indiana-ufo-encounter/ar-AA2jHHl8",
+      "image": "http://www.bing.com/th?id=ONUT.QJPsG2sVH4022BU_ZU4jkw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T07:46:39.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "e5bb687c4fd8",
+      "title": "Defence and ageing costs put Eastern Europe's budgets under strain, wiiw warns",
+      "summary": "Romania, Hungary and Poland are among the European Union's most exposed economies to rising borrowing costs as governments face growing demands for defence, energy security and social spending, a ...",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/defence-ageing-costs-put-eastern-152114659.html",
+      "image": null,
+      "published": "2026-12-16T07:22:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "f6822ad7ffd7",
+      "title": "Israel PM Gadi Eisenkot blames a 'toxic atmosphere' for violence against Arabs at Jerusalem protest",
+      "summary": "Israeli Prime Minister Gadi Eisenkot blamed incitement and deep political divisions for violence against Arab citizens during an anti-government protest in Jerusalem on Tuesday, 15 December. His ...",
+      "source": "International Business Times UK on MSN",
+      "url": "https://www.msn.com/en-gb/news/other/israel-pm-gadi-eisenkot-blames-a-toxic-atmosphere-for-violence-against-arabs-at-jerusalem-protest/ar-AA2jHmXs",
+      "image": "http://www.bing.com/th?id=ONUT.F_qS4aA29eRuiTWP1rxEbg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T06:52:39.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "627e34e5bb81",
+      "title": "New UFO Files Reveal White House Email About Alleged Alien Recovery",
+      "summary": "A decades-old exchange offers a glimpse into UFO claims shared with White House officials, but leaves key questions unanswered.",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/new-ufo-files-reveal-white-house-email-about-alleged-alien-recovery-12829594",
+      "image": "http://www.bing.com/th?id=ONUT.si3pwwUQ-yJXIozoBYa-Ng&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T06:05:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "1cf929f785dc",
+      "title": "Pope in call with Israel president raises humanitarian crisis in Gaza, settler violence in West Bank",
+      "summary": "Pope Leo XIV on Wednesday spoke with Israel’s president to voice concern about the ongoing humanitarian crisis in the Gaza Strip and settler violence against Palestinians in the West Bank, the Vatican ...",
+      "source": "Boston Herald",
+      "url": "https://www.bostonherald.com/2026/12/16/pope-israel-president-call/",
+      "image": "http://www.bing.com/th?id=ONUT.7qiZHi04S5zsYKQCMayTcg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T05:48:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "2d2a183a73c0",
+      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+      "summary": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent ...",
+      "source": "Khaleej Times on MSN",
+      "url": "https://www.msn.com/en-ae/news/middleeast/israeli-pm-eisenkot-vows-crackdown-as-racist-anti-government-protests-turn-violent/ar-AA2jGorw",
+      "image": "http://www.bing.com/th?id=ONUT.IqRsd2LcS2x1cQpjH-pIfg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T05:38:55.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "a1cf7e8d53b2",
+      "title": "Daniel Kaluuya, Keke Palmer and Jordan Peele on UFO sightings",
+      "summary": "Daniel Kaluuya, Keke Palmer and Jordan Peele talk about whether they have seen a UFO in real life. The conversation moves from sightings in New York to the question of whether we are alone in the ...",
+      "source": "Jeremy Lynch on MSN",
+      "url": "https://www.msn.com/en-us/news/other/daniel-kaluuya-keke-palmer-and-jordan-peele-on-ufo-sightings/vi-AA2jGZ7Z",
+      "image": "http://www.bing.com/th?id=ONUT.HdLzmZzEeSAbYX8lwxEfAA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T05:13:41.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "c648f1758b1f",
+      "title": "'Racist' violence targeting Arabs at Jerusalem protest tests Israel's new government",
+      "summary": "Anti-government demonstrations in Jerusalem took a violent turn when hundreds of activists protesting against Israel’s new government fought with police.",
+      "source": "NBC News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/racist-violence-targeting-arabs-at-jerusalem-protest-tests-israels-new-government/ar-AA2jGl9W",
+      "image": "http://www.bing.com/th?id=ONUT.lH_EJoCw29BguEq_JsegHw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T04:59:11.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "4f8c2c1ee391",
+      "title": "Complex water system from First Temple period unearthed in Jerusalem",
+      "summary": "The new finding, dating back 2,800 years, attests to the advanced level of urban planning in the time of the kings of Judah, excavation directors said.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/complex-water-system-from-first-temple-period-unearthed-in-jerusalem",
+      "image": "http://www.bing.com/th?id=ONUT.p76kqjgNdHgqDMEFZgFeQg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T04:27:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "fc1400b68e91",
+      "title": "Eisenkot seeks review of Netanyahu family's security arrangements",
+      "summary": "The prime minister's office also asked for a review of protection for his own family, and reportedly asked Netanyahu to leave the temporary government residence in Jerusalem.",
+      "source": "Cleveland Jewish News",
+      "url": "https://www.clevelandjewishnews.com/news/world_news/eisenkot-seeks-review-of-netanyahu-familys-security-arrangements/article_3a79d9e9-af65-50a9-9283-6618a4b5649a.html",
+      "image": "http://www.bing.com/th?id=ONUT.SV3RQFo_LIpo59vGLjOAUQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T03:50:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "b37e01585ec7",
+      "title": "Jerusalem court blocks WhatsApp and Meta from tightening limits on AI agents in Israel",
+      "summary": "The Competition Tribunal in Jerusalem issued a temporary injunction barring WhatsApp and Meta from further restricting AI agents in Israel, pending a December 24 hearing.",
+      "source": "Israel Hayom",
+      "url": "https://www.israelhayom.com/2026/12/16/whatsapp-meta-ai-agents-injunction-competition-tribunal/",
+      "image": "http://www.bing.com/th?id=ONUT.dS5nOVrVprMaDlH0D5v30Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T03:04:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "4b62414a2723",
+      "title": "EU Pays Out $2.25B in Defense Loans to Three Eastern Flank States",
+      "summary": "The European Commission has paid Latvia, Lithuania, and Romania over 2.1 billion euros in SAFE defense loans for jointly bought European weapons and gear.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/16/eu-defense-loans-eastern-flank/",
+      "image": "http://www.bing.com/th?id=ONUT.xlEOhBkmE6LJ6PC2ZvLvYw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T02:27:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "4573295c9c08",
+      "title": "Eisenkot condemns violence against Arabs at Jerusalem protest",
+      "summary": "Opponents of Israel's new government attacked Arab citizens at a protest in Jerusalem, according to media reports, with new Prime Minister Gadi Eisenkot sharply condemning the violence. \"The serious ...",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/eisenkot-condemns-violence-against-arabs-090320438.html",
+      "image": "http://www.bing.com/th?id=ONUT.qfD1WWMip6bFDBknM38vgA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T01:03:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "b17ac1e8154a",
+      "title": "Eisenkot condemns ‘racist’ Jerusalem riot, vows action against perpetrators",
+      "summary": "Israeli Public Security Minister Yair Golan said he would meet the police commissioner, while his predecessor Itamar Ben-Gvir accused him of overstepping.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/eisenkot-condemns-racist-jerusalem-riot-vows-action-against-perpetrators",
+      "image": "http://www.bing.com/th?id=ONUT.GeJz_oTULVlUNN0ZaW6Ngw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T00:53:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "519e91ec0713",
+      "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy",
+      "summary": "Despite his more moderate image, Eisenkot is not expected to abandon Israel's security-first posture, and the new government is unlikely to dramatically alter Israel's policy toward Palestinians.",
+      "source": "The Business Standard",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/israels-new-leader-offers-trump-openings-gaza-and-iran-diplomacy-1635416",
+      "image": "http://www.bing.com/th?id=ONUT.O_y5fY03PEC66uTR-KGACQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-15T23:36:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "a3d85ae92914",
+      "title": "Yashar accuses Katz, Smotrich of 'campaign of lies,' says Eisenkot backed joint Israel-US action against Iran",
+      "summary": "Speaking to i24NEWS' Hebrew channel, Katz said the US was ready for a large-scale strike on Iran's energy sector. Yashar says Eisenkot backed joint Israel-US action and told Trump so ...",
+      "source": "i24NEWS",
+      "url": "https://www.i24news.tv/en/news/israel/politics/artc-yashar-accuses-katz-smotrich-of-campaign-of-lies-says-eisenkot-backed-joint-israel-us-action-against-iran",
+      "image": "http://www.bing.com/th?id=ONUT.HQBi6179OwuClBfkD3nNRQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-15T20:32:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "5759dfc5b6c0",
+      "title": "Cardinal Parolin expresses pope's concerns for Middle East in call with Iran president",
+      "summary": "Cardinal Pietro Parolin, Vatican secretary of state, held a telephone call with Iranian President Masoud Pezeshkian and conveyed Pope Leo XIV's call for peace and a negotiated solution to the conflict ...",
+      "source": "National Catholic Reporter",
+      "url": "https://www.ncronline.org/vatican/cardinal-parolin-expresses-popes-concerns-middle-east-call-iran-president",
+      "image": "http://www.bing.com/th?id=ONUT.o-Rp-U_jeK8-tSMqS94t8Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-15T16:00:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "cfc643459f5c",
+      "title": "Ambassador of Sri Lanka Presents Letters of Credence to His Majesty King Abdullah II of Jordan in Amman",
+      "summary": "Sri Lanka’s ambassador to Jordan, G.M. Vipulatheja Wishwanath Aponsu, presented his letters of credence to King Abdullah II at Basman Palace in Amman on 13 December 2026. The ceremony formally ...",
+      "source": "Colombo Gazette",
+      "url": "https://colombogazette.com/2026/12/16/ambassador-of-sri-lanka-presents-letters-of-credence-to-his-majesty-king-abdullah-ii-of-jordan-in-amman",
+      "image": "http://www.bing.com/th?id=ONUT.F-VOgLdtf2rOuiWCObXNrw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-15T16:00:00.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
+      "id": "2d291d6e3787",
+      "title": "EU commits €1b for defence innovation, aims to boost security ties",
+      "summary": "Nearly half of a €1 billion EU defence investment will fund missile defence and drone technologies as leaders push joint research initiatives.",
+      "source": "The Brussels Times",
+      "url": "https://www.brusselstimes.com/eu-affairs/2453478/eu-commits-e1b-for-defence-innovation-aims-to-boost-security-ties/",
+      "image": null,
+      "published": "2026-12-15T16:00:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
     {
       "id": "30db214240bf",
       "title": "Israel reviews Netanyahu family’s security amid threats from Iran",
@@ -105,6 +469,19 @@
         "ufo"
       ],
       "firstSeen": "2026-12-16T04:52:53.534Z"
+    },
+    {
+      "id": "69af32d8e2d9",
+      "title": "Russia, Iran or Venezuela? Karti Chidambaram raises oil concerns over India-US trade deal",
+      "summary": "New Delhi, December 15 (ANI): Congress MP Karti Chidambaram questions the government's celebration of the India-US interim trade agreement, calling it a purported arrangement with no details available ...",
+      "source": "Asian News International on MSN",
+      "url": "https://www.msn.com/en-in/news/other/russia-iran-or-venezuela-karti-chidambaram-raises-oil-concerns-over-india-us-trade-deal/vi-AA2jCaT6",
+      "image": "http://www.bing.com/th?id=ONUT.-08uezXknmy2YcTzcwxheg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-15T09:25:22.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
       "id": "7b42d06d9332",
@@ -625,6 +1002,19 @@
         "vatican"
       ],
       "firstSeen": "2026-12-15T08:04:56.403Z"
+    },
+    {
+      "id": "e0b6a68717a9",
+      "title": "EU defense commissioner 'worried' air defense industry produces 'too little and too slow'",
+      "summary": "\"We need to change the landscape. It will not be easy... perhaps not everybody will be happy, but that is what we need to achieve,\" said the EU's Defense Commissioner Andrius Kubilius.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/eu-defense-commissioner-worried-air-152105559.html",
+      "image": "http://www.bing.com/th?id=ONUT.HTfejYCe2TpaViDYU7W1nA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-14T07:21:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
       "id": "4b2e77672c85",
@@ -2501,19 +2891,6 @@
       "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
-      "id": "dc716952c349",
-      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-      "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-      "image": "http://www.bing.com/th?id=ONUT.mSMVBqW1GSpA4FJ5VeK29Q&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-09T03:22:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-10T01:10:16.175Z"
-    },
-    {
       "id": "65b95396dea3",
       "title": "Ukraine’s Role In European Security Grows As EU Sends New Defense Aid",
       "summary": "As Ukraine’s role in European security grows, the European Union has sent it €1.79 billion in defense funding. EU leaders will also decide on a new €45 billion loan.",
@@ -2524,19 +2901,6 @@
       "topics": [
         "ten-kings",
         "european-union"
-      ],
-      "firstSeen": "2026-12-10T01:10:16.175Z"
-    },
-    {
-      "id": "54670e6414b1",
-      "title": "News Analysis: Netanyahu, on verge of ouster, leaves trail of political wreckage in U.S.",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu's strategy of sustained military offensives — drawing Israel into conflicts in Gaza, Syria, Lebanon, Yemen and Iran — has tested the patience of an ...",
-      "source": "Los Angeles Times",
-      "url": "https://www.latimes.com/politics/story/2026-12-09/netanyahu-on-verge-of-ouster-leaves-trail-of-political-wreckage-in-u-s",
-      "image": "http://www.bing.com/th?id=ONUT.QMkeJdunWDugrwLeB8HbKA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-09T03:00:00.000Z",
-      "topics": [
-        "netanyahu"
       ],
       "firstSeen": "2026-12-10T01:10:16.175Z"
     },
@@ -2602,19 +2966,6 @@
       "published": "2026-12-08T16:01:00.000Z",
       "topics": [
         "european-union"
-      ],
-      "firstSeen": "2026-12-10T01:10:16.175Z"
-    },
-    {
-      "id": "e3883a975808",
-      "title": "Netanyahu urges supporters to ‘stay and object’ new Israeli government set to oust him",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu called on his supporters to join him Wednesday to protest the formation of opposition leader Gadi Eisenkot’s government — which he said will “bring about the ...",
-      "source": "New York Post on MSN",
-      "url": "https://www.msn.com/en-us/news/other/netanyahu-urges-supporters-to-stay-and-object-new-israeli-government-set-to-oust-him/ar-AA2j9Dhf",
-      "image": "http://www.bing.com/th?id=ORMS.461676bc32b2fbcfd52c9c39d1d7fdeb&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-08T15:31:15.000Z",
-      "topics": [
-        "netanyahu"
       ],
       "firstSeen": "2026-12-10T01:10:16.175Z"
     },
@@ -2775,32 +3126,6 @@
       "firstSeen": "2026-12-08T22:07:43.042Z"
     },
     {
-      "id": "04a3d98d2f4c",
-      "title": "A Netanyahu minister said opposition leader rushed to form govt to thwart Israel-US strike on Iran. Washington denied it.",
-      "summary": "Eisenkot is moving closer to forming a government in the meantime, taking a key step on Tuesday.",
-      "source": "International Business Times on MSN",
-      "url": "https://www.msn.com/en-us/news/other/a-netanyahu-minister-said-opposition-leader-rushed-to-form-govt-to-thwart-israel-us-strike-on-iran-washington-denied-it/ar-AA2j6q0T",
-      "image": "http://www.bing.com/th?id=ONUT.OI1TFmOxt5GIPS86tPpUEQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-08T04:05:52.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
-    },
-    {
-      "id": "8dd4beaaeb07",
-      "title": "US ambassador: Israel must hold settlers accountable for West Bank attacks, and other Mideast news",
-      "summary": "The U.S. ambassador to Israel has called on Israel to hold settlers accountable for attacks on Palestinians in the occupied West Bank, saying the violence could jeopardize U.S. support. In Iran, ...",
-      "source": "Boston Herald",
-      "url": "https://www.bostonherald.com/2026/12/08/huckabee-israeli-settlers-west-bank-attacks-mideast-news/",
-      "image": "http://www.bing.com/th?id=ONUT.JEjgZqCGVEU9mkD-kHXIGg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-08T01:18:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
-    },
-    {
       "id": "9f213fe8500c",
       "title": "Deputy PM participates in Jordan conference on Preserving Humanity in War",
       "summary": "Amman: Deputy Prime Minister and Minister of State for Defence Affairs H E Sheikh Saoud bin Abdulrahman bin Hassan bin Ali Al Thani participated ...",
@@ -2825,19 +3150,6 @@
         "ufo"
       ],
       "firstSeen": "2026-12-11T03:57:05.748Z"
-    },
-    {
-      "id": "722f352f7521",
-      "title": "Israeli defense chief: Eisenkot trying to block Iran strike",
-      "summary": "Israeli Defense Chief: Eisenkot Trying to Block Iran Strike ...",
-      "source": "Newsmax on MSN",
-      "url": "https://www.msn.com/en-us/news/other/israeli-defense-chief-eisenkot-trying-to-block-iran-strike/ar-AA2j4crM",
-      "image": "http://www.bing.com/th?id=ONUT.rFFOlpdWzj_CgJjFKG90Ww&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-07T18:01:09.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
     },
     {
       "id": "2c7fadea6b61",
@@ -3230,6 +3542,19 @@
       "firstSeen": "2026-12-08T00:06:16.482Z"
     },
     {
+      "id": "de6a76439584",
+      "title": "Missouri congressman demands answers on alleged government UFO research",
+      "summary": "Author Greg Goins weighs in on Rep. Eric Burlison’s push for answers on alleged government UFO research and breaks down the Pentagon’s latest UFO file release on ‘Fox News Live.’ ...",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/missouri-congressman-demands-answers-on-alleged-government-ufo-research/vi-AA2iYSv9",
+      "image": "http://www.bing.com/th?id=ONUT.miexDm9TF94mZx7fiCV8-w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-06T13:44:23.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
+    },
+    {
       "id": "2293c22b755e",
       "title": "MI6 chief warns of interconnected threats from Russia, Iran, emerging technology",
       "summary": "MI6 chief Blaise Metreweli’s Doha Forum address highlights the growing interconnectedness of Russian and Iranian threats and the changing nature of global warfare.",
@@ -3239,19 +3564,6 @@
       "published": "2026-12-06T12:12:08.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "36794b31e085",
-      "title": "Pope Leo sings along as Jennifer Hudson performs Aretha Franklin hit at Vatican Christmas concert",
-      "summary": "On Saturday, December 5, Jennifer Hudson performed two of Aretha Franklin's biggest hits for Pope Leo XIV and guests at a Christmas concert at the Vatican in Italy ...",
-      "source": "Irish Star on MSN",
-      "url": "https://www.msn.com/en-us/news/other/pope-leo-sings-along-as-jennifer-hudson-performs-aretha-franklin-hit-at-vatican-christmas-concert/ar-AA2iYFbU",
-      "image": "http://www.bing.com/th?id=ONUT.b2qt63OS5mRA21BduT-soA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T11:23:26.000Z",
-      "topics": [
-        "vatican"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
@@ -3269,32 +3581,6 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
-      "id": "7fe77b8a0b85",
-      "title": "What Did Jennifer Hudson Sing for Pope Leo? Her Vatican Concert Recap",
-      "summary": "The 'Dreamgirls' star brought some serious soul to the Vatican's Christmas concert! Here's how the big night went down.",
-      "source": "Hollywood Life on MSN",
-      "url": "https://www.msn.com/en-us/news/other/what-did-jennifer-hudson-sing-for-pope-leo-her-vatican-concert-recap/ar-AA2iYEQb",
-      "image": "http://www.bing.com/th?id=ORMS.69d112c453a76a4a3c423389f5bc1f5a&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T09:46:31.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "42307f5af274",
-      "title": "Jennifer Hudson Gets Pope Leo XIV to Sing Along to Aretha Franklin's ‘Respect’ at the Vatican",
-      "summary": "Jennifer Hudson headlined the Vatican’s annual Christmas concert and had Pope Leo XIV mouth the lyrics to Aretha Franklin’s “Respect” from his seat. Leo thanked his fellow Chicagoan for performing and ...",
-      "source": "Complex",
-      "url": "https://www.complex.com/music/a/bernadette-giacomazzo/pope-leo-xiv-jennifer-hudson-performance",
-      "image": "http://www.bing.com/th?id=ONUT.xs_COUHO1W7K0R4ePyb7fg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T08:59:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "bfd8f6daac43",
       "title": "Damascus working to keep Syria-Israel border calm as disputes block progress, says ex-Rabin adviser",
       "summary": "Sharaa reaffirmed Damascus’ commitment to the 1974 Disengagement Agreement and its insistence that Israel withdraw from all areas into which its forces advanced in December 2024.",
@@ -3304,32 +3590,6 @@
       "published": "2026-12-06T08:06:48.000Z",
       "topics": [
         "israel"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "b681551f87ca",
-      "title": "Jennifer Hudson Serenades Pope Leo XIV, 8,000 Guests at Vatican Christmas Concert",
-      "summary": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests at the Vatican's annual Christmas concert for the poor, delivering a set built around songs popularized by Aretha Franklin alongside ...",
-      "source": "Hoodline",
-      "url": "https://hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert/",
-      "image": "http://www.bing.com/th?id=ONUT.mqyXsDeTUj8816DNVypfig&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T07:58:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "269b6d9a5c9a",
-      "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
-      "summary": "Jennifer Hudson has serenaded Pope Leo XIV with the songs \"Respect\" and \"(You Make Me Feel Like) A Natural Woman\" popularized by Aretha Franklin during a Christmas concert at the Vatican.",
-      "source": "Newsday",
-      "url": "https://www.newsday.com/entertainment/celebrities/jennifer-hudson-pope-chicago-aretha-franklin-r82693",
-      "image": "http://www.bing.com/th?id=ONUT.Hj5oQ4fXOBBsT6P_qwC_bg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-06T05:38:00.000Z",
-      "topics": [
-        "vatican"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
@@ -3369,19 +3629,6 @@
       "published": "2026-12-06T00:42:00.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "eb3e847d9f7e",
-      "title": "Sweden's new FM has backed Israel, but rules out embassy move to Jerusalem",
-      "summary": "Ebba Busch, Sweden's new Foreign Minister, previously advocated moving the embassy to Jerusalem but says the proposal is not part of government policy.",
-      "source": "Israel National News",
-      "url": "https://www.israelnationalnews.com/news/437928",
-      "image": "http://www.bing.com/th?id=ONUT.zo4OV9xDKH5q_rT74dT6dQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-05T22:54:00.000Z",
-      "topics": [
-        "israel"
       ],
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
@@ -3646,17 +3893,17 @@
       "firstSeen": "2026-12-12T03:49:07.997Z"
     },
     {
-      "id": "e966c5c7a697",
-      "title": "Heavy rains flood central Israel, disrupt Jerusalem light rail",
-      "summary": "Heavy downpours flooded parts of central Israel on Wednesday, disrupting Jerusalem's light rail service, as forecasters warned that some areas could receive up to 200 millimeters (about 8 inches) of ...",
-      "source": "Cleveland Jewish News",
-      "url": "https://www.clevelandjewishnews.com/jns/heavy-rains-flood-central-israel-disrupt-jerusalem-light-rail/article_c6cfd5f2-5975-5441-9c88-c1e31d711771.html",
+      "id": "776499b48721",
+      "title": "Russia Helping Iran Build Intercontinental Ballistic Missiles",
+      "summary": "Russian missile experts are helping Iran develop an engine that could eventually allow Tehran to field intercontinental ballistic missiles capable of reaching the United States and all of Europe, ...",
+      "source": "Newsmax",
+      "url": "https://www.newsmax.com/world/globaltalk/russia-iran-icbms/2026/12/02/id/1278193/",
       "image": null,
-      "published": "2026-12-02T07:27:00.000Z",
+      "published": "2026-12-02T07:28:00.000Z",
       "topics": [
-        "israel"
+        "russia-iran"
       ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
+      "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
       "id": "dcb6eecc4f09",
@@ -3802,32 +4049,6 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
-      "id": "2ea8e0546253",
-      "title": "Japanese Monk Claims He Slipped Classified UFO Documents From NASA Into ’90s PlayStation Game",
-      "summary": "Yaoi Junichi Gokuhi Project UFO Wotsuie!! is a collection of interactive alien footage from an illustrious TV personality, but believers now wonder if some of the material was stolen right under Uncle ...",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/japanese-monk-claims-he-slipped-classified-ufo-documents-from-nasa-into-90s-playstation-game-2001001573",
-      "image": "http://www.bing.com/th?id=ONUT.Yet-lOArXD7QGcJeiC2gDQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-11-28T10:04:00.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-06T21:17:19.053Z"
-    },
-    {
-      "id": "537e2aeef354",
-      "title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles",
-      "summary": "A bipartisan group of lawmakers is demanding that the Defense Intelligence Agency declassify six UFO files — including reports believed to contain videos of mysterious triangular UFOs ...",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/",
-      "image": "http://www.bing.com/th?id=ONUT.1FKRBf02g7RcD7hInpZzKA&pid=News&w=640&h=360&c=14",
-      "published": "2026-11-28T07:30:00.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "573e594174a5",
       "title": "Pope Francis’ diaries reveal he saw visions of the devil during a spiritual crisis",
       "summary": "The late Pope Francis believed he had encountered the devil on three separate occasions, according to newly published excerpts from his private diary. The pontiff described Satan’s menacing eyes and ...",
@@ -3841,19 +4062,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "207d70bc3295",
-      "title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files",
-      "summary": "Three unseen military UFO videos from the Middle East and a 1,650 mph radar track over the western United States headline 40 declassified Pentagon files.",
-      "source": "Fox News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/flying-saucers-a-1650-mph-radar-track-and-skinwalker-ranch-troops-10-wild-finds-in-unsealed-ufo-files/ar-AA2ipvoy",
-      "image": null,
-      "published": "2026-11-28T03:00:33.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-16T04:52:53.534Z"
-    },
-    {
       "id": "b112d8360491",
       "title": "What now for the EU budget after a chaotic, inconclusive summit?",
       "summary": "A chaotic summit in Brussels has raised serious doubt over whether EU leaders will abandon their red lines and agree on a new budget by the end of the year. Here's what to expect. View on euronews ...",
@@ -3865,19 +4073,6 @@
         "ten-kings"
       ],
       "firstSeen": "2026-12-06T21:17:19.053Z"
-    },
-    {
-      "id": "93effa061846",
-      "title": "UAP whistleblower Jake Barber joins Rep. Burlison's office",
-      "summary": "Rep. Eric Burlison named Air Force veteran and UAP whistleblower Jake Barber a senior adviser on UAP.",
-      "source": "Clownfish TV on MSN",
-      "url": "https://www.msn.com/en-us/news/other/uap-whistleblower-jake-barber-joins-rep-burlisons-office/ar-AA2ioN39",
-      "image": "http://www.bing.com/th?id=ONUT.sBRwtaM_LtcADzvrWJQI2w&pid=News&w=640&h=360&c=14",
-      "published": "2026-11-27T22:15:32.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
       "id": "33335e772de4",
@@ -3980,19 +4175,6 @@
       "published": "2026-11-26T23:30:07.000Z",
       "topics": [
         "ten-kings"
-      ],
-      "firstSeen": "2026-12-06T21:41:10.298Z"
-    },
-    {
-      "id": "e0dba7ad3272",
-      "title": "Thanksgiving dinner in Jerusalem brings a taste of home to lone soldiers serving Israel",
-      "summary": "More than 250 lone soldiers and National Service volunteers celebrated ‘Friendsgiving’ at the Nefesh B’Nefesh Aliyah Campus.",
-      "source": "Jewish News Syndicate",
-      "url": "https://www.jns.org/news/israel-news/thanksgiving-dinner-in-jerusalem-brings-a-taste-of-home-to-lone-soldiers-serving-israel",
-      "image": "http://www.bing.com/th?id=ONUT.yaOg89TFnmVSlk0kdzSZuw&pid=News&w=640&h=360&c=14",
-      "published": "2026-11-26T16:00:00.000Z",
-      "topics": [
-        "israel"
       ],
       "firstSeen": "2026-12-06T21:41:10.298Z"
     },
@@ -4452,19 +4634,6 @@
       "firstSeen": "2026-12-13T02:26:20.084Z"
     },
     {
-      "id": "ea49ee6886b3",
-      "title": "Jeffries calling Jerusalem NYC's ‘sixth borough’ resurfaces as progressives swing against Israel",
-      "summary": "Hakeem Jeffries once called Jerusalem the \"6th Borough\" in a resurfaced AIPAC clip, raising questions as he heads toward a January House speaker vote.",
-      "source": "Fox News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/jeffries-calling-jerusalem-nycs-sixth-borough-resurfaces-as-progressives-swing-against-israel/ar-AA2hXUwV",
-      "image": null,
-      "published": "2026-11-22T03:00:54.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "92162a66e17b",
       "title": "EU leaders' chair proposes new cuts to EU 2028-2034 budget draft, suggests digital tax",
       "summary": "The chairman of European Union leaders proposed further cuts to the European Commission's draft EU 2028-2034 budget on Saturday and suggested new revenue streams for the EU, including a digital tax, ...",
@@ -4477,19 +4646,6 @@
         "european-union"
       ],
       "firstSeen": "2026-12-06T21:17:19.053Z"
-    },
-    {
-      "id": "7971d8061bb3",
-      "title": "Jerusalem to Tel Aviv trains to increase to three per hour as Israel Railways expands service",
-      "summary": "Israel Railways will increase the frequency of trains between Jerusalem and central Israel to three per hour during peak hours starting Sunday, November 29, marking the first major frequency increase ...",
-      "source": "MSN",
-      "url": "https://www.msn.com/en-ca/news/other/jerusalem-to-tel-aviv-trains-to-increase-to-three-per-hour-as-israel-railways-expands-service/ar-AA2hT6NB",
-      "image": null,
-      "published": "2026-11-20T19:45:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
     },
     {
       "id": "94455d6cb569",
@@ -4544,19 +4700,6 @@
       "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
-      "id": "915d7e3e2db7",
-      "title": "Huckabee defends US-Israel alliance, says 'the birthplace of America was actually Jerusalem'",
-      "summary": "The United States’ top diplomat to Israel shared his belief that “the birthplace of America is actually Jerusalem” as he defended the U.S. relationship with the Holy Land amid concerns about the war ...",
-      "source": "The Christian Post on MSN",
-      "url": "https://www.msn.com/en-us/news/other/huckabee-defends-us-israel-alliance-says-the-birthplace-of-america-was-actually-jerusalem/ar-AA2hN3St",
-      "image": null,
-      "published": "2026-11-19T07:55:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
       "id": "3d59f0b546e5",
       "title": "US Clashes With China and Russia Over Iran Nuclear Stalemate",
       "summary": "The US and Western allies clashed with China and Russia at the United Nations atomic watchdog over whether Iran should be required to submit to nuclear inspections amid the ongoing threat of military ...",
@@ -4570,19 +4713,6 @@
       "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
-      "id": "648ad006fde5",
-      "title": "Did Hakeem Jeffries say Jerusalem is '6th borough' of NYC?",
-      "summary": "The House speaker nominee claimed in 2023 that he had visited Israel more than any other country.",
-      "source": "Snopes on MSN",
-      "url": "https://www.msn.com/en-us/news/other/did-hakeem-jeffries-say-jerusalem-is-6th-borough-of-nyc/ar-AA2hIPuv",
-      "image": null,
-      "published": "2026-11-18T14:16:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-08T00:06:16.482Z"
-    },
-    {
       "id": "5f8d83856456",
       "title": "'Coalition of the Willing' meets in Berlin: In an era of waning support, Europe remains committed to Ukraine",
       "summary": "The \"Coalition of the Willing\" supporting Ukraine is gathering in Berlin. One of the key issues under discussion is whether Europe will be able to play a role in future negotiations over the country's ...",
@@ -4594,6 +4724,19 @@
         "ten-kings"
       ],
       "firstSeen": "2026-12-06T21:17:19.053Z"
+    },
+    {
+      "id": "8242c2c30ad2",
+      "title": "'Coalition of the Willing' meets in Berlin over Ukraine's future",
+      "summary": "The \"Coalition of the Willing\" supporting Ukraine is gathering in Berlin. One of the key issues under discussion is whether Europe will be able to play a role in future negotiations over the country's ...",
+      "source": "dw",
+      "url": "https://www.dw.com/en/coalition-of-the-willing-meets-in-berlin-europe-remains-committed-to-ukraine/a-79974996",
+      "image": null,
+      "published": "2026-11-18T07:03:00.000Z",
+      "topics": [
+        "ten-kings"
+      ],
+      "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
       "id": "5886fb24888f",
