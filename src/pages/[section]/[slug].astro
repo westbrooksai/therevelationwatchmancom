@@ -6,7 +6,7 @@ import YouTube from '../../components/YouTube.astro';
 import MediaPlaceholder from '../../components/MediaPlaceholder.astro';
 import PropheticConnection from '../../components/PropheticConnection.astro';
 import ShareBar from '../../components/ShareBar.astro';
-import Comments from '../../components/Comments.astro';
+import Discuss from '../../components/Discuss.astro';
 import Icon from '../../components/Icon.astro';
 import {
   getPosts, getTopicMap, postUrl, topicUrl, topicLink, postThumb, displayDate, postLength, primaryTopic,
@@ -106,7 +106,7 @@ const schema = d.type === 'video' && d.youtube
       )}
 
       <ShareBar title={d.title} url={url} />
-      <Comments postId={post.id} sample={d.sample} />
+      <Discuss youtube={d.youtube} />
     </article>
 
     <aside class="side" aria-label="Related">

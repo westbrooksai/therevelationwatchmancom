@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import PageBanner from '../components/PageBanner.astro';
 import PostCard from '../components/PostCard.astro';
-import Icon from '../components/Icon.astro';
+import SocialLinks from '../components/SocialLinks.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
 import { getPosts, getTopicMap } from '../lib/content';
 
 const topicMap = await getTopicMap();
@@ -13,7 +14,6 @@ const guidelines = [
   ['Back it with Scripture', 'Test everything (1 Thessalonians 5:21). Give the reference when you make a claim.'],
   ['No personal attacks or harassment', 'Comments that target a person are removed.'],
   ['No spam or self-promotion', 'No links to sell, recruit or promote other channels.'],
-  ['First comments are reviewed', 'A first-time commenter’s comments are held for approval before they appear.'],
 ];
 ---
 <Base title="Community" description="A fellowship of watchmen: believers who study prophecy together, test everything by Scripture, encourage each other and pray.">
@@ -21,24 +21,23 @@ const guidelines = [
     title="Community"
     eyebrow="A fellowship of watchmen"
     crumbs={[{ label: 'Home', href: '/' }, { label: 'Community' }]}
-    intro="Study prophecy together, test everything by Scripture, encourage one another and pray. It should feel like a respectful Bible study, not a comment-section brawl."
+    intro="Study prophecy together, test everything by Scripture, encourage one another and pray. Join the conversation on our channels, where it should feel like a respectful Bible study, not a comment-section brawl."
     video={{ src: '/media/dawn.mp4', poster: '/media/dawn.jpg' }}
   />
 
   <div class="container grid">
-    <section aria-labelledby="latest-c">
-      <h2 id="latest-c" class="h2" data-split>Latest comments</h2>
-      <div class="empty panel">
-        <Icon name="chat" size={26} />
-        <p><strong>The conversation opens soon.</strong> Once sign-in is connected, the newest comments from across the site appear here, with replies from the Watchman marked by his badge.</p>
-      </div>
+    <section aria-labelledby="follow-t">
+      <h2 id="follow-t" class="h2" data-split>Follow and join the conversation</h2>
+      <p class="muted lead">The discussion happens on our channels. Subscribe on YouTube to comment on every teaching, and follow along wherever you already are.</p>
+      <SocialLinks variant="cards" />
 
-      <h2 class="h2 mt" data-split>Join the discussion on</h2>
+      <h2 class="h2 mt" data-split>Latest teaching to discuss</h2>
       <ul role="list" class="rows">{recent.map((p, i) => <li><PostCard post={p} topics={topicMap} layout="row" i={i} /></li>)}</ul>
 
-      <section class="board" aria-labelledby="board-t">
-        <h2 id="board-t" class="h2 mt" data-split>Discussion board</h2>
-        <p class="muted">Coming in a later phase: categories for the Antichrist, the False Prophet, Revelation, Enoch, Nephilim &amp; UFOs and News, plus Prayer Requests and Testimonies, and member profiles.</p>
+      <section class="news panel" aria-labelledby="nl-t">
+        <h2 id="nl-t" class="h3">Never miss an update</h2>
+        <p class="muted">New videos, prophecy updates and Tracker changes, sent straight to your inbox.</p>
+        <NewsletterForm source="community" />
       </section>
     </section>
 
@@ -47,7 +46,7 @@ const guidelines = [
       <ol class="g">
         {guidelines.map(([t, d]) => <li><strong>{t}.</strong> <span>{d}</span></li>)}
       </ol>
-      <p class="muted small">The admin may approve, hide or delete comments and ban accounts that break these guidelines.</p>
+      <p class="muted small">These apply wherever you comment on The Revelation Watchman’s channels. Comments that break them may be hidden or removed.</p>
     </aside>
   </div>
 </Base>
@@ -56,9 +55,9 @@ const guidelines = [
   .grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(2rem, 4vw, 3.5rem); padding-block: clamp(2.5rem, 5vw, 4rem) var(--section); align-items: start; }
   .h2 { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem); margin-bottom: 1rem; }
   .mt { margin-top: 3rem; }
-  .empty { display: flex; gap: 1rem; align-items: flex-start; padding: 1.4rem; color: var(--text-2); }
-  .empty :global(svg) { color: var(--gold); flex: none; }
-  .empty strong { color: var(--text); }
+  .lead { margin-bottom: 1.25rem; }
+  .news { display: grid; gap: 0.75rem; margin-top: 3rem; padding: clamp(1.25rem, 3vw, 1.75rem); }
+  .h3 { font-size: 1.4rem; }
   .rows { display: grid; gap: 0.75rem; }
   .muted { color: var(--text-2); max-width: 62ch; }
   .small { font-size: 0.8125rem; }

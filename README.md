@@ -13,7 +13,7 @@ The website for **The Revelation Watchman**: Bible prophecy taught from Scriptur
 | Site | [Astro](https://astro.build), static output |
 | Hosting | Cloudflare Pages (free, commercial use allowed) |
 | CMS | Sanity (free tier), connected in a later phase |
-| Sign-in + comments | Supabase (free tier), connected in a later phase |
+| Comments | On the Watchman’s social channels (YouTube, Facebook, Instagram, TikTok, X); no on-site sign-in |
 | Email list, gated PDFs | GoHighLevel / LeadConnector webhook |
 | Donations | Stripe Payment Link |
 
@@ -36,7 +36,6 @@ npm run build           # production build into dist/
 |---|---|
 | `PUBLIC_EMAIL_WEBHOOK_URL` | GoHighLevel inbound webhook. Newsletter and gated-PDF forms POST `{ first_name, email, source, page }` here. Empty = forms show "not connected yet". |
 | `PUBLIC_DONATE_URL` | Stripe Payment Link for Donate buttons. |
-| `PUBLIC_SUPABASE_URL`, `PUBLIC_SUPABASE_ANON_KEY` | Comments and sign-in (later phase). |
 
 ## Content
 

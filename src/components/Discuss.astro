@@ -1,0 +1,36 @@
+---
+/* "Join the discussion": comments happen on the Watchman's social channels. Video posts link straight to that video's
+   YouTube comments; every post also offers the follow icons. */
+import Icon from './Icon.astro';
+import SocialLinks from './SocialLinks.astro';
+import { youtubeId } from '../lib/content';
+interface Props { youtube?: string }
+const id = youtubeId(Astro.props.youtube);
+---
+<section class="discuss panel" id="discussion" aria-labelledby="discuss-title">
+  <Icon name="chat" size={24} class="d-i" />
+  <div class="d-body">
+    <h2 id="discuss-title" class="d-h">Join the discussion</h2>
+    <p class="d-p">
+      {id
+        ? 'Share your thoughts and questions in the comments on YouTube, and follow along for every new teaching.'
+        : 'Share your thoughts and questions on any of our channels, and follow along for every new teaching.'}
+    </p>
+    <div class="d-actions">
+      {id && <a class="btn btn-gold" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener">Comment on YouTube <Icon name="arrow" size={16} /></a>}
+      <SocialLinks />
+    </div>
+    <p class="d-note">Please keep it respectful and back claims with Scripture. <a href="/community#guidelines">Community guidelines</a></p>
+  </div>
+</section>
+
+<style>
+  .discuss { display: flex; gap: 1rem; align-items: flex-start; margin-top: 2.5rem; padding: clamp(1.25rem, 3vw, 1.75rem); }
+  .discuss :global(.d-i) { color: var(--gold); flex: none; margin-top: 0.2rem; }
+  .d-body { display: grid; gap: 0.6rem; min-width: 0; }
+  .d-h { font-size: 1.4rem; }
+  .d-p { color: var(--text-2); max-width: 60ch; }
+  .d-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.25rem; margin-top: 0.35rem; }
+  .d-note { font-size: 0.8125rem; color: var(--text-3); }
+  .d-note a { color: var(--gold); text-decoration: underline; text-underline-offset: 0.18em; }
+</style>

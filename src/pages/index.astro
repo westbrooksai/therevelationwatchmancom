@@ -7,6 +7,7 @@ import MediaPlaceholder from '../components/MediaPlaceholder.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import Icon from '../components/Icon.astro';
 import Timeline from '../components/Timeline.astro';
+import SocialLinks from '../components/SocialLinks.astro';
 import {
   getPosts, getNavTopics, getTopicMap, getStatusCounts,
   postUrl, topicUrl, displayDate, postLength, postThumb, STATUS_META, SITE,
@@ -281,6 +282,7 @@ const stats = [
       <h2 id="signup-title" class="huge" data-split>Stay watchful</h2>
       <p class="signup-lede" data-reveal>New videos, prophecy updates and Tracker changes, sent straight to your inbox.</p>
       <div data-reveal style="--i:1"><NewsletterForm source="home" /></div>
+      <div class="signup-social" data-reveal style="--i:2"><p>Or follow and comment on</p><SocialLinks /></div>
     </div>
   </section>
 </Base>
@@ -399,6 +401,8 @@ const stats = [
   .book-copy .actions { margin-top: 1.75rem; }
 
   /* ---------- Go deeper ---------- */
+  .signup-social { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-top: 2rem; }
+  .signup-social p { font-size: 0.875rem; color: var(--text-2); }
   .why-head { max-width: 62ch; }
   .why-head .lede { margin-top: 1.1rem; max-width: 60ch; }
   .why-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem 2rem; margin-top: clamp(2rem, 4vw, 3rem); counter-reset: none; }

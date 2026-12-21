@@ -29,7 +29,7 @@ Content is published by one non-developer (the Watchman) through a CMS: Videos (
 ## Capabilities and Constraints
 
 - Admin/CMS for every content type and Tracker entry, no code required; alt-text fields.
-- Comments: email/Google sign-in, replies, upvotes, Top/Newest sort, WATCHMAN badge and pinning, report, first-time comments held, spam protection and rate limits, admin approve/hide/delete/ban. Phase 2: discussion board, member profiles.
+- Comments: owner decision (2026-12-21): no on-site comments or accounts. Discussion happens on social media; the site links each video to its YouTube comments and shows follow icons (YouTube, Facebook, Instagram, TikTok, X).
 - Newsletter, topic alerts and email-gated PDFs via GoHighLevel webhook.
 - Donations via Stripe Payment Link.
 - SEO: per-page metadata, Open Graph images, sitemap, clean URLs (/antichrist, /tracker/daniel-9-27), schema.org Article/VideoObject.
