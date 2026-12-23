@@ -1,7 +1,398 @@
 {
-  "updated": "2026-12-22T17:44:56.987Z",
+  "updated": "2026-12-23T17:38:58.405Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "56e03780874e",
+      "title": "Pope Leo: The story of Christmas reveals a God who reaches out to humanity",
+      "summary": "\"What, after all, is the history of salvation if not God’s ceaseless and impassioned search for lost humanity?\" the pope said during his Dec. 23 weekly general audience in the Paul VI Audience Hall.",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/news/2026/12/23/pope-leo-christmas-god-humanity/",
+      "image": "http://www.bing.com/th?id=ONUT.VNm6r-ViYF3eGd5sQoFT9w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T09:01:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "65d8484b6ba6",
+      "title": "Finding Mary in the Vatican’s Advent reflections",
+      "summary": "On three Fridays during Advent, the pope and the officials of the Roman Curia—the church’s central offices—gather to hear a reflection offered by the ...",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/vatican-dispatch/2026/12/23/mary-vatican-advent-reflection/",
+      "image": "http://www.bing.com/th?id=ONUT.Jf6SzgaoJMl2pV5SCYh6-Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T08:46:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "577dcacc6b09",
+      "title": "Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op",
+      "summary": "While not discussing details, President Donald Trump and Israeli Prime Minister Gadi Eisenkot seem to have reached understandings on Gaza, Syria, Iran, and to some extent also Lebanon.",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
+      "image": "http://www.bing.com/th?id=ONUT.kwSQBj6IU1Lf1dZcCl5TVQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T08:37:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "5b1a1b8aac82",
+      "title": "Settler raids and demolitions mount as Israel pushes 'Greater Jerusalem'",
+      "summary": "Masked settler attacks, home demolitions and ‘Greater Jerusalem’ settlement plans squeeze West Bank Palestinians.",
+      "source": "Al Jazeera on MSN",
+      "url": "https://www.msn.com/en-us/news/other/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem/ar-AA2kdIbU",
+      "image": "http://www.bing.com/th?id=ONUT.o5iZhHCzLHGyrHmL4Lq8AQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T08:34:23.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "032cc274364c",
+      "title": "IDF chief hints at renewed Iran war, warns Israel needs more soldiers",
+      "summary": "Speaking at an Air Force graduation ceremony, Lt. Gen. Eyal Zamir tells graduates they could soon face ‘decisive missions’; stresses military’s growing manpower needs as government advances legislatio ...",
+      "source": "ynetnews",
+      "url": "https://www.ynetnews.com/article/hjybxutbxx",
+      "image": "http://www.bing.com/th?id=ONUT.GEvGTvBdpD4pkDCcSbsaFw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T08:24:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "50ee3963ba9e",
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago ...",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "image": null,
+      "published": "2026-12-23T08:13:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "8c15b40fc876",
+      "title": "‘Prevent a New Full-Scale War’: Lavrov Says Moscow Ready to Broker Iran-Gulf Dialogue",
+      "summary": "Russia is ready to facilitate dialogue between Iran and Gulf states, Foreign Minister Sergey Lavrov said, warning a new war could devastate the region.",
+      "source": "Palestine Chronicle",
+      "url": "https://www.palestinechronicle.com/prevent-a-new-full-scale-war-lavrov-says-moscow-ready-to-broker-iran-gulf-dialogue/",
+      "image": "http://www.bing.com/th?id=ONUT.sgkPzc42ypIat-xbdlaJ3w&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T06:37:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "4ab9d2efefcf",
+      "title": "The story of Christmas reveals a God who reaches out to humanity, pope says",
+      "summary": "Reflecting on the importance of Christmas, Pope Leo said God's greatness lies not in his distance from humanity but in the fullness of his ...",
+      "source": "United States Conference of Catholic Bishops",
+      "url": "https://www.usccb.org/news/2026/story-christmas-reveals-god-who-reaches-out-humanity-pope-says",
+      "image": "http://www.bing.com/th?id=ONUT.DYgj8pRc0lis6E8yLCgIwg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T06:27:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "81b11ecfd0e4",
+      "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order",
+      "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
+      "source": "The Jerusalem Post on MSN",
+      "url": "https://www.msn.com/en-ca/news/other/liberman-to-demand-netanyahu-face-criminal-charges-over-iran-strike-plan/ar-AA2kchwL",
+      "image": "http://www.bing.com/th?id=ONUT.Yi4BDdtBQn_H_h2t8cnL1g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T06:00:15.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "effc42b1dfc2",
+      "title": "Biblical red heifer slaughter linked to end times prophecy eyes 2028 return after almost 2,000 years",
+      "summary": "A religious organisation in Israel is seeking to revive the biblical red heifer ritual on Jerusalem's Mount of Olives in the summer of 2028, almost 2,000 years after the purification ceremony is ...",
+      "source": "International Business Times UK on MSN",
+      "url": "https://www.msn.com/en-gb/lifestyle/other/biblical-red-heifer-slaughter-linked-to-end-times-prophecy-eyes-2028-return-after-almost-2-000-years/ar-AA2kcBwo",
+      "image": "http://www.bing.com/th?id=ONUT.0Setn01TJAx_fpv3OS6j3g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T05:42:10.000Z",
+      "topics": [
+        "third-temple"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "88a9b8a49376",
+      "title": "EU offers Israel diplomatic reset, review of frozen funding",
+      "summary": "Brussels cited the change of government in Jerusalem as an opportunity to mend relations, outlining prospective Israeli commitments regarding the Palestinians.",
+      "source": "Jewish News Syndicate",
+      "url": "https://www.jns.org/news/israel-news/eu-offers-israel-diplomatic-reset-review-of-frozen-funding",
+      "image": "http://www.bing.com/th?id=ONUT.aJZXYrLnaXNBIv9rTPE7Wg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T04:32:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "6274d58342b5",
+      "title": "Trump Says 'No Immediate Plan' to Strike Iran After Meeting Israeli Leader, Who Touts Agreement to Thwart Its Chemical Program",
+      "summary": "President Donald Trump said there are no immediate plans to resume full-scale hostilities with Iran, while Israeli Prime Minister Gadi Eisenkot warned of alleged chemical-weapons efforts.",
+      "source": "International Business Times on MSN",
+      "url": "https://www.msn.com/en-us/news/other/trump-says-no-immediate-plan-to-strike-iran-after-meeting-israeli-leader-who-touts-agreement-to-thwart-its-chemical-program/ar-AA2kcaIt",
+      "image": "http://www.bing.com/th?id=ORMS.5ee67b43df2304f9fbe92931cb5346c7&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T04:02:30.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "77b15fee7068",
+      "title": "The 7 weirdest stories hiding in the Pentagon's UFO files",
+      "summary": "The government has been dumping old UFO files online all year.",
+      "source": "Clownfish TV on MSN",
+      "url": "https://www.msn.com/en-us/news/other/the-7-weirdest-stories-hiding-in-the-pentagons-ufo-files/ar-AA2kcdT3",
+      "image": "http://www.bing.com/th?id=ONUT.ouBpIoJ5y3T7LDm8FI3wog&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T03:52:29.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "4515260c8234",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "source": "Al Jazeera on MSN",
+      "url": "https://www.msn.com/en-us/news/other/are-the-us-and-israel-shifting-strategy-in-the-war-on-iran/ar-AA2kbKtc",
+      "image": "http://www.bing.com/th?id=ONUT.jb38qaCFkZE2cpH4S_2VDQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T02:07:28.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "3ae98e4d09e3",
+      "title": "Ukraine Receives Final $8.9B EU Defense Loan for 2026",
+      "summary": "Ukraine has received the European Union’s final $8.9 billion defense loan payment for 2026, completing its $30.3 billion allocation for military needs this year.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/23/final-ukraine-eu-defense-loan-2026/",
+      "image": "http://www.bing.com/th?id=ONUT.xwpybYjC_dAsZwxaddcBVQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T01:46:00.000Z",
+      "topics": [
+        "european-union"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "76fa6830aef4",
+      "title": "Eighteen arrested as police uncover suspected multimillion-shekel Jerusalem tax scam",
+      "summary": "Police uncovered \"a sophisticated pattern of fraud and deception in which hundreds of false applications for municipal property tax (arnona) discounts were issued and approved.\" ...",
+      "source": "The Jerusalem Post on MSN",
+      "url": "https://www.msn.com/en-ca/news/other/eighteen-arrested-as-police-uncover-suspected-multimillion-shekel-jerusalem-tax-scam/ar-AA2kbFHr",
+      "image": "http://www.bing.com/th?id=ONUT.87R28-RrJjbf42t1AtvoSw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T01:27:05.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "9c116fa5834f",
+      "title": "Liberman to seek criminal probe into Netanyahu’s Iran strike directive",
+      "summary": "The defense minister says Netanyahu ordered the IDF to prepare for a strike shortly before leaving office, against military advice and without consulting the security cabinet ...",
+      "source": "i24NEWS",
+      "url": "https://www.i24news.tv/en/news/israel/politics/artc-liberman-to-seek-criminal-probe-into-netanyahu-s-iran-strike-directive",
+      "image": "http://www.bing.com/th?id=ONUT.ddqbO03uXOsEn8YWyhk0rQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T01:11:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "2f94dc0b79cd",
+      "title": "Israel expects 140,000 Christian tourists in December",
+      "summary": "Israel’s Tourism Ministry expects about 140,000 Christian tourists to visit in December for Christmas. As cities across the country host markets, parades and other festivities, the ministry has ...",
+      "source": "i24NEWS",
+      "url": "https://www.i24news.tv/en/news/israel/society/artc-israel-expects-140-000-christian-tourists-in-december",
+      "image": "http://www.bing.com/th?id=ONUT.0PIjVfu_1l0KQfIrL5LemA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T01:06:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "a9723a2d5b38",
+      "title": "Israel’s Eisenkot Says Regime Change Is the Wrong War Aim in Iran",
+      "summary": "Israel's Gadi Eisenkot rejected regime change as a war aim in Iran after meeting Trump, putting its nuclear program first and forming a US team.",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/23/eisenkot-regime-change-iran/",
+      "image": "http://www.bing.com/th?id=ONUT.wVjR7ZkNti0q-FFJfh-smQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T01:01:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "546196a6d7e1",
+      "title": "Jordan Pro League matchweek 12 kicks off Wednesday",
+      "summary": "AMMAN, Dec. 22 (Petra) ― Matchweek 12 of the Jordan Pro League kicks off Wednesday with a doubleheader.Al-Salt squares off against Doqara in a 4 p.m. local kickoff at King Abdullah II Stadium in ...",
+      "source": "Jordan News Agency (Petra) on MSN",
+      "url": "https://www.msn.com/en-ae/news/other/jordan-pro-league-matchweek-12-kicks-off-wednesday/ar-AA2kbdv4",
+      "image": "http://www.bing.com/th?id=ONUT.GJ6DUkldK_G-9RN68iTh3g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-23T00:04:46.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "3e8a4ff6194e",
+      "title": "Pompeo says Russia, China and Iran helping Cuba creates 'very real' risk",
+      "summary": "Former Secretary of State Mike Pompeo argues the U.S. and Israel can target Iran's chemical weapons infrastructure, calling the conflict an active 'hot war' after recent strikes on Kuwait. Pompeo also ...",
+      "source": "MSN",
+      "url": "https://www.msn.com/en-us/video/news/pompeo-says-russia-china-and-iran-helping-cuba-creates-very-real-risk/vi-AA2kddMk",
+      "image": null,
+      "published": "2026-12-22T23:46:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "b0f78b0fdb50",
+      "title": "How this billionaire helps Iranian drones, missiles reach Russia",
+      "summary": "Pashaev's role in supporting Russia's military operations was also highlighted in a nomination for a Russian Defence Ministry medal submitted in September 2025.",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/world/how-this-billionaire-helps-iranian-drones-missiles-reach-russia-article-14109919.html",
+      "image": "http://www.bing.com/th?id=ONUT.5mSC_nz5ueCqN3BwBakpnw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T22:41:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "b2024993c7a9",
+      "title": "Ancient animal slaughtering ritual connected to end times could return to Jerusalem",
+      "summary": "An ancient animal slaughtering ceremony that many Christians believe prophetically signals the end times could return to Jerusalem in 2028, according to activists. The ritual, which hasn’t been seen ...",
+      "source": "New York Post on MSN",
+      "url": "https://www.msn.com/en-us/news/other/ancient-animal-slaughtering-ritual-connected-to-end-times-could-return-to-jerusalem/ar-AA2ka0hi",
+      "image": "http://www.bing.com/th?id=ONUT.0Z8UP1Pojf7UHB5J_b9irQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T17:22:51.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "2b0905e66c1d",
+      "title": "A Vatican Nativity inspired by Hindu art sparks inculturation debate",
+      "summary": "Nativity depictions from 26 countries were selected by Pope Leo XIV for display in the Vatican’s annual \"100 Presepi in Vaticano\" exhibit, but one in particular has stirred controversy.",
+      "source": "National Catholic Reporter",
+      "url": "https://www.ncronline.org/culture/vatican-nativity-inspired-hindu-art-sparks-inculturation-debate",
+      "image": "http://www.bing.com/th?id=ONUT.QO2DGyE4IjNY2H__sMdlNw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T16:01:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "1a16a5918ebd",
+      "title": "Trump says he and Israel's Eisenkot have no immediate plan for new military action against Iran",
+      "summary": "President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have “no immediate plan” to take new military action against Iran. Trump offered the comments after meeting for more ...",
+      "source": "Associated Press News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/trump-says-he-and-israel-s-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/ar-AA2k5wLi",
+      "image": "http://www.bing.com/th?id=ONUT.X0t665Ydd83RRsJQm38hIg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T15:50:49.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "131db816baff",
+      "title": "Trump says no 'immediate' Iran plan after meeting new Israeli premier",
+      "summary": "Israel's new prime minister, Gadi Eisenkot, is likely to offer his cooperation on Iran and Gaza, both points of frustration for the American president when Benjamin Netanyahu was in power.",
+      "source": "The Washington Post on MSN",
+      "url": "https://www.msn.com/en-us/news/other/trump-greets-new-israeli-prime-minister-in-first-face-to-face-meeting/ar-AA2k7lnw",
+      "image": "http://www.bing.com/th?id=ONUT.eQk0N6B54s0POHaDhlRXLw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T14:46:15.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "7a943df7385e",
+      "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+      "summary": "The face-to-face meeting came 12 days after Eisenkot took office. Just ahead of the talks, Trump expressed optimism to reporters. \"I think we’re going to do very well,\" Trump said before greeting ...",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+      "image": "http://www.bing.com/th?id=ONUT.SJs0kW9K0L8z6uEeSXL1xg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T14:33:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "df6ab7bb955f",
+      "title": "Netanyahu says Eisenkot made a ‘tragic decision’ on Iran, hours before the new Israeli prime minister’s meeting with Trump",
+      "summary": "Benjamin Netanyahu called Gadi Eisenkot’s decision on Iran ‘tragic’ hours before the new Israeli prime minister’s first meeting with Donald Trump.",
+      "source": "Wonderwall",
+      "url": "https://www.wonderwall.com/politics/benjamin-netanyahu-says-gadi-eisenkot-made-tragic-decision-iran-hours-before-new-israeli-prime-minister-meeting-donald-trump/",
+      "image": "http://www.bing.com/th?id=ONUT.XqAGZZeSRJwYmGR_4XbRSw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T11:45:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "3dfd60ba3cc3",
+      "title": "Pope Leo XIV merges Vatican academies of sciences and social sciences",
+      "summary": "The new institution will have 140 members and a single chancellor while preserving the scientific autonomy and historical identity of both academies.",
+      "source": "EWTN",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+      "image": "http://www.bing.com/th?id=ONUT.H9EdoCX3owL1MLSBn-LCPQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T11:27:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "01845ccdf4e4",
+      "title": "Father Spadaro, close collaborator of Pope Francis, leaves Vatican post",
+      "summary": "The Jesuit priest and journalist ends his service at the Dicastery for Culture and Education to begin a new project on the late pope’s legacy.",
+      "source": "EWTN",
+      "url": "https://www.ewtnnews.com/vatican/father-antonio-spadaro-close-collaborator-of-pope-francis-leaves-vatican-post",
+      "image": "http://www.bing.com/th?id=ONUT.A5znIr6HZn7oxIneymyBig&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T10:07:00.000Z",
+      "topics": [
+        "pope-francis",
+        "vatican"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
     {
       "id": "84401322ce4e",
       "title": "Turkish business leaders push back against EU's contentious 'Made in Europe' policy",
@@ -14,6 +405,19 @@
         "european-union"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
+    },
+    {
+      "id": "a4e8b4899b5c",
+      "title": "Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests",
+      "summary": "By Ammar Awad and Pesha Magid JERUSALEM, Dec 22 (Reuters) - Israeli Arab bus driver Ismael Yassin had stopped near Tel Aviv to get fuel and a bite to eat on Friday when a man approached him with two ...",
+      "source": "Reuters on MSN",
+      "url": "https://www.msn.com/en-us/news/other/israeli-arabs-live-in-fear-after-attacks-that-followed-pro-netanyahu-protests/ar-AA2k8xOw",
+      "image": "http://www.bing.com/th?id=ONUT.-e8euDh2uHbuXL4FhD_nKQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T09:19:43.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "ce407fc1ee17",
@@ -66,6 +470,45 @@
         "iran-israel"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
+    },
+    {
+      "id": "8106bff059c4",
+      "title": "Netanyahu claims successor rejected last-minute Iran strike plan in 'tragic decision'",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu says Gadi Eisenkot rejected a last-minute Iran strike, a \"tragic decision\" that cost Israel a key window.",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-claims-successor-rejected-last-minute-iran-strike-plan-in-tragic-decision/ar-AA2k8phZ",
+      "image": "http://www.bing.com/th?id=ONUT.HTxt92Xt_SC3lWYhU_7YMA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T07:20:14.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "61346055d12d",
+      "title": "Trump and Israeli Leader Eisenkot Say Meeting in Florida Covered Iran and Other Issues",
+      "summary": "President Trump was set to welcome Gadi Eisenkot, the prime minister of Israel, at Mar-a-Lago less than two weeks after Mr. Eisenkot replaced Benjamin Netanyahu.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel",
+      "image": "http://www.bing.com/th?id=ONUT.gld0AKJZc-9neUIzP-9vsg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T07:08:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "6fb543672b96",
+      "title": "New Israel PM warns Iran after Trump says no war plans",
+      "summary": "JERUSALEM: Israel’s new Prime Minister Gadi Eisenkot warned of a major response to any non-conventional attack by Iran after US President Donald Trump, in their first meeting, said there were no plans ...",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/new-israel-pm-warns-iran-after-trump-says-no-war-plans-3017469",
+      "image": "http://www.bing.com/th?id=ONUT.uLGMClmy5ElwxxNWx64cyg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T07:03:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "e2da213a18f0",
@@ -133,6 +576,19 @@
       "firstSeen": "2026-12-22T17:44:56.987Z"
     },
     {
+      "id": "0b0205464222",
+      "title": "Fox News Host Grills Netanyahu About ‘Police Officers Being Hurt in the Streets Basically on Your Urging’",
+      "summary": "Brian Kilmeade grilled former Israeli Prime Minister Benjamin Netanyahu about the violent protests which erupted after Netanyahu called for demonstrations.",
+      "source": "Mediaite",
+      "url": "https://www.mediaite.com/media/tv/fox-news-host-grills-netanyahu-about-police-officers-being-hurt-in-the-streets-basically-on-your-urging/",
+      "image": "http://www.bing.com/th?id=ONUT.yNpZ_xARwjmGlv1sHfl6IA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T03:13:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
       "id": "a20af4336eaf",
       "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
       "summary": "Gadi Eisenkot seeks clarity from Donald Trump on Iran strategy, the U.S. blockade, and joint military action during their first Mar-a-Lago meeting.",
@@ -144,6 +600,19 @@
         "iran-israel"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
+    },
+    {
+      "id": "dec6bb765a75",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "image": "http://www.bing.com/th?id=ONUT._ZkpaZRoGDihgwIuUvLGHQ&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-22T02:17:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "1df7859d485c",
@@ -170,6 +639,19 @@
         "jordan"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
+    },
+    {
+      "id": "55d1d41cf42b",
+      "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+      "summary": "Iran has ramped up purchases of food and animal feed from Russia through its northern ports on the Caspian Sea as it tries to offset the impact of the US military blockade of its major trade hubs on ...",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade",
+      "image": "http://www.bing.com/th?id=ONUT.u_LoqtEwxLl7rOvTbdmedA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T21:15:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "313f3bc3e4bb",
@@ -224,6 +706,58 @@
       "firstSeen": "2026-12-22T17:44:56.987Z"
     },
     {
+      "id": "f6699c9e9b9e",
+      "title": "Jesuits tap longtime Francis ally to build center on late pope's legacy at Rome university",
+      "summary": "The Jesuits announced Dec. 22 that Jesuit Fr. Antonio Spadaro, one of Pope Francis' closest confidants, will build a chair at their flagship university in Rome dedicated to studying the late pope's ...",
+      "source": "National Catholic Reporter",
+      "url": "https://www.ncronline.org/vatican/jesuits-tap-longtime-francis-ally-build-center-late-popes-legacy-rome-university",
+      "image": "http://www.bing.com/th?id=ONUT.U0xkzAg3bnTNmuVpZa48-g&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T16:00:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "88c6c4a82824",
+      "title": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
+      "summary": "After more than an hour behind closed doors, Trump offered a similarly positive assessment, even as he affirmed his decision to halt some aid to Israel. He said he believed Eisenkot would repair ...",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/12/22/politics/trump-eisenkot-meeting-iran",
+      "image": "http://www.bing.com/th?id=ONUT.ZzOvwjChNcXtuoYNjPgSRA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T16:00:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "e984ef02d0ac",
+      "title": "TRUMP TURNS ON NETANYAHU: Accuses Former Israeli Prime Minister Of Trying To Sabotage New Government",
+      "summary": "President Donald Trump took a sharp swipe at Israeli Opposition Leader Netanyahu on Tuesday, accusing him of attempting to sabotage Israel’s new government just hours before his first meeting with ...",
+      "source": "The Yeshiva World",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2640440/%f0%9f%9a%a8-trump-turns-on-netanyahu-accuses-former-israeli-prime-minister-of-trying-to-sabotage-new-government.html",
+      "image": null,
+      "published": "2026-12-21T16:00:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
+      "id": "3151ec7d478d",
+      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+      "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+      "source": "Al Jazeera on MSN",
+      "url": "https://www.msn.com/en-us/news/world/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes/ar-AA2k4gFc",
+      "image": "http://www.bing.com/th?id=ONUT.SchAVoPmZXvesD79HrJ6AA&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T13:21:22.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
       "id": "0eeb2776783a",
       "title": "Israel’s PM Eisenkot to pitch Trump on new ‘approach’ to Iran war in first summit since Netanyahu’s defeat",
       "summary": "WASHINGTON — Israeli Prime Minister Gadi Eisenkot will discuss plans for a new “approach” to the Iran war as well as for the expansion of the Abraham Accords during a Tuesday meeting with President ...",
@@ -235,6 +769,19 @@
         "iran-israel"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
+    },
+    {
+      "id": "3f655c7f5fd1",
+      "title": "FACT FOCUS: Netanyahu uses falsehoods to question the legitimacy of the government that replaced him",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu has repeatedly questioned the legitimacy of Israel's new government.",
+      "source": "Associated Press News",
+      "url": "https://apnews.com/article/israel-netanyahu-eisenkot-government-fact-check-3f49ec7fdc6c3b1dcd1c0a255baadc32",
+      "image": "http://www.bing.com/th?id=ONUT.-Hd9wQuuG8u_3v3cPBpELw&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T12:03:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "26ae6d3d72a8",
@@ -326,6 +873,19 @@
         "vatican"
       ],
       "firstSeen": "2026-12-21T19:58:35.114Z"
+    },
+    {
+      "id": "f2f24b45a21f",
+      "title": "Netanyahu Slams Eisenkot Hours Before New Israel PM’s Meeting With Trump",
+      "summary": "Iran and Gaza are expected to dominate the meeting in Palm Beach, Florida, along with the future of U.S. military aid to Israel.",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/what-trump-has-said-about-new-israeli-pm-gadi-eisenkot-ahead-of-meeting-12847079",
+      "image": "http://www.bing.com/th?id=ONUT.QrIaor51JLmNQgW4ZtCQQg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-21T09:54:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "ecdbc44ae568",
@@ -1892,6 +2452,19 @@
       "firstSeen": "2026-12-17T16:58:29.860Z"
     },
     {
+      "id": "75ad9ff8c412",
+      "title": "Pope Francis’s Spinmeisters Continue to Misrepresent Catholic Reality",
+      "summary": "Massimo Faggioli’s interpretation of Ronald Hicks’s elevation to cardinal overlooks Pope Leo XIV’s independent leadership and commitment to Catholic unity.",
+      "source": "National Review",
+      "url": "https://www.nationalreview.com/article/pope-francis-s-spinmeisters-continue-to-misrepresent-catholic-reality",
+      "image": "http://www.bing.com/th?id=ONUT.IaIopx2XDo3iLa6U2xPM_Q&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-16T22:00:00.000Z",
+      "topics": [
+        "pope-francis"
+      ],
+      "firstSeen": "2026-12-23T17:38:58.405Z"
+    },
+    {
       "id": "d2681d7fed9e",
       "title": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?",
       "summary": "The two countries normalized relations six years ago as part of the Abraham Accords under the first Trump administration, and those relations continued even after October 7, 2023. Now, just days into ...",
@@ -2256,19 +2829,6 @@
       "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
-      "id": "2d2a183a73c0",
-      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-      "summary": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent ...",
-      "source": "Khaleej Times on MSN",
-      "url": "https://www.msn.com/en-ae/news/middleeast/israeli-pm-eisenkot-vows-crackdown-as-racist-anti-government-protests-turn-violent/ar-AA2jGorw",
-      "image": "http://www.bing.com/th?id=ONUT.IqRsd2LcS2x1cQpjH-pIfg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T05:38:55.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
       "id": "a1cf7e8d53b2",
       "title": "Daniel Kaluuya, Keke Palmer and Jordan Peele on UFO sightings",
       "summary": "Daniel Kaluuya, Keke Palmer and Jordan Peele talk about whether they have seen a UFO in real life. The conversation moves from sightings in New York to the question of whether we are alone in the ...",
@@ -2282,32 +2842,6 @@
       "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
-      "id": "c648f1758b1f",
-      "title": "'Racist' violence targeting Arabs at Jerusalem protest tests Israel's new government",
-      "summary": "Anti-government demonstrations in Jerusalem took a violent turn when hundreds of activists protesting against Israel’s new government fought with police.",
-      "source": "NBC News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/racist-violence-targeting-arabs-at-jerusalem-protest-tests-israels-new-government/ar-AA2jGl9W",
-      "image": "http://www.bing.com/th?id=ONUT.lH_EJoCw29BguEq_JsegHw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T04:59:11.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
-      "id": "4f8c2c1ee391",
-      "title": "Complex water system from First Temple period unearthed in Jerusalem",
-      "summary": "The new finding, dating back 2,800 years, attests to the advanced level of urban planning in the time of the kings of Judah, excavation directors said.",
-      "source": "Jewish News Syndicate",
-      "url": "https://www.jns.org/news/israel-news/complex-water-system-from-first-temple-period-unearthed-in-jerusalem",
-      "image": "http://www.bing.com/th?id=ONUT.p76kqjgNdHgqDMEFZgFeQg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T04:27:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
       "id": "fc1400b68e91",
       "title": "Eisenkot seeks review of Netanyahu family's security arrangements",
       "summary": "The prime minister's office also asked for a review of protection for his own family, and reportedly asked Netanyahu to leave the temporary government residence in Jerusalem.",
@@ -2317,19 +2851,6 @@
       "published": "2026-12-16T03:50:00.000Z",
       "topics": [
         "netanyahu"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
-      "id": "b37e01585ec7",
-      "title": "Jerusalem court blocks WhatsApp and Meta from tightening limits on AI agents in Israel",
-      "summary": "The Competition Tribunal in Jerusalem issued a temporary injunction barring WhatsApp and Meta from further restricting AI agents in Israel, pending a December 24 hearing.",
-      "source": "Israel Hayom",
-      "url": "https://www.israelhayom.com/2026/12/16/whatsapp-meta-ai-agents-injunction-competition-tribunal/",
-      "image": "http://www.bing.com/th?id=ONUT.dS5nOVrVprMaDlH0D5v30Q&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T03:04:00.000Z",
-      "topics": [
-        "israel"
       ],
       "firstSeen": "2026-12-16T20:04:16.826Z"
     },
@@ -2358,32 +2879,6 @@
         "ufo"
       ],
       "firstSeen": "2026-12-18T16:31:29.832Z"
-    },
-    {
-      "id": "4573295c9c08",
-      "title": "Eisenkot condemns violence against Arabs at Jerusalem protest",
-      "summary": "Opponents of Israel's new government attacked Arab citizens at a protest in Jerusalem, according to media reports, with new Prime Minister Gadi Eisenkot sharply condemning the violence. \"The serious ...",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/world/articles/eisenkot-condemns-violence-against-arabs-090320438.html",
-      "image": "http://www.bing.com/th?id=ONUT.qfD1WWMip6bFDBknM38vgA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T01:03:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
-      "id": "b17ac1e8154a",
-      "title": "Eisenkot condemns ‘racist’ Jerusalem riot, vows action against perpetrators",
-      "summary": "Israeli Public Security Minister Yair Golan said he would meet the police commissioner, while his predecessor Itamar Ben-Gvir accused him of overstepping.",
-      "source": "Jewish News Syndicate",
-      "url": "https://www.jns.org/news/israel-news/eisenkot-condemns-racist-jerusalem-riot-vows-action-against-perpetrators",
-      "image": "http://www.bing.com/th?id=ONUT.GeJz_oTULVlUNN0ZaW6Ngw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T00:53:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
     },
     {
       "id": "519e91ec0713",
@@ -2997,19 +3492,6 @@
       "firstSeen": "2026-12-15T08:04:56.403Z"
     },
     {
-      "id": "5ecd911cdd67",
-      "title": "Pope Leo XIV: “Those Who Report Abuse Are Not Betraying the Church”. Vatican Pushes for a Universal Safeguarding Framework",
-      "summary": "The Pope called for closer relations between diocesan bishops and religious superiors. The autonomy of religious institutes remains an important element of Catholic life, but it must never become isol ...",
-      "source": "Zenit",
-      "url": "https://zenit.org/2026/12/14/pope-leo-xiv-those-who-report-abuse-are-not-betraying-the-church-vatican-pushes-for-a-universal-safeguarding-framework/",
-      "image": "http://www.bing.com/th?id=ONUT.BacxSvJByN_0q-hEpMI_xw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T07:35:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
-    },
-    {
       "id": "e0b6a68717a9",
       "title": "EU defense commissioner 'worried' air defense industry produces 'too little and too slow'",
       "summary": "\"We need to change the landscape. It will not be easy... perhaps not everybody will be happy, but that is what we need to achieve,\" said the EU's Defense Commissioner Andrius Kubilius.",
@@ -3045,32 +3527,6 @@
       "published": "2026-12-14T06:29:00.000Z",
       "topics": [
         "iran-israel"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
-    },
-    {
-      "id": "b3475727d153",
-      "title": "Netanyahu Attacks October 7 State Inquiry as Eisenkot’s Cabinet Unanimously Approves Its Establishment",
-      "summary": "Israel’s new government unanimously approved the establishment of a state commission of inquiry on Monday to investigate the failures that led to the Hamas-led October 7, 2023, attack and the conduct of the ensuing war,",
-      "source": "The Media Line",
-      "url": "https://themedialine.org/headlines/netanyahu-attacks-october-7-state-inquiry-as-eisenkots-cabinet-unanimously-approves-its-establishment/",
-      "image": "/th?id=ONUT.pr8eSyRBBIYPuS1m1NejNA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T06:12:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
-    },
-    {
-      "id": "f0456359c7eb",
-      "title": "Pope Leo to receive Bavarian leader Söder at the Vatican",
-      "summary": "Pope Leo XIV is due to receive Bavarian State Premier Markus Söder for a private audience at the Vatican later this week, Söder said on Monday, describing it as a \"great honour. \" Söder, who also ...",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/world/articles/pope-leo-receive-bavarian-leader-134835107.html",
-      "image": "http://www.bing.com/th?id=ONUT.JDVi0BNyWnXH9w0SAnYM6A&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T05:48:00.000Z",
-      "topics": [
-        "vatican"
       ],
       "firstSeen": "2026-12-15T08:04:56.403Z"
     },
@@ -3114,19 +3570,6 @@
       "firstSeen": "2026-12-15T08:04:56.403Z"
     },
     {
-      "id": "96a68183dc2f",
-      "title": "Netanyahu trial put on hold for another week as prosecutors weigh judges’ recommendations",
-      "summary": "The Jerusalem District Court granted prosecutors four more days to review the judges' recommendation to drop Case 4000 and reconsider Case 2000 against opposition leader Benjamin Netanyahu. The",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/us/articles/netanyahu-trial-put-hold-another-113921046.html",
-      "image": "http://www.bing.com/th?id=ONUT.bErc2sok--xoUthFAca1Vw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T03:39:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
-    },
-    {
       "id": "c12ce20f8c6b",
       "title": "Universities and millions: from Beijing to Amman to bolster soft power",
       "summary": "For China, strengthening its relationship with the Hashemite Kingdom means cementing its presence in the Middle East. The aim is to build a Sino-Arab community with a shared future, undermining the ...",
@@ -3153,19 +3596,6 @@
       "firstSeen": "2026-12-16T04:52:53.534Z"
     },
     {
-      "id": "21eb6a956b27",
-      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-      "image": "http://www.bing.com/th?id=ONUT.1YYYqSBwA9LkUqeoGNUbyQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T02:24:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
-    },
-    {
       "id": "2ece920c7f3d",
       "title": "UFO Journalist Claims Recovered Alien Craft Are Hollow Objects That ‘Appear To Be Driven By Mind’",
       "summary": "While astronomers have been scouring the universe for signs of extraterrestrial intelligence, investigative journalist Ross Coulthart believes ...",
@@ -3188,32 +3618,6 @@
       "published": "2026-12-13T17:18:00.000Z",
       "topics": [
         "ten-kings"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "7ee250e3adfc",
-      "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
-      "summary": "Itamar Ben-Gvir was hit by a police water cannon in Tel Aviv as ousted Benjamin Netanyahu urged right-wing protesters to rise up against the government.",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/israeli-police-blast-ben-gvir-water-cannon-netanyahu-urges-protesters-rise",
-      "image": "http://www.bing.com/th?id=ONUT.mBjONC_BXjnasH-RjkQeVw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T17:18:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-16T04:52:53.534Z"
-    },
-    {
-      "id": "c39d86ea0e73",
-      "title": "Netanyahu says 'we've only just begun' after protest ends in violence",
-      "summary": "By Miro Maman TEL AVIV, Dec 13 (Reuters) - Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government, and dozens were arrested as they blocked a highway overnight into ...",
-      "source": "Reuters on MSN",
-      "url": "https://www.msn.com/en-gb/news/other/netanyahu-says-we-ve-only-just-begun-after-protest-ends-in-violence/ar-AA2jtxyC",
-      "image": "http://www.bing.com/th?id=ONUT.JgvPyFqe100UPkmSjH7yrA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T16:56:59.000Z",
-      "topics": [
-        "netanyahu"
       ],
       "firstSeen": "2026-12-14T02:13:49.594Z"
     },
@@ -3270,97 +3674,6 @@
       "firstSeen": "2026-12-14T02:13:49.594Z"
     },
     {
-      "id": "aebe19257482",
-      "title": "Eisenkot rejects reported US-approved Iran strike plan as Lapid reaches out to Ukraine - Channel 14",
-      "summary": "Israel's new Prime Minister Gadi Eisenkot rejected a US-approved plan for fresh large-scale strikes on Iran, Israeli broadcaster Channel 14 reported on. Over the past week and a half the",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/politics/articles/eisenkot-rejects-reported-us-approved-205112176.html",
-      "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T12:51:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "8bf29e5cf6fc",
-      "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
-      "summary": "We’ve only just begun,” Benjamin Netanyahu wrote on X, after a demonstration organized by far-right activists turned violent in Tel Aviv on Saturday.",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
-      "image": "http://www.bing.com/th?id=ONUT.PVcRgd0g_9FLqONKfUJFEg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T12:00:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "e3e03187fe81",
-      "title": "NY Archbishop Ronald Hicks named cardinal by Pope Leo XIV",
-      "summary": "Pope Leo XIV on Sunday announced he will elevate fellow Illinois native and New York Archbishop Ronald Hicks to cardinal, boosting the influence of the archdiocese’s 2.5 million Catholics at the ...",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/13/us-news/ny-archbishop-ronald-hicks-named-cardinal-by-pope-leo-xiv/",
-      "image": "http://www.bing.com/th?id=ONUT.1ThxGDKeaGM69Zyz4dkZXQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T11:53:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "26559c9bec3e",
-      "title": "Michael Che Turns Netanyahu's Ouster Into A Brutal Punchline On 'Weekend Update'",
-      "summary": "“ Weekend Update ” host Michael Che reacted to Gadi Eisenkot replacing Benjamin Netanyahu as Israel’s prime minister on Thursday by teasing that he feels “bad” that the country’s longest-serving ...",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/weekend-update-michael-che-benjamin-netanyahu-ousted_n_6b1e9663e4b0ae36ddeb6c00",
-      "image": "http://www.bing.com/th?id=ONUT.0uxvZ_fsFg5ak2B40jDNQg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T06:46:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "f4b04127b78b",
-      "title": "Israelis hail miracle at Hostages Square rally after Eisenkot unseats Netanyahu",
-      "summary": "Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, to cry and to protest. Tens of thousands packed the site across the street from the Defense Ministry week after ...",
-      "source": "CNN on MSN",
-      "url": "https://www.msn.com/en-us/news/other/israelis-hail-miracle-at-hostages-square-rally-after-eisenkot-unseats-netanyahu/ar-AA2jqvNp",
-      "image": "http://www.bing.com/th?id=ONUT.B9sZWx5wJ98b08ku2-Exwg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T05:36:31.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "bd6a875cb73d",
-      "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York",
-      "summary": "Pope Leo has announced he will appoint cardinals for the first time since his election with the Archbishop of New York among the names chosen.",
-      "source": "CNN on MSN",
-      "url": "https://www.msn.com/en-us/news/other/pope-leo-names-his-first-batch-of-cardinals-including-archbishop-of-new-york/ar-AA2jsbSu",
-      "image": "http://www.bing.com/th?id=ORMS.70e76b59ea5630564b78ef994998081c&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T05:13:15.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "987c0b05bec6",
-      "title": "Pope Leo XIV announces his first new cardinals, adding 7 new ‘princes’ of the church",
-      "summary": "Pope Leo XIV has announced his first new cardinals. Leo made the announcement on Sunday that he was adding seven new “princes” of the church as part of the group that will eventually elect his ...",
-      "source": "Associated Press News",
-      "url": "https://apnews.com/article/vatican-pope-leo-xiv-new-cardinals-ec51a3d2f8da7bee630fb37b912b1a39",
-      "image": "http://www.bing.com/th?id=ONUT.nxY2_AG4YqnUdeWqXQGiFA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T03:25:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
       "id": "cd557bc1a8b9",
       "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
       "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
@@ -3370,45 +3683,6 @@
       "published": "2026-12-13T03:00:00.000Z",
       "topics": [
         "ufo"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "813c7f90fb90",
-      "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
-      "summary": "Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a ...",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/netanyahu-vows-to-fight-on-as-right-wing-protest-rocks-tel-aviv",
-      "image": "http://www.bing.com/th?id=ONUT.hjaSuc5P1xFvHwaUTCKwDw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T02:59:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
-      "id": "b09224de3dad",
-      "title": "Thousands Protest Israel’s New Government After Netanyahu’s Call",
-      "summary": "Demonstrators in Tel Aviv clashed with the authorities after former Prime Minister Benjamin Netanyahu of Israel urged supporters to oppose the government that ousted him.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/video/us/100000011342215/israel-protest-netanyahu.html",
-      "image": "http://www.bing.com/th?id=ONUT.bpB6Nhivx_Hudzkg8mh6xQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T02:00:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-16T04:52:53.534Z"
-    },
-    {
-      "id": "4901466502c4",
-      "title": "Gen. Jack Keane predicts new Israeli Prime Minister will 'hold Iran accountable'",
-      "summary": "Fox News senior strategic analyst retired Gen. Jack Keane weighs in on what Israel's new Prime Minister Gadi Eisenkot means for the fight against Iran on 'Sunday Morning Futures.'",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/video/6409657715112",
-      "image": "/th?id=ONUT.wehypywSnvJ2zoMAlzYo7A&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-13T01:56:00.000Z",
-      "topics": [
-        "iran-israel"
       ],
       "firstSeen": "2026-12-14T02:13:49.594Z"
     },
@@ -3426,19 +3700,6 @@
       "firstSeen": "2026-12-14T02:13:49.594Z"
     },
     {
-      "id": "f7caa4e6bd8a",
-      "title": "Netanyahu ally Ben-Gvir hit by police water cannon during Tel Aviv protest",
-      "summary": "Israeli police turn water cannon on Netanyahu ally Ben-Gvir during mass protest in Tel Aviv. (Credit: @itamarbengvir via X) ...",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/video/6409666229112",
-      "image": "http://www.bing.com/th?id=ONUT.P8_NLc8b-Y8DZ9pOMQJSPQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-12T21:00:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-14T02:13:49.594Z"
-    },
-    {
       "id": "a7c5b2ac1aaf",
       "title": "Royal Court chief highlights Jordan’s diplomatic, humanitarian efforts in support of Palestinians",
       "summary": "AMMAN — Jordan, under the leadership of His Majesty King Abdullah, has established itself as a key partner in international dialogue on peace and in defending just causes and human dignity, Royal ...",
@@ -3448,19 +3709,6 @@
       "published": "2026-12-12T16:04:26.000Z",
       "topics": [
         "jordan"
-      ],
-      "firstSeen": "2026-12-13T02:26:20.084Z"
-    },
-    {
-      "id": "e36b9f60f4af",
-      "title": "Dozens arrested in Israel as Netanyahu backers set fire to highways after his ouster: 'We will paralyze the country'",
-      "summary": "Clashes erupted in Israel Saturday night after thousands of right-wing protesters answered a call from ousted Prime Minister Benjamin Netanyahu – who vowed to “set the streets on fire.” Among the demonstrators who faced off against police was Netanyahu’s ex-National Security Minister Itamar Ben-Gvir,",
-      "source": "New York Post on MSN",
-      "url": "https://www.msn.com/en-us/news/other/dozens-arrested-in-israel-as-netanyahu-backers-set-fire-to-highways-after-his-ouster-we-will-paralyze-the-country/ar-AA2jqZXY?ocid=BingNewsVerp",
-      "image": "/th?id=ONUT.ITFi6JdIe2mGN_kLYsaojQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-12T15:39:34.000Z",
-      "topics": [
-        "netanyahu"
       ],
       "firstSeen": "2026-12-13T02:26:20.084Z"
     },
@@ -3582,19 +3830,6 @@
       "firstSeen": "2026-12-13T02:26:20.084Z"
     },
     {
-      "id": "31d8305760e0",
-      "title": "'I'm Not Going Anywhere': Netanyahu's Message To Iran After Losing Israel PM Post",
-      "summary": "Benjamin Netanyahu tells Iranians he is not going anywhere and vows to continue his fight against Tehran's ruling regime, a day after Gadi Eisenkot takes over as Israel's prime minister ...",
-      "source": "Outlook India",
-      "url": "https://www.outlookindia.com/international/netanyahu-message-iran-gadi-eisenkot-israel-pm",
-      "image": "http://www.bing.com/th?id=ONUT.9FX_ni-qVB2hD7swy1UfyA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T14:01:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
-    },
-    {
       "id": "3c314df05cc3",
       "title": "Pentagon releases ninth batch of declassified UFO files",
       "summary": "The collection is housed on WAR.GOV/UFO, where previous releases have also been posted.",
@@ -3606,32 +3841,6 @@
         "ufo"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
-    },
-    {
-      "id": "f484c9ce7b2d",
-      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-      "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "source": "CNBC on MSN",
-      "url": "https://www.msn.com/en-us/money/markets/oil-prices-slide-as-political-shifts-in-the-us-and-israel-raise-hopes-of-iran-war-de-escalation/ar-AA2jjVjD",
-      "image": "http://www.bing.com/th?id=ORMS.633d0ea98a0a7c20e757e9c77fe96e62&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T11:58:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-20T15:53:31.125Z"
-    },
-    {
-      "id": "6ee33df7f290",
-      "title": "New Israeli PM Reportedly Unconvinced That Iran Needs to Be Struck Imminently After Meeting Netanyahu",
-      "summary": "Israeli Prime Minister Gadi Eisenkot is unconvinced that a strike against Iran is needed imminently after meeting with Benjamin Netanyahu for a handover of the government, according to a new report.",
-      "source": "International Business Times",
-      "url": "https://www.ibtimes.com/eisenkot-rejects-immediate-strike-iran-3810804",
-      "image": "http://www.bing.com/th?id=ONUT.qjyiHoVokKmPZossgeLHNg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T11:13:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
     },
     {
       "id": "a9deacebba62",
@@ -3686,19 +3895,6 @@
       "firstSeen": "2026-12-12T03:49:07.997Z"
     },
     {
-      "id": "79930415b140",
-      "title": "Eisenkot’s election could shift US-Israel alliance, Iran war",
-      "summary": "Eisenkot’s leadership could offer a potential opening to reset and rebuild the US-Israeli alliance, according to reports.",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/us/articles/eisenkot-election-could-shift-us-165047805.html",
-      "image": null,
-      "published": "2026-12-11T08:50:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
-    },
-    {
       "id": "6e86f25ef573",
       "title": "New UFO files include report on mysterious \"smoke-like object\"",
       "summary": "A pair of witnesses \"immediately acknowledged the event aloud to one another, asking 'Did you see that?' and 'What was that?'\" a Pentagon report said.",
@@ -3725,45 +3921,6 @@
       "firstSeen": "2026-12-14T02:13:49.594Z"
     },
     {
-      "id": "42fab9b6a68c",
-      "title": "Iran Says Ships Calling at Israeli Ports Face 24-Month Hormuz Ban",
-      "summary": "Iran's Persian Gulf Strait Authority says vessels calling at Israeli ports from January 2027 will be barred from the Strait of Hormuz for 24 months.",
-      "source": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
-      "image": "http://www.bing.com/th?id=ONUT.EZmypvrn1ZX2Pmwsll4cEg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T06:14:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
-    },
-    {
-      "id": "ae1a8a19da4b",
-      "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
-      "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
-      "source": "MarketWatch on MSN",
-      "url": "https://www.msn.com/en-us/news/other/gadi-eisenkot-s-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-bet-on-end-to-iran-war/ar-AA2jmlPP",
-      "image": "http://www.bing.com/th?id=ONUT.1GiSNAzF-7MK-oEKB_6Tcg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T06:11:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-13T02:26:20.084Z"
-    },
-    {
-      "id": "fada397bf2d5",
-      "title": "Iran Escalates Hormuz Threat to Include Ships Calling at Israeli Ports",
-      "summary": "Iran continues to escalate its threat to shipping through the Strait of Hormuz, announcing it will prohibit ships that call at Israeli ports. It ...",
-      "source": "The Maritime Executive",
-      "url": "https://maritime-executive.com/article/iran-escalates-hormuz-threat-to-include-ships-calling-at-israeli-ports",
-      "image": "http://www.bing.com/th?id=ONUT.DXc8hqR-0HVto-ZYsIFcOA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-11T06:00:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
-    },
-    {
       "id": "0435c8069200",
       "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To Mysterious 1952 Washington, D.C., Sightings",
       "summary": "Unidentified Flying Object UFO The Pentagon released its ninth batch of declassified UFO files on Friday, including dozens of documents detailing the ...",
@@ -3773,19 +3930,6 @@
       "published": "2026-12-11T03:28:00.000Z",
       "topics": [
         "ufo"
-      ],
-      "firstSeen": "2026-12-12T03:49:07.997Z"
-    },
-    {
-      "id": "4f194c8f5d84",
-      "title": "Oil falls 6% as political shifts in the US and Israel raise hopes of Iran war de-escalation",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "source": "CNBC on MSN",
-      "url": "https://www.msn.com/en-us/news/other/oil-prices-fall-4-as-political-shifts-in-the-us-and-israel-raise-hopes-of-iran-war-de-escalation/ar-AA2jjVjD",
-      "image": "http://www.bing.com/th?id=ONUT.wu21fZEco0wNMOODLYXurw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-10T20:22:49.000Z",
-      "topics": [
-        "iran-israel"
       ],
       "firstSeen": "2026-12-12T03:49:07.997Z"
     },
@@ -4129,19 +4273,6 @@
       "firstSeen": "2026-12-10T01:10:16.175Z"
     },
     {
-      "id": "257ce63fe68c",
-      "title": "U.S. Department of War Awards $4.9 Million Contract to Support AARO’s UAP Records Review and Declassification",
-      "summary": "A new multi-million-dollar contract equips the Pentagon’s UAP office with AI-powered tools to accelerate declassification efforts as public pressure mounts for transparency regarding unidentified ...",
-      "source": "The Debrief",
-      "url": "https://thedebrief.org/uap/u-s-department-of-war-awards-4-9-million-contract-to-support-aaro-s-uap-records-review-and-declassification",
-      "image": "http://www.bing.com/th?id=ONUT.a7JOvOrb2maMIXL0GzSOeA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-08T12:28:00.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
-    },
-    {
       "id": "36fa3c328cea",
       "title": "Indian embassy hails Jordan for hosting humanity in war conference",
       "summary": "Amman, Dec. 8 (Petra) - The Embassy of India in Amman on Tuesday praised Jordan for hosting the High-Level Conference on Humanity in War.India's participation, led by Minister of Parliamentary Affairs ...",
@@ -4335,19 +4466,6 @@
         "pope-francis"
       ],
       "firstSeen": "2026-12-08T22:07:43.042Z"
-    },
-    {
-      "id": "8c661aa75e99",
-      "title": "From spending to strength: How EU defence-industrial policy can be more effective",
-      "summary": "How can the next EU budget best support Europe's defence build-up? EU funding should focus on areas where it can add most value: accelerating defence innovation, fostering effective armaments ...",
-      "source": "iss.europa.eu",
-      "url": "https://www.iss.europa.eu/publications/briefs/spending-strength-how-eu-defence-industrial-policy-can-be-more-effective",
-      "image": "http://www.bing.com/th?id=ONUT.notjuKyLy82OUVtCNam-GA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-07T02:04:00.000Z",
-      "topics": [
-        "european-union"
-      ],
-      "firstSeen": "2026-12-08T00:06:16.482Z"
     },
     {
       "id": "d333486a2468",
@@ -4582,58 +4700,6 @@
         "russia-iran"
       ],
       "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
-      "id": "4549924f1eb7",
-      "title": "Russia's missile experts assisting Iran with technology for long-range ICBMs, report claims",
-      "summary": "Russia is reportedly providing technical assistance to Iran to develop components for advanced intercontinental ballistic missiles (ICBMs), raising concerns about the growing military cooperation betw ...",
-      "source": "Firstpost",
-      "url": "https://www.firstpost.com/world/russias-missile-experts-assisting-iran-with-technology-for-long-range-icbms-report-claims-14064167.html",
-      "image": "http://www.bing.com/th?id=ONUT.7u0UoXZpss35fYbpBQbhHg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-02T05:26:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "2a181749fb04",
-      "title": "Russia Has Been Aiding Iran During the U.S. War. It is Now Reportedly Helping it With Long-Range Missiles.",
-      "summary": "Russian experts are working with Iranian counterparts in technology behind an engine powering some intercontinental ballistic missiles.",
-      "source": "International Business Times on MSN",
-      "url": "https://www.msn.com/en-us/news/other/russia-has-been-aiding-iran-during-the-us-war-it-is-now-reportedly-helping-it-with-long-range-missiles/ar-AA2iHKbQ",
-      "image": "http://www.bing.com/th?id=ONUT.84TQyE0LSQVXkdCm6mktuQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-02T04:36:05.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "d37a6399e642",
-      "title": "Russian-style drone killed six US soldiers in early Iran war strike",
-      "summary": "A drone that killed six US soldiers in March was similar to Russian weapons, a report has found, raising questions about Kremlin involvement in the Iran war.",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/us/articles/russian-style-drone-killed-six-100808950.html",
-      "image": null,
-      "published": "2026-12-02T02:08:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-19T15:38:06.111Z"
-    },
-    {
-      "id": "ea128dd22efb",
-      "title": "Russian experts are helping Iran with ICBM technologies",
-      "summary": "Moscow’s assistance could eventually put the U.S. and all of Europe within range of Tehran’s arsenal.",
-      "source": "The Wall Street Journal on MSN",
-      "url": "https://www.msn.com/en-us/news/other/russian-experts-are-helping-iran-with-icbm-technologies/ar-AA2iFH26",
-      "image": "http://www.bing.com/th?id=ONUT.bKlvgIXFnYOl2JI9mBbjXg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-01T21:00:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
     },
     {
       "id": "0357dba61106",
@@ -5116,71 +5182,6 @@
         "pope-francis"
       ],
       "firstSeen": "2026-12-10T01:10:16.175Z"
-    },
-    {
-      "id": "b7c8f87a4b95",
-      "title": "Pope Francis Had Visions of the Devil and Hell, Diaries Reveal",
-      "summary": "Pope Francis Had Visions of the Devil and Hell, Diaries Reveal By Joshua McElwee VATICAN CITY, Nov 24 (Reuters) - The late Pope Francis suffered a two-year spiritual crisis starting in 2021 when ⁠he ...",
-      "source": "U.S. News & World Report",
-      "url": "https://www.usnews.com/news/world/articles/2026-11-24/pope-francis-had-visions-of-the-devil-and-hell-diaries-reveal",
-      "image": null,
-      "published": "2026-11-23T17:03:00.000Z",
-      "topics": [
-        "pope-francis"
-      ],
-      "firstSeen": "2026-12-20T15:53:31.125Z"
-    },
-    {
-      "id": "f1442eb15c46",
-      "title": "Mirziyoyev arrives in Amman for state visit to Jordan",
-      "summary": "Uzbek President Shavkat Mirziyoyev and his wife arrived in Amman for a state visit, where they were welcomed by King Abdullah II and Queen Rania.",
-      "source": "UzDaily.uz",
-      "url": "https://www.uzdaily.uz/en/mirziyoyev-arrives-in-amman-for-state-visit-to-jordan/",
-      "image": "http://www.bing.com/th?id=ONUT.gnVzPENvhz5h8oPnMysbmA&pid=News&w=640&h=360&c=14",
-      "published": "2026-11-23T13:17:00.000Z",
-      "topics": [
-        "jordan"
-      ],
-      "firstSeen": "2026-12-06T21:16:45.184Z"
-    },
-    {
-      "id": "128e27538ac8",
-      "title": "Jerusalem pharmacy student indicted over alleged Temple Mount suicide attack plot",
-      "summary": "Prosecutors have asked the court to keep the student, 22-year-old Abdullah Jamjum, in custody until the conclusion of proceedings against him.",
-      "source": "The Jerusalem Post on MSN",
-      "url": "https://www.msn.com/en-my/news/other/jerusalem-pharmacy-student-indicted-over-alleged-temple-mount-suicide-attack-plot/ar-AA2i2Fhs",
-      "image": null,
-      "published": "2026-11-23T06:35:18.000Z",
-      "topics": [
-        "third-temple"
-      ],
-      "firstSeen": "2026-12-08T22:07:43.042Z"
-    },
-    {
-      "id": "83d124d0aec8",
-      "title": "Arab student indicted over Temple Mount suicide bombing plot",
-      "summary": "Israeli prosecutors indicted a 22-year-old Arab pharmacy student from northeastern Jerusalem on Monday for allegedly planning a suicide bombing to kill Jews visiting the Temple Mo ...",
-      "source": "Jewish News Syndicate",
-      "url": "https://www.jns.org/news/israel-news/arab-student-indicted-over-temple-mount-suicide-bombing-plot-tied-to-two-other-accused-terrorists",
-      "image": null,
-      "published": "2026-11-23T05:04:00.000Z",
-      "topics": [
-        "third-temple"
-      ],
-      "firstSeen": "2026-12-18T16:31:29.832Z"
-    },
-    {
-      "id": "c4ebb6b34d6c",
-      "title": "European firms warn EU leaders against budget cuts on competitiveness",
-      "summary": "BRUSSELS, Nov 23 (Reuters) - European green energy and cleantech firms and industry groups warned EU leaders on Monday against proposed cuts to the European Competitiveness Fund, saying the fund is ...",
-      "source": "Reuters on MSN",
-      "url": "https://www.msn.com/en-gb/news/other/european-firms-warn-eu-leaders-against-budget-cuts-on-competitiveness/ar-AA2i0YmQ",
-      "image": null,
-      "published": "2026-11-22T20:56:06.000Z",
-      "topics": [
-        "ten-kings"
-      ],
-      "firstSeen": "2026-12-06T21:17:19.053Z"
     },
     {
       "id": "5886fb24888f",
