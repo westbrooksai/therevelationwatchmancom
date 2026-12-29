@@ -6,6 +6,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
+- Tracker: owner's seven hills of Rome map artwork on Revelation 17:9, tagged Illustration.
 - Tracker: owner's inquisition trial artwork on Revelation 17:6 (blood of the saints), tagged Illustration.
 - Tracker: owner's golden chalice artwork on Revelation 17:4–5 (the golden cup), tagged Illustration.
 - Tracker: replaced the purple and scarlet Harlot artwork with the owner's new version (jeweled tiara, pearls, golden cup).
