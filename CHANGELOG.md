@@ -7,7 +7,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
-- Tracker: entries can show several Scripture passages (`quotes`, each with its own translation and highlighted phrases) and several images side by side (`figures`). The resurrection entry now quotes Revelation 17:8, 17:11 and Daniel 8:23 in the NKJV, highlighting "will ascend out of the bottomless pit" and "a king shall arise", with the owner's funeral image and resurrection illustration.
+- Tracker: entries can show several Scripture passages (`quotes`, each with its own translation and highlighted phrases) and several images side by side (`figures`). The resurrection entry now quotes Revelation 17:8, 17:11 and Daniel 8:23 in the NKJV, highlighting "will ascend out of the bottomless pit", "the eighth" and "a king shall arise", with the owner's funeral image and resurrection illustration.
 - Tracker: Revelation 17:11 "the eighth" entry retitled, quoted and summarised in the NKJV; added the owner's Pope Francis 2013 balcony image (bottom strip with the watermark trimmed), tagged Illustration.
 - Tracker: Revelation 17:10 "short space" entry retitled and quoted in the NKJV ("The other has not yet come. And when he comes, he must continue a short time."); new `scriptureVersion` field labels the translation. Added the owner's Benedict XVI 2013 departure image (watermark removed), tagged Illustration.
 - Tracker: John Paul II portrait on Revelation 17:10 (the sixth king), tagged Illustration.
