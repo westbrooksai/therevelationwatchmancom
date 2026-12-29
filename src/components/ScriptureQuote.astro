@@ -1,10 +1,10 @@
 ---
-interface Props { text: string; reference: string }
-const { text, reference } = Astro.props;
+interface Props { text: string; reference: string; version?: string }
+const { text, reference, version = 'KJV' } = Astro.props;
 ---
 <figure class="scripture">
   <blockquote><p>“{text}”</p></blockquote>
-  <figcaption>— {reference} <span class="tr">KJV</span></figcaption>
+  <figcaption>— {reference} <span class="tr">{version}</span></figcaption>
 </figure>
 
 <style>

@@ -33,6 +33,7 @@ const prophecies = defineCollection({
     short: z.string(),               // timeline label
     scripture: z.string(),
     scriptureText: z.string().optional(),
+    scriptureVersion: z.string().default('KJV'), // translation of scriptureText, e.g. NKJV
     topic: reference('topics'),
     status: z.enum(STATUS),
     date: z.string().optional(),     // display date, e.g. "1948"

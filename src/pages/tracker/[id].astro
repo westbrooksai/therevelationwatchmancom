@@ -61,7 +61,7 @@ const prev = all[idx - 1], next = all[idx + 1];
       <div><dt>Last updated</dt><dd>{displayDate(d.updated, d.sample)}</dd></div>
     </dl>
 
-    {d.scriptureText && <div class="q" data-reveal><ScriptureQuote text={d.scriptureText} reference={d.scripture} /></div>}
+    {d.scriptureText && <div class="q" data-reveal><ScriptureQuote text={d.scriptureText} reference={d.scripture} version={d.scriptureVersion ?? 'KJV'} /></div>}
 
     <section class="block" aria-labelledby="sum-title">
       <h2 id="sum-title" class="h">{d.status === 'pending' ? 'What to watch for' : 'How it is unfolding'}</h2>
