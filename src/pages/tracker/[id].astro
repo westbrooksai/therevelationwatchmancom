@@ -21,11 +21,18 @@ const all = (await getProphecies()).sort((a, b) => (a.data.timeline ?? 50) - (b.
 const idx = all.findIndex((x) => x.id === p.id);
 const prev = all[idx - 1], next = all[idx + 1];
 ---
-<Base title={`${d.title} (${d.scripture})`} description={`${d.scripture}: ${d.title}. Status: ${m.label}. The Scripture, the evidence and related teaching in the Bible Prophecy Tracker.`} image={topic.data.image} noindex={d.sample}>
+<Base title={`${d.title} (${d.scripture})`} description={`${d.scripture}: ${d.title}. Status: ${m.label}. The Scripture, the evidence and related teaching in the Bible Prophecy Tracker.`} image={d.image ?? topic.data.image} noindex={d.sample}>
   <article class="container-read entry" style={`--c:${m.token}`}>
     <nav aria-label="Breadcrumb" class="crumbs">
       <ol role="list"><li><a href="/">Home</a></li><li><a href="/tracker">Prophecy Tracker</a></li><li><span aria-current="page">{d.scripture}</span></li></ol>
     </nav>
+
+    {d.image && (
+      <figure class="hero-img" data-reveal>
+        <img src={d.image} alt={d.imageAlt ?? ''} width="1376" height="537" decoding="async" fetchpriority="high" />
+        {d.imageNote && <figcaption class="img-note">{d.imageNote}</figcaption>}
+      </figure>
+    )}
 
     <p class="top"><StatusBadge status={d.status} />{topic.data.inNav
       ? <a class="tag-chip" href={topicUrl(topic.id)}>{topic.data.name}</a>
@@ -80,6 +87,9 @@ const prev = all[idx - 1], next = all[idx + 1];
   .crumbs [aria-current] { color: var(--text); }
   .top { display: flex; gap: 0.6rem; align-items: center; margin-top: 1.5rem; }
   .tag-chip { padding: 0.15rem 0.55rem; border: 1px solid var(--border-strong); border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+  .hero-img { position: relative; margin: 1.5rem 0 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+  .hero-img img { display: block; width: 100%; height: auto; aspect-ratio: 1376 / 537; object-fit: cover; }
+  .img-note { position: absolute; left: 0.75rem; bottom: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 4px; background: rgb(0 0 0 / 0.7); font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); }
   .title { margin-top: 1rem; font-size: clamp(2rem, 1.3rem + 3vw, 3.25rem); }
   .facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 0.75rem 2.5rem; margin-top: 1.5rem; padding-block: 1rem; border-block: 1px solid var(--border); }
   dt { font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); }

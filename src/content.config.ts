@@ -38,6 +38,9 @@ const prophecies = defineCollection({
     date: z.string().optional(),     // display date, e.g. "1948"
     timeline: z.number().optional(), // position on the visual timeline; omit to leave off
     era: z.string().optional(),      // timeline divider shown before this stop, e.g. "Revelation 17 prophecy initiated"
+    image: z.string().optional(),     // header image above the title, e.g. /media/tracker/israel-1948.webp
+    imageAlt: z.string().optional(),
+    imageNote: z.string().optional(), // e.g. "Illustration" for artwork that is not a real photo
     details: z.array(z.string()).default([]), // short list shown on the Tracker, e.g. the five fallen kings
     summary: z.string(),
     evidence: z.array(z.object({ label: z.string(), url: z.string().url().optional() })).default([]),
