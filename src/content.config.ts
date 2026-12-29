@@ -41,6 +41,7 @@ const prophecies = defineCollection({
     image: z.string().optional(),     // header image above the title, e.g. /media/tracker/israel-1948.webp
     imageAlt: z.string().optional(),
     imageSize: z.tuple([z.number(), z.number()]).optional(), // [width, height] of the image file; defaults to 1376x537
+    gallery: z.array(z.object({ src: z.string(), alt: z.string(), label: z.string(), sub: z.string().optional() })).default([]), // numbered portrait row above the title (e.g. the five fallen kings)
     imageNote: z.string().optional(), // e.g. "Illustration" for artwork that is not a real photo
     details: z.array(z.string()).default([]), // short list shown on the Tracker, e.g. the five fallen kings
     summary: z.string(),
