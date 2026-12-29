@@ -6,6 +6,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
+- Tracker: replaced the purple and scarlet Harlot artwork with the owner's new version (jeweled tiara, pearls, golden cup).
 - Tracker: owner's jeweled-tiara artwork on Revelation 17:4–5 (gold, precious stones and pearls), tagged Illustration.
 - Tracker: owner's Harlot artwork on Revelation 17:4–5 (purple and scarlet), tagged Illustration.
 - Tracker: 1967 Jerusalem photo on Luke 21:24. Header images now keep their own shape (`imageSize`) instead of being cropped to a wide strip.
