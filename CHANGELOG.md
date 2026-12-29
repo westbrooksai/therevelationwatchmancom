@@ -6,6 +6,7 @@
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added
+- Tracker: 1967 Jerusalem photo on Luke 21:24. Header images now keep their own shape (`imageSize`) instead of being cropped to a wide strip.
 - Tracker entries can carry a header image (`image`, `imageAlt`, `imageNote`) shown above the title and used as the share image. First one: the owner's 1948 "Israel Becomes a Nation" newspaper artwork on Isaiah 66:8, tagged Illustration.
 - Header: News is now a dropdown (Latest News, NewsWatch) so visitors can go straight to NewsWatch; the mobile menu lists both. Dropdown script now handles any number of menus.
 - Social channels replace on-site comments (owner decision): new SocialLinks icons (YouTube, Facebook, Instagram, TikTok, X) in the footer, the home signup section and a Community page of follow cards. Every post ends with "Join the discussion": video posts link straight to that video's YouTube comments. X shows once its profile URL is set. Removed the unconnected Comments component; privacy, terms and README updated.
