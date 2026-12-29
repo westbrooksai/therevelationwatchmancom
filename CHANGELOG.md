@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Fixed
+- NewsWatch: Bing sometimes returns host-relative image paths (/th?id=…), which broke those story images; the fetcher now makes them absolute, and the 6 affected stories were repaired.
 - Content stuck invisible (Latest Updates feed, Tracker timeline stops, Go Deeper panels, topic hub sections): a stale dev-server dependency cache stopped the motion libraries loading, and because the scroll-reveal code shared that script, nothing faded in. Motion now loads separately; if it fails, reveals still run and the timeline shows fully lit.
 
 ### Added

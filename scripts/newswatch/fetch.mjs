@@ -62,7 +62,8 @@ async function searchOne(q) {
       summary: tag(it, 'description'),
       source: tag(it, 'News:Source') || (link ? new URL(link).hostname.replace(/^www\./, '') : ''),
       url: link,
-      image: img ? `${img}&w=640&h=360&c=14` : null,
+      // Bing sometimes returns a host-relative image path (/th?id=...); make it absolute.
+      image: img ? `${img.startsWith('/') ? 'https://www.bing.com' + img : img}&w=640&h=360&c=14` : null,
       published: new Date(tag(it, 'pubDate') || Date.now()).toISOString(),
     };
   }).filter((a) => a.title && a.url && /^https?:/.test(a.url));
