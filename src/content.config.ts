@@ -34,6 +34,7 @@ const prophecies = defineCollection({
     scripture: z.string(),
     scriptureText: z.string().optional(),
     scriptureVersion: z.string().default('KJV'), // translation of scriptureText, e.g. NKJV
+    quotes: z.array(z.object({ ref: z.string(), text: z.string(), version: z.string().default('KJV'), highlight: z.array(z.string()).default([]) })).default([]), // several passages, each with phrases to highlight; replaces scriptureText when set
     topic: reference('topics'),
     status: z.enum(STATUS),
     date: z.string().optional(),     // display date, e.g. "1948"
@@ -44,6 +45,7 @@ const prophecies = defineCollection({
     imageSize: z.tuple([z.number(), z.number()]).optional(), // [width, height] of the image file; defaults to 1376x537
     gallery: z.array(z.object({ src: z.string(), alt: z.string(), label: z.string(), sub: z.string().optional() })).default([]), // numbered portrait row above the title (e.g. the five fallen kings)
     imageNote: z.string().optional(), // e.g. "Illustration" for artwork that is not a real photo
+    figures: z.array(z.object({ src: z.string(), alt: z.string(), size: z.tuple([z.number(), z.number()]), caption: z.string().optional(), note: z.string().optional() })).default([]), // two or more images side by side above the title
     details: z.array(z.string()).default([]), // short list shown on the Tracker, e.g. the five fallen kings
     summary: z.string(),
     evidence: z.array(z.object({ label: z.string(), url: z.string().url().optional() })).default([]),

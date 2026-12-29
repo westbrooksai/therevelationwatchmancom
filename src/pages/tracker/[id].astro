@@ -21,7 +21,7 @@ const all = (await getProphecies()).sort((a, b) => (a.data.timeline ?? 50) - (b.
 const idx = all.findIndex((x) => x.id === p.id);
 const prev = all[idx - 1], next = all[idx + 1];
 ---
-<Base title={`${d.title} (${d.scripture})`} description={`${d.scripture}: ${d.title}. Status: ${m.label}. The Scripture, the evidence and related teaching in the Bible Prophecy Tracker.`} image={d.image ?? d.gallery?.[0]?.src ?? topic.data.image} noindex={d.sample}>
+<Base title={`${d.title} (${d.scripture})`} description={`${d.scripture}: ${d.title}. Status: ${m.label}. The Scripture, the evidence and related teaching in the Bible Prophecy Tracker.`} image={d.image ?? d.figures?.[0]?.src ?? d.gallery?.[0]?.src ?? topic.data.image} noindex={d.sample}>
   <article class="container-read entry" style={`--c:${m.token}`}>
     <nav aria-label="Breadcrumb" class="crumbs">
       <ol role="list"><li><a href="/">Home</a></li><li><a href="/tracker">Prophecy Tracker</a></li><li><span aria-current="page">{d.scripture}</span></li></ol>
@@ -32,6 +32,20 @@ const prev = all[idx - 1], next = all[idx + 1];
         <img src={d.image} alt={d.imageAlt ?? ''} width={(d.imageSize ?? [1376, 537])[0]} height={(d.imageSize ?? [1376, 537])[1]} decoding="async" fetchpriority="high" />
         {d.imageNote && <figcaption class="img-note">{d.imageNote}</figcaption>}
       </figure>
+    )}
+
+    {(d.figures ?? []).length > 0 && (
+      <div class="figs" data-reveal>
+        {d.figures.map((f, i) => (
+          <figure class="fig">
+            <span class="fig-media">
+              <img src={f.src} alt={f.alt} width={f.size[0]} height={f.size[1]} decoding="async" loading={i === 0 ? 'eager' : 'lazy'} />
+              {f.note && <span class="img-note">{f.note}</span>}
+            </span>
+            {f.caption && <figcaption class="fig-cap">{f.caption}</figcaption>}
+          </figure>
+        ))}
+      </div>
     )}
 
     {(d.gallery ?? []).length > 0 && (
@@ -61,7 +75,9 @@ const prev = all[idx - 1], next = all[idx + 1];
       <div><dt>Last updated</dt><dd>{displayDate(d.updated, d.sample)}</dd></div>
     </dl>
 
-    {d.scriptureText && <div class="q" data-reveal><ScriptureQuote text={d.scriptureText} reference={d.scripture} version={d.scriptureVersion ?? 'KJV'} /></div>}
+    {(d.quotes ?? []).length > 0
+      ? <div class="q quotes" data-reveal>{d.quotes.map((q) => <ScriptureQuote text={q.text} reference={q.ref} version={q.version} highlight={q.highlight} />)}</div>
+      : d.scriptureText && <div class="q" data-reveal><ScriptureQuote text={d.scriptureText} reference={d.scripture} version={d.scriptureVersion ?? 'KJV'} /></div>}
 
     <section class="block" aria-labelledby="sum-title">
       <h2 id="sum-title" class="h">{d.status === 'pending' ? 'What to watch for' : 'How it is unfolding'}</h2>
@@ -106,6 +122,12 @@ const prev = all[idx - 1], next = all[idx + 1];
   .hero-img { position: relative; margin: 1.5rem 0 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
   .hero-img img { display: block; width: 100%; height: auto; }
   .img-note { position: absolute; left: 0.75rem; bottom: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 4px; background: rgb(0 0 0 / 0.7); font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); }
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0.9rem; margin-top: 1.5rem; align-items: start; }
+  .fig { margin: 0; }
+  .fig-media { position: relative; display: block; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
+  .fig-media img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .fig-cap { margin-top: 0.5rem; font-size: 0.8125rem; color: var(--text-2); }
+  .quotes { display: grid; gap: 1rem; }
   .gallery { margin: 1.5rem 0 0; }
   .g-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.75rem; }
   .g-item { display: grid; gap: 0.2rem; }
