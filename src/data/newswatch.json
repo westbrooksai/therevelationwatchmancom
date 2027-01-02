@@ -1,7 +1,372 @@
 {
-  "updated": "2027-01-01T18:36:16.176Z",
+  "updated": "2027-01-02T17:10:52.497Z",
   "source": "Bing News RSS (keyword search)",
   "items": [
+    {
+      "id": "f91b025055fa",
+      "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+      "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/israel-braces-for-prolonged-iran-war-but-rules-out-regime-change-as-military-objective/ar-AA2kMhvB",
+      "image": "http://www.bing.com/th?id=ONUT.ue18Hr-bAg0yYZ3eU2jKVw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T09:01:14.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "f2417702a791",
+      "title": "Senate president condemns Iranian aggression against Jordan",
+      "summary": "AMMAN, Jan. 2 (Petra) ― Senate President Faisal Fayez condemned the Iranian aggression targeting Jordan's security, sovereignty and territorial integrity, describing it as a violation of international ...",
+      "source": "Jordan News Agency (Petra) on MSN",
+      "url": "https://www.msn.com/en-ae/news/other/senate-president-condemns-iranian-aggression-against-jordan/ar-AA2kOr4N",
+      "image": "http://www.bing.com/th?id=ONUT.Q_cNMX3p0qn8IJhWjVy4_Q&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T08:05:48.000Z",
+      "topics": [
+        "jordan"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "9e9bb0548e3e",
+      "title": "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+      "summary": "Americans held by Cuba at Combinado del Este prison face terrorism charges without lawyers as Havana ignores repeated U.S. requests for consular access.",
+      "source": "Fox News on MSN",
+      "url": "https://www.msn.com/en-us/news/other/missing-in-cuba-isolated-in-russia-trapped-in-iran-the-americans-still-held-in-hostile-prisons/ar-AA2kOLdz",
+      "image": "http://www.bing.com/th?id=ONUT.zCu4LqUbe4qjpDn3uytEuw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T08:00:18.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "e706253eb790",
+      "title": "Netanyahu claims Iran was developing chemical weapons, urges government to topple regime",
+      "summary": "In his first remarks since Operation True Alliance began, Netanyahu says the joint US-Israeli attack was months in the making, pledges full backing for Eisenkot’s government and insists Israel must pu ...",
+      "source": "ynetnews",
+      "url": "https://www.ynetnews.com/article/ryosqclf7e",
+      "image": "http://www.bing.com/th?id=ONUT.6plrzn1wBDc0DLE2YgRIhw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:48:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "f11a729fb4e9",
+      "title": "Netanyahu: 'Israel must complete the operation to bring down the Iranian regime'",
+      "summary": "Opposition Chairman Benjamin Netanyahu said that 'Israel must complete the operation to bring down the Iranian regime.' He added: 'Israel is at a fateful moment. As we pledged, we are giving full ...",
+      "source": "ynetnews",
+      "url": "https://www.ynetnews.com/article/9oy437y38",
+      "image": "http://www.bing.com/th?id=ONUT.L9vos35zuID1D7rxxzEyug&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:40:00.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "4f8510598fdb",
+      "title": "Factbox - Which key Iranian figures have been killed in 10 months of US-Israeli strikes?",
+      "summary": "By Jana Choukeir Jan 2 (Reuters) - US-Israeli strikes on Iran since February 28, 2026, have killed a host of senior officials and generals in the Islamic Republic. Below are some of the most prominent ...",
+      "source": "Reuters on MSN",
+      "url": "https://www.msn.com/en-us/news/other/factbox-which-key-iranian-figures-have-been-killed-in-10-months-of-us-israeli-strikes/ar-AA2kO9ol",
+      "image": "http://www.bing.com/th?id=ONUT.Jo-eWba0ijBip6QVVuvrBw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:36:58.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "c58f96f47c49",
+      "title": "Pope Leo XIV appeals for release of kidnapped Christians in Mozambique after 34 Christians beheaded",
+      "summary": "\"It was with deep sorrow that I learned of the recent attacks against Christian communities in northern Mozambique,\" the pope said at the end of his Angelus address on New Year's Day.",
+      "source": "America Magazine",
+      "url": "https://www.americamagazine.org/vatican-dispatch/2027/01/02/pope-leo-mozambique-christians-beheaded/",
+      "image": "http://www.bing.com/th?id=ONUT.PUMU-DWhdxGFrdNdZjTgHg&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:25:00.000Z",
+      "topics": [
+        "vatican"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "44a473dbc3ee",
+      "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "summary": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "image": "http://www.bing.com/th?id=ONUT.mhLuisLZ8QCkg3WBQeIdow&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:25:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "72b6762949b7",
+      "title": "What we know about new US-Israeli strikes on Iran and Tehran’s retaliation",
+      "summary": "US and Israel reignited their war with Iran late on Friday, launching a new wave of strikes against multiple locations, with Iran immediately retaliating with widespread attacks against Israel and US ...",
+      "source": "CNN on MSN",
+      "url": "https://www.msn.com/en-us/news/other/what-we-know-about-new-us-israeli-strikes-on-iran-and-tehran-s-retaliation/ar-AA2kNXyC",
+      "image": "http://www.bing.com/th?id=ONUT.80yzNtpm-abaoJ1VxHpw3g&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T07:05:53.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "9e4f1dd6ff64",
+      "title": "Israel's Eisenkot emerges from Netanyahu's shadow on Iran",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot has, with the United States, reignited war with Iran, challenging Benjamin Netanyahu's legacy.",
+      "source": "USA TODAY",
+      "url": "https://www.usatoday.com/story/news/world/2027/01/02/israel-eisenkot-netanyahu-iran-war/93453098007/",
+      "image": "http://www.bing.com/th?id=ONUT.8dGmAu4vwJ_RaKczIyAORQ&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T06:49:00.000Z",
+      "topics": [
+        "iran-israel",
+        "netanyahu"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "cc75198d0d06",
+      "title": "China, Moscow and Europeans urge diplomacy amid Iran escalation",
+      "summary": "China, Russia and the European Union swiftly demanded a return to diplomacy on Saturday, hours after a massive wave of US and Israeli attacks across Iran unleashed renewed conflict in the region.",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/news/world/articles/china-moscow-europeans-urge-diplomacy-143328341.html",
+      "image": "http://www.bing.com/th?id=ONUT.M2lJkcz_imLdzRakq6yHLg&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T06:33:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "5053783a6f5e",
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "summary": "Israelis partied in a car park after deadly US-Israel attacks on Iran. Israel killed at least 20 people in Gaza.",
+      "source": "Al Jazeera on MSN",
+      "url": "https://www.msn.com/en-in/news/other/jerusalem-daily-israel-kills-people-in-gaza-and-iran/vi-AA2kNHNT",
+      "image": "http://www.bing.com/th?id=ONUT.MgsSIK18OWHCEWZPZmIEmw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T06:24:13.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "75cc8fc32c16",
+      "title": "The US and Israel launched new strikes on Iran. Here's what to know",
+      "summary": "President Donald Trump announced on Jan. 1 that the United States renewed strikes on Iran, following a three-month easing of the U.S. involvement in military action in the Middle East, and the White ...",
+      "source": "USA TODAY",
+      "url": "https://www.usatoday.com/story/news/politics/2027/01/02/iran-war-strikes-us-trump/93453533007/",
+      "image": "http://www.bing.com/th?id=ONUT.Ls7WL909RbTsUc1-_6WZxQ&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T06:22:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "5ff9acf9e747",
+      "title": "Russia slams 'unprovoked' US-Israeli strikes on Iran; world leaders urge 'immediate de-escalation' in West Asia",
+      "summary": "Australia, the United Kingdom, Japan and Germany have urged all sides to exercise restraint, with calls for Iran to halt attacks on commercial shipping, infra.",
+      "source": "Hindustan Times on MSN",
+      "url": "https://www.msn.com/en-in/news/world/russia-slams-unprovoked-us-israeli-strikes-on-iran-world-leaders-urge-immediate-de-escalation-in-west-asia/ar-AA2kNbjc",
+      "image": "http://www.bing.com/th?id=ONUT.M6RGkm5CZgXgQDojHn_cWg&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T04:47:10.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "4c100a95c177",
+      "title": "Russia condemns ‘unprovoked’ US-Israeli strikes on Iran",
+      "summary": "Russia slams renewed US-Israeli strikes on Iran as “unprovoked,” calling for the fighting to be stopped to prevent the conflict from “spreading geographically.” “We strongly condemn this unprovoked ...",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/russia-condemns-unprovoked-us-israeli-strikes-on-iran/",
+      "image": "http://www.bing.com/th?id=ONUT.lkHlXd5a013doyuJJai2IA&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T04:14:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "0955edd48baa",
+      "title": "Found UFO underwater while magnet fishing! How is it possible?",
+      "summary": "While magnet fishing, we found fragments of a spacecraft. How did these aliens end up underwater? We'll be casting our magnet to retrieve all the eerie finds from the depths. Do you believe in ...",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/news/other/found-ufo-underwater-while-magnet-fishing-how-is-it-possible/vi-AA2kNRbp",
+      "image": "http://www.bing.com/th?id=ONUT.TbRwdcNIl_IpBdkGaZUk_g&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T04:00:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "e1f9d99a9c13",
+      "title": "‘Unjustified and unlawful’: Russia condemns fresh US-Israel strikes on Iran",
+      "summary": "Russia's embassy in Tehran on Saturday condemned the latest US-Israeli strikes against Iran, calling them “another unjustified and unlawful act of aggression”.",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/unjustified-and-unlawful-russia-condemns-fresh-us-israel-strikes-on-iran/articleshow/137247195.cms",
+      "image": "http://www.bing.com/th?id=ONUT.ivFKYE-BdbP90v3_jBx-0Q&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T03:35:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "5712c3e10900",
+      "title": "Map Shows Countries Targeted by Iran After US-Israeli Strikes",
+      "summary": "Iran has retaliated against U.S. and Israeli air strikes by attacking targets across the Middle East, as a map by Newsweek shows. The response by Iran's Revolutionary Guards (IRGC) followed joint U.S.",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/map-countries-targeted-iran-us-israeli-strikes-12912950",
+      "image": "http://www.bing.com/th?id=ONUT.SD9Kbsw5o1t_43FH2X3GVQ&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T03:21:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "a11266f0474d",
+      "title": "Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel",
+      "summary": "Follow NBC News for live updates after the U.S. and Israel launched fresh strikes on Iran and the Islamic Republic responded by attacking targets in the Mideast.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/iran/live-blog/live-updates-iran-retaliatory-strikes-attack-us-israel-middle-east-rcna617424",
+      "image": "http://www.bing.com/th?id=ONUT.gPUgBYjGiVwH-dysz__O4Q&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T02:57:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "c09ef3ac2c24",
+      "title": "U.S. and Israel launch major new attack on Iran",
+      "summary": "Follow live NBC News coverage of explosions across Iran, President Trump, Israel, Mojtaba Khamenei and the response across the Middle East.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+      "image": "http://www.bing.com/th?id=ONUT.m5PAUF8ieQLdzzOKjUgnWw&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T02:40:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "99bbd9a1a15a",
+      "title": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+      "summary": "One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more.",
+      "source": "Amazon S3 on MSN",
+      "url": "https://www.msn.com/en-us/news/news/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem/vi-AA2kNtyy",
+      "image": "http://www.bing.com/th?id=ONUT.rs81_xkjcz4lrCDBWnPNxA&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T02:12:58.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "23a381511a9e",
+      "title": "Attorney Danny Sheehan to discuss unidentified anomalous phenomena disclosure",
+      "summary": "Sedona MUFON, the local chapter of the Mutual UFO Network, welcomes constitutional attorney and unidentified flying object disclosure advocate Danny Sheehan for a presentation, \"UAP Disclosure Up Clos ...",
+      "source": "Arizona Daily Sun",
+      "url": "https://azdailysun.com/redrocknews/attorney-danny-sheehan-to-discuss-unidentified-anomalous-phenomena-disclosure/article_beb80b6f-24bd-4347-bdc7-9a06474fd141.html",
+      "image": "http://www.bing.com/th?id=ONUT.hZrZC7E2vOR3BppIBXSUuA&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-02T00:16:00.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "b14a453aafa0",
+      "title": "US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf",
+      "summary": "The U.S. and Israel have launched new joint strikes against Iran, targeting the country’s supreme leader and other senior officials, as well as military and nuclear sites.",
+      "source": "Associated Press News",
+      "url": "https://apnews.com/article/iran-us-israel-trump-khamenei-d9b59bdb470d0c2389b49999b4b51876",
+      "image": "http://www.bing.com/th?id=ONUT.lm6tUlUczhVkymd0rXUuiA&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-01T21:12:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "1f7875dda763",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
+      "image": "http://www.bing.com/th?id=ONUT.RARM1vseAarRf7CvipAHkA&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-01T19:30:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "27d044e36ac8",
+      "title": "Russia condemns new US-Israeli military strikes on Iran",
+      "summary": "Russia's Foreign Ministry has condemned the latest US and Israeli military strikes against Iran, expressing solidarity with Tehran.",
+      "source": "AzerNews",
+      "url": "https://www.azernews.az/region/270312.html",
+      "image": "http://www.bing.com/th?id=ONUT.3OgUxXEC15cdjiYNjPaQ7w&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-01T19:14:00.000Z",
+      "topics": [
+        "russia-iran"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "4de50b3eb8c3",
+      "title": "UFO hunter tells Hannity he's 95% sure we've got alien bodies",
+      "summary": "Ben Hansen says that he doesn't have any inside information, but he'd put it at about 95%.",
+      "source": "Clownfish TV on MSN",
+      "url": "https://www.msn.com/en-us/news/other/ufo-hunter-tells-hannity-he-s-95-sure-we-ve-got-alien-bodies/ar-AA2kMFBb",
+      "image": "http://www.bing.com/th?id=ONUT.sZORwedfgenyxN2nS69EYQ&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-01T16:30:32.000Z",
+      "topics": [
+        "ufo"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "38395df16ed0",
+      "title": "The Latest: Iran War Reignited With New Strikes From US and Israel",
+      "summary": "Israel and the United States have launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy ...",
+      "source": "U.S. News & World Report",
+      "url": "https://www.usnews.com/news/world/articles/2027-01-02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel",
+      "image": "http://www.bing.com/th?id=ONUT.4kl9Dx1cgvjGHOomjFAtYQ&pid=News&w=640&h=360&c=14",
+      "published": "2027-01-01T16:24:00.000Z",
+      "topics": [
+        "iran-israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
+    {
+      "id": "1f5104afa534",
+      "title": "Missile interceptors launched over Jerusalem: journalists",
+      "summary": "Israel has launched missile interceptors over the skies of Jerusalem after sending out alerts for missiles fired ...",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2055404",
+      "image": null,
+      "published": "2027-01-01T16:19:00.000Z",
+      "topics": [
+        "israel"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
+    },
     {
       "id": "a33bc5d12ee7",
       "title": "Senior defense official: Israel has no choice regarding Iran attack, will follow US lead",
@@ -593,7 +958,7 @@
       "summary": "In 2026, the Trump administration released over half a dozen UAP record tranches.",
       "source": "NewsNation on MSN",
       "url": "https://www.msn.com/en-us/news/other/ufo-expert-predicts-crazy-ride-in-2027/ar-AA2kEkQW",
-      "image": null,
+      "image": "http://www.bing.com/th?id=ONUT.x9CtfCK1sCI1x2ljTDOmOA&pid=News&w=640&h=360&c=14",
       "published": "2026-12-30T18:00:07.000Z",
       "topics": [
         "ufo"
@@ -742,6 +1107,19 @@
         "iran-israel"
       ],
       "firstSeen": "2026-12-30T23:06:45.858Z"
+    },
+    {
+      "id": "24b7efae913c",
+      "title": "Netanyahu denies claim Israeli intelligence behind Cuba strikes",
+      "summary": "The conflicting accounts have raised questions about what intelligence the Trump administration received.",
+      "source": "Newsweek on MSN",
+      "url": "https://www.msn.com/en-us/news/other/netanyahu-denies-claim-israeli-intelligence-behind-cuba-strikes/ar-AA2kDgNN",
+      "image": "http://www.bing.com/th?id=ONUT.4NrIrMRkIlD-g1ITldIrGg&pid=News&w=640&h=360&c=14",
+      "published": "2026-12-30T10:59:39.000Z",
+      "topics": [
+        "netanyahu"
+      ],
+      "firstSeen": "2027-01-02T17:10:52.497Z"
     },
     {
       "id": "fe141ecd09da",
@@ -1992,19 +2370,6 @@
       "firstSeen": "2026-12-27T17:09:04.488Z"
     },
     {
-      "id": "e494254465cc",
-      "title": "Trump says Iran must virtually surrender as critics seize on his Mar-a-Lago remarks",
-      "summary": "Trump's remarks on the Iran war after meeting Israeli PM Gadi Eisenkot drew criticism from commentators, with one exchange quickly mocked online. What was said",
-      "source": "Arkansas Public Advocate on MSN",
-      "url": "https://www.msn.com/en-us/news/other/trump-says-iran-must-virtually-surrender-as-critics-seize-on-his-mar-a-lago-remarks/ar-AA2kniYo",
-      "image": "http://www.bing.com/th?id=ONUT.s_eB2Uw1WH-XmoRiNOGISQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-26T08:16:41.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-26T16:42:00.595Z"
-    },
-    {
       "id": "745d5a53131d",
       "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
       "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
@@ -2157,19 +2522,6 @@
       "published": "2026-12-25T14:24:35.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-26T16:42:00.595Z"
-    },
-    {
-      "id": "1bf0b7f33795",
-      "title": "Trump’s Iran blockade cut Tehran’s oil exports to zero. A former Israeli official warns a bigger fight may come next.",
-      "summary": "US sanctions have cut Iran's oil exports and hammered its economy. Now analysts warn a cash-starved Tehran could start a bigger fight to escape the pressure.",
-      "source": "Idaho Learning News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/trump-s-iran-blockade-cut-tehran-s-oil-exports-to-zero-a-former-israeli-official-warns-a-bigger-fight-may-come-next/ar-AA2kkUy6?ocid=BingNewsVerp",
-      "image": "https://www.bing.com/th?id=ONUT.3AXgDipUJgvEiZ5HnbnUkw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-25T10:30:39.000Z",
-      "topics": [
-        "iran-israel"
       ],
       "firstSeen": "2026-12-26T16:42:00.595Z"
     },
@@ -2343,19 +2695,6 @@
       "firstSeen": "2026-12-27T17:09:04.488Z"
     },
     {
-      "id": "2500fbe003f5",
-      "title": "EXPLOSIVE ACCUSATION: Lieberman Claims Netanyahu And Iran’s Revolutionary Guards Share Same Goal Of Destroying Israel",
-      "summary": "Defense Minister Avigdor Lieberman unleashed a blistering attack against Opposition Leader Binyamin Netanyahu on Thursday evening, accusing him of sharing the same objective as Iran’s Islamic ...",
-      "source": "The Yeshiva World",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2641360/explosive-accusation-lieberman-claims-netanyahu-and-irans-revolutionary-guards-share-same-goal-of-destroying-israel.html",
-      "image": null,
-      "published": "2026-12-24T16:00:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-25T17:25:45.357Z"
-    },
-    {
       "id": "4892e80758b0",
       "title": "With Jesus' birth, no one is alone to face life's struggles, pope says on Christmas Eve",
       "summary": "Celebrating Christmas Eve Mass in St. Peter's Basilica, Pope Leo XIV said God's presence among humanity offers hope amid suffering and uncertainty. He ...",
@@ -2406,19 +2745,6 @@
         "netanyahu"
       ],
       "firstSeen": "2026-12-25T17:25:45.357Z"
-    },
-    {
-      "id": "f00fffe4251c",
-      "title": "Shin Bet warns Iran is seeking to exploit anti-government protests in Israel and incite violence",
-      "summary": "In unusual public warning, Israel’s security agency says Iranian operatives are seeking to deepen social divisions and potentially recruit Israelis to commit violence under cover of legitimate ...",
-      "source": "ynetnews",
-      "url": "https://www.ynetnews.com/article/bjbvvacwme",
-      "image": "http://www.bing.com/th?id=ONUT.SRGP5cdy_yO7PsWmz1nR8Q&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-24T08:36:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-24T17:28:30.670Z"
     },
     {
       "id": "4792d4c13188",
@@ -2629,19 +2955,6 @@
       "firstSeen": "2026-12-26T16:42:00.595Z"
     },
     {
-      "id": "f0373d84e105",
-      "title": "Pope Calls for Peace During Christmas Eve Mass",
-      "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-      "image": "http://www.bing.com/th?id=ONUT.rCbYBuz8aTD3metxFHwr9Q&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T16:00:00.000Z",
-      "topics": [
-        "vatican"
-      ],
-      "firstSeen": "2026-12-27T17:09:04.488Z"
-    },
-    {
       "id": "4f0fd8a13139",
       "title": "Top UAP News of 2026",
       "summary": "In 2026, the center of gravity in UAP oversight and disclosure shifted away from the public congressional hearings that defined the previous several years. No formal open hearings on UAP took place in ...",
@@ -2668,19 +2981,6 @@
       "firstSeen": "2026-12-24T17:28:30.670Z"
     },
     {
-      "id": "c483e675233a",
-      "title": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
-      "summary": "Eisenkot’s predecessor, Benjamin Netanyahu, had sounded the alarm about Iran’s chemical weapons programs during his waning days in power and called for renewed strikes on the Islamic Republic — ...",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/",
-      "image": "http://www.bing.com/th?id=ONUT.D4aJT6hKurfiFQZjnvgioA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T10:18:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-24T17:28:30.670Z"
-    },
-    {
       "id": "b5b865285271",
       "title": "U.S. sanctions lose force as North Korea, China, Russia, Iran align",
       "summary": "North Korea, China, Russia and Iran are expanding financial and trade cooperation, weakening the impact of U.S. sanctions imposed over two decades.",
@@ -2692,19 +2992,6 @@
         "russia-iran"
       ],
       "firstSeen": "2026-12-24T17:28:30.670Z"
-    },
-    {
-      "id": "577dcacc6b09",
-      "title": "Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op",
-      "summary": "While not discussing details, President Donald Trump and Israeli Prime Minister Gadi Eisenkot seem to have reached understandings on Gaza, Syria, Iran, and to some extent also Lebanon.",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/trump-eisenkot-trade-israel-give-ground-syria-win-opening-new-gaza-op",
-      "image": "http://www.bing.com/th?id=ONUT.kwSQBj6IU1Lf1dZcCl5TVQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T08:37:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
       "id": "5b1a1b8aac82",
@@ -2720,32 +3007,6 @@
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
-      "id": "032cc274364c",
-      "title": "IDF chief hints at renewed Iran war, warns Israel needs more soldiers",
-      "summary": "Speaking at an Air Force graduation ceremony, Lt. Gen. Eyal Zamir tells graduates they could soon face ‘decisive missions’; stresses military’s growing manpower needs as government advances legislatio ...",
-      "source": "ynetnews",
-      "url": "https://www.ynetnews.com/article/hjybxutbxx",
-      "image": "http://www.bing.com/th?id=ONUT.GEvGTvBdpD4pkDCcSbsaFw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T08:24:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
-      "id": "50ee3963ba9e",
-      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-      "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago ...",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-      "image": null,
-      "published": "2026-12-23T08:13:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
       "id": "8c15b40fc876",
       "title": "‘Prevent a New Full-Scale War’: Lavrov Says Moscow Ready to Broker Iran-Gulf Dialogue",
       "summary": "Russia is ready to facilitate dialogue between Iran and Gulf states, Foreign Minister Sergey Lavrov said, warning a new war could devastate the region.",
@@ -2755,32 +3016,6 @@
       "published": "2026-12-23T06:37:00.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
-      "id": "a91e3175cf60",
-      "title": "After First Meeting With Eisenkot, Trump Says No Immediate Plans to Strike Iran as Israeli PM Warns of Nuclear Breakout Risk",
-      "summary": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot attend a meeting at Mar-a-Lago in Palm Beach, Florida, US, ...",
-      "source": "Algemeiner",
-      "url": "https://www.algemeiner.com/2026/12/23/after-first-meeting-eisenkot-trump-says-no-immediate-plans-strike-iran-israeli-pm-warns-nuclear-breakout-risk/",
-      "image": "http://www.bing.com/th?id=ONUT.vBHqfjs692b-bsQyTqgYVw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T06:06:00.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-24T17:28:30.670Z"
-    },
-    {
-      "id": "81b11ecfd0e4",
-      "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order",
-      "summary": "Netanyahu \"was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\" Defense Minister Avigdor Liberman told The Jerusalem Post in a recent interview.",
-      "source": "The Jerusalem Post on MSN",
-      "url": "https://www.msn.com/en-ca/news/other/liberman-to-demand-netanyahu-face-criminal-charges-over-iran-strike-plan/ar-AA2kchwL",
-      "image": "http://www.bing.com/th?id=ONUT.Yi4BDdtBQn_H_h2t8cnL1g&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T06:00:15.000Z",
-      "topics": [
-        "netanyahu"
       ],
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
@@ -2811,19 +3046,6 @@
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
-      "id": "6274d58342b5",
-      "title": "Trump Says 'No Immediate Plan' to Strike Iran After Meeting Israeli Leader, Who Touts Agreement to Thwart Its Chemical Program",
-      "summary": "President Donald Trump said there are no immediate plans to resume full-scale hostilities with Iran, while Israeli Prime Minister Gadi Eisenkot warned of alleged chemical-weapons efforts.",
-      "source": "International Business Times on MSN",
-      "url": "https://www.msn.com/en-us/news/other/trump-says-no-immediate-plan-to-strike-iran-after-meeting-israeli-leader-who-touts-agreement-to-thwart-its-chemical-program/ar-AA2kcaIt",
-      "image": "http://www.bing.com/th?id=ORMS.5ee67b43df2304f9fbe92931cb5346c7&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T04:02:30.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
       "id": "77b15fee7068",
       "title": "The 7 weirdest stories hiding in the Pentagon's UFO files",
       "summary": "The government has been dumping old UFO files online all year.",
@@ -2833,19 +3055,6 @@
       "published": "2026-12-23T03:52:29.000Z",
       "topics": [
         "ufo"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
-      "id": "4515260c8234",
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-      "source": "Al Jazeera on MSN",
-      "url": "https://www.msn.com/en-us/news/other/are-the-us-and-israel-shifting-strategy-in-the-war-on-iran/ar-AA2kbKtc",
-      "image": "http://www.bing.com/th?id=ONUT.jb38qaCFkZE2cpH4S_2VDQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T02:07:28.000Z",
-      "topics": [
-        "iran-israel"
       ],
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
@@ -2876,19 +3085,6 @@
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
-      "id": "9c116fa5834f",
-      "title": "Liberman to seek criminal probe into Netanyahu’s Iran strike directive",
-      "summary": "The defense minister says Netanyahu ordered the IDF to prepare for a strike shortly before leaving office, against military advice and without consulting the security cabinet ...",
-      "source": "i24NEWS",
-      "url": "https://www.i24news.tv/en/news/israel/politics/artc-liberman-to-seek-criminal-probe-into-netanyahu-s-iran-strike-directive",
-      "image": "http://www.bing.com/th?id=ONUT.ddqbO03uXOsEn8YWyhk0rQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T01:11:00.000Z",
-      "topics": [
-        "netanyahu"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
       "id": "2f94dc0b79cd",
       "title": "Israel expects 140,000 Christian tourists in December",
       "summary": "Israel’s Tourism Ministry expects about 140,000 Christian tourists to visit in December for Christmas. As cities across the country host markets, parades and other festivities, the ministry has ...",
@@ -2898,19 +3094,6 @@
       "published": "2026-12-23T01:06:00.000Z",
       "topics": [
         "israel"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
-      "id": "a9723a2d5b38",
-      "title": "Israel’s Eisenkot Says Regime Change Is the Wrong War Aim in Iran",
-      "summary": "Israel's Gadi Eisenkot rejected regime change as a war aim in Iran after meeting Trump, putting its nuclear program first and forming a US team.",
-      "source": "The Defense Post",
-      "url": "https://thedefensepost.com/2026/12/23/eisenkot-regime-change-iran/",
-      "image": "http://www.bing.com/th?id=ONUT.wVjR7ZkNti0q-FFJfh-smQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-23T01:01:00.000Z",
-      "topics": [
-        "iran-israel"
       ],
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
@@ -2941,19 +3124,6 @@
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
     {
-      "id": "cf40bf37cd67",
-      "title": "Israel eases access to Jerusalem for Palestinian Christians at Christmas",
-      "summary": "Entry permits enable visits to religious services and family gatherings. The crossing between Bethlehem and Jerusalem is to be better equipped to handle the expected flow of visitors.",
-      "source": "Israel Today",
-      "url": "https://www.israeltoday.co.il/read/israel-eases-access-to-jerusalem-for-palestinian-christians-at-christmas/",
-      "image": "http://www.bing.com/th?id=ONUT.TJu42CwNszxEKPclXY6YdQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-22T23:40:00.000Z",
-      "topics": [
-        "israel"
-      ],
-      "firstSeen": "2026-12-26T16:42:00.595Z"
-    },
-    {
       "id": "b0f78b0fdb50",
       "title": "How this billionaire helps Iranian drones, missiles reach Russia",
       "summary": "Pashaev's role in supporting Russia's military operations was also highlighted in a nomination for a Russian Defence Ministry medal submitted in September 2025.",
@@ -2963,32 +3133,6 @@
       "published": "2026-12-22T22:41:00.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-23T17:38:58.405Z"
-    },
-    {
-      "id": "41e6c2add049",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "summary": "US president meets Israel’s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
-      "source": "Al Jazeera on MSN",
-      "url": "https://www.msn.com/en-us/news/other/trump-meets-israel-s-eisenkot-says-he-has-no-immediate-plan-on-iran/ar-AA2kawsc",
-      "image": "http://www.bing.com/th?id=ONUT.JdpfuPNzQoeFwphENglxIQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-22T17:49:45.000Z",
-      "topics": [
-        "iran-israel"
-      ],
-      "firstSeen": "2026-12-28T21:13:24.657Z"
-    },
-    {
-      "id": "b2024993c7a9",
-      "title": "Ancient animal slaughtering ritual connected to end times could return to Jerusalem",
-      "summary": "An ancient animal slaughtering ceremony that many Christians believe prophetically signals the end times could return to Jerusalem in 2028, according to activists. The ritual, which hasn’t been seen ...",
-      "source": "New York Post on MSN",
-      "url": "https://www.msn.com/en-us/news/other/ancient-animal-slaughtering-ritual-connected-to-end-times-could-return-to-jerusalem/ar-AA2ka0hi",
-      "image": "http://www.bing.com/th?id=ONUT.0Z8UP1Pojf7UHB5J_b9irQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-22T17:22:51.000Z",
-      "topics": [
-        "israel"
       ],
       "firstSeen": "2026-12-23T17:38:58.405Z"
     },
@@ -3055,19 +3199,6 @@
       "published": "2026-12-22T04:59:02.000Z",
       "topics": [
         "russia-iran"
-      ],
-      "firstSeen": "2026-12-22T17:44:56.987Z"
-    },
-    {
-      "id": "3b334c299ed1",
-      "title": "Jerusalem's Santa sends Christmas message as Israel prepares for influx of Christian tourists",
-      "summary": "Christian visitors are expected to travel to sites of religious significance, particularly in Jerusalem, Nazareth, and Bethlehem.",
-      "source": "The Jerusalem Post",
-      "url": "https://www.jpost.com/christianworld/article-918999",
-      "image": "http://www.bing.com/th?id=ONUT.1C7-OHDf2xDwtgZ6Dr-grQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-22T04:58:00.000Z",
-      "topics": [
-        "israel"
       ],
       "firstSeen": "2026-12-22T17:44:56.987Z"
     },
@@ -3475,32 +3606,6 @@
       "firstSeen": "2026-12-19T15:38:06.111Z"
     },
     {
-      "id": "a42e92ed64c6",
-      "title": "Iran Cooperates with Russia, China to Counter US Pressure",
-      "summary": "Iran is working with Russia and China to counter US pressure on Tehran and Washington's efforts to seal off the country's borders.",
-      "source": "Tempo.co English",
-      "url": "https://en.tempo.co/read/2125916/iran-cooperates-with-russia-china-to-counter-us-pressure",
-      "image": "http://www.bing.com/th?id=ONUT.V5-rnNjis10WHfqO6Z-_Bw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-18T02:27:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-18T16:31:29.832Z"
-    },
-    {
-      "id": "f79c4301a712",
-      "title": "China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan",
-      "summary": "The Taliban reportedly decided not to participate.",
-      "source": "The Diplomat",
-      "url": "https://thediplomat.com/2026/12/china-iran-pakistan-and-russia-talk-afghanistan-without-afghanistan/",
-      "image": "http://www.bing.com/th?id=ONUT.NdGJLCq_mU6LXzhglstk1w&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-18T01:14:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-18T16:31:29.832Z"
-    },
-    {
       "id": "2f0ebdbcfa6e",
       "title": "EU leaders publicly support Zelenskyy",
       "summary": "European Union leaders on Thursday gave a public display of support for Ukrainian President Volodymyr Zelenskyy, welcoming him to the 27-nation bloc's Brussels headquarters after U.S. President Donald ...",
@@ -3614,19 +3719,6 @@
       "published": "2026-12-17T07:29:28.000Z",
       "topics": [
         "european-union"
-      ],
-      "firstSeen": "2026-12-17T16:58:29.860Z"
-    },
-    {
-      "id": "c031c8fb0a00",
-      "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-      "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia ...",
-      "source": "DW on MSN",
-      "url": "https://www.msn.com/en-in/news/other/what-trumps-tripp-trade-corridor-means-for-russia-turkey-and-iran/ar-AA2jNk3V",
-      "image": "http://www.bing.com/th?id=ONUT.cprxZJ9Ef53xQpPsU-kEkQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-17T07:24:00.000Z",
-      "topics": [
-        "russia-iran"
       ],
       "firstSeen": "2026-12-17T16:58:29.860Z"
     },
@@ -3761,19 +3853,6 @@
       "firstSeen": "2026-12-17T16:58:29.860Z"
     },
     {
-      "id": "dcf097a41b19",
-      "title": "Canada spy chief warns of threats from Russia, Iran and China",
-      "summary": "Daniel Rogers says Ottawa is a legitimate target for foreign interference, while reaffirming that the agency remains alert to activities by India as well.",
-      "source": "TRT World",
-      "url": "https://www.trtworld.com/article/8c122a83a2f7",
-      "image": "http://www.bing.com/th?id=ONUT.GhrFVb2Iey9eOdIQsTjXNg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-17T00:20:00.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-17T16:58:29.860Z"
-    },
-    {
       "id": "75ad9ff8c412",
       "title": "Pope Francis’s Spinmeisters Continue to Misrepresent Catholic Reality",
       "summary": "Massimo Faggioli’s interpretation of Ronald Hicks’s elevation to cardinal overlooks Pope Leo XIV’s independent leadership and commitment to Catholic unity.",
@@ -3822,19 +3901,6 @@
       "published": "2026-12-16T15:16:00.000Z",
       "topics": [
         "european-union"
-      ],
-      "firstSeen": "2026-12-17T16:58:29.860Z"
-    },
-    {
-      "id": "8a19404b8fee",
-      "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
-      "summary": "By Maria Cheng OTTAWA, Dec 16 (Reuters) - The director of Canada's spy agency said on Wednesday that the country is facing increasing security threats from Russia, Iran and China, but he did not name ...",
-      "source": "Reuters on MSN",
-      "url": "https://www.msn.com/en-ca/news/other/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/ar-AA2jIeQo",
-      "image": "http://www.bing.com/th?id=ONUT._w9yaHU_QkA3e6OwW8kwBg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-16T14:58:25.000Z",
-      "topics": [
-        "russia-iran"
       ],
       "firstSeen": "2026-12-17T16:58:29.860Z"
     },
@@ -4138,19 +4204,6 @@
       "firstSeen": "2026-12-16T04:52:53.534Z"
     },
     {
-      "id": "69af32d8e2d9",
-      "title": "Russia, Iran or Venezuela? Karti Chidambaram raises oil concerns over India-US trade deal",
-      "summary": "New Delhi, December 15 (ANI): Congress MP Karti Chidambaram questions the government's celebration of the India-US interim trade agreement, calling it a purported arrangement with no details available ...",
-      "source": "Asian News International on MSN",
-      "url": "https://www.msn.com/en-in/news/other/russia-iran-or-venezuela-karti-chidambaram-raises-oil-concerns-over-india-us-trade-deal/vi-AA2jCaT6",
-      "image": "http://www.bing.com/th?id=ONUT.-08uezXknmy2YcTzcwxheg&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-15T09:25:22.000Z",
-      "topics": [
-        "russia-iran"
-      ],
-      "firstSeen": "2026-12-16T20:04:16.826Z"
-    },
-    {
       "id": "7b42d06d9332",
       "title": "EU approves €95 million in defense aid for Ghana, Montenegro and Bosnia",
       "summary": "The European Union approved €95 million in non-lethal defense assistance on Tuesday for Ghana, Montenegro, and Bosnia and ...",
@@ -4173,19 +4226,6 @@
       "published": "2026-12-15T09:13:00.000Z",
       "topics": [
         "third-temple"
-      ],
-      "firstSeen": "2026-12-16T04:52:53.534Z"
-    },
-    {
-      "id": "72b7a5677786",
-      "title": "New declassified UFO file details face-to-face encounter officer had with alien",
-      "summary": "A ninth batch of UFO files were declassified and released by the Pentagon last week, and one interesting letter details a face-to-face encounter a police officer allegedly had with an alien. The ...",
-      "source": "The Tab",
-      "url": "https://thetab.com/2026/12/15/new-declassified-ufo-file-details-face-to-face-encounter-officer-had-with-alien",
-      "image": "http://www.bing.com/th?id=ONUT.GwlmtPCQhPQRk6OKEGz9oQ&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-15T08:30:00.000Z",
-      "topics": [
-        "ufo"
       ],
       "firstSeen": "2026-12-16T04:52:53.534Z"
     },
@@ -4251,19 +4291,6 @@
       "published": "2026-12-15T03:07:00.000Z",
       "topics": [
         "european-union"
-      ],
-      "firstSeen": "2026-12-16T04:52:53.534Z"
-    },
-    {
-      "id": "a3f5dee0caa3",
-      "title": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
-      "summary": "A newly released George W. Bush Library email claims a retired federal agent guarded an alleged alien body from a downed flying saucer near Minot.",
-      "source": "FOX News on MSN",
-      "url": "https://www.msn.com/en-us/news/other/ufo-file-includes-2006-email-to-white-house-official-claiming-us-recovered-alien-body-near-canadian-border/ar-AA2jAIDG",
-      "image": "http://www.bing.com/th?id=ONUT.XQ-W9L5dCMQcbHYNB9baXA&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-15T03:00:51.000Z",
-      "topics": [
-        "ufo"
       ],
       "firstSeen": "2026-12-16T04:52:53.534Z"
     },
@@ -4448,19 +4475,6 @@
         "european-union"
       ],
       "firstSeen": "2026-12-18T16:31:29.832Z"
-    },
-    {
-      "id": "3c2f3dbdcf9f",
-      "title": "Pentagon UFO videos show signs of PowerPoint edits, scientists say",
-      "summary": "A new study from Avi Loeb, skeptic Michael Shermer and NASA researchers found cut audio, repeated frames and mismatched propeller sounds in official UFO videos.",
-      "source": "Clownfish TV on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/pentagon-ufo-videos-show-signs-of-powerpoint-edits-scientists-say/ar-AA2jvYNX",
-      "image": "http://www.bing.com/th?id=ONUT.Y3rpbfkFk2i4cprmNbpbWw&pid=News&w=640&h=360&c=14",
-      "published": "2026-12-14T04:52:30.000Z",
-      "topics": [
-        "ufo"
-      ],
-      "firstSeen": "2026-12-15T08:04:56.403Z"
     },
     {
       "id": "c12ce20f8c6b",
@@ -4887,19 +4901,6 @@
       "url": "https://www.msn.com/en-in/news/other/kiren-rijiju-leads-indian-delegation-at-humanity-in-war-conference-in-jordan/ar-AA2j25D4",
       "image": "http://www.bing.com/th?id=ONUT.UKbEGF1XojmWkD94YIa5fg&pid=News&w=640&h=360&c=14",
       "published": "2026-12-07T04:13:04.000Z",
-      "topics": [
-        "jordan"
-      ],
-      "firstSeen": "2026-12-08T00:06:16.482Z"
-    },
-    {
-      "id": "d1013c7eeb7b",
-      "title": "Tokayev meets King of Jordan in Amman",
-      "summary": "President of Kazakhstan Kassym-Jomart Tokayev met with King Abdullah II of Jordan, reports Akorda. \"Ahead of the High-Level Conference 'Humanity in ...",
-      "source": "Kazakh Telegraph Agency - KazTAG",
-      "url": "https://kaztag.kz/en/news/tokayev-meets-king-of-jordan-in-amman",
-      "image": null,
-      "published": "2026-12-07T03:18:00.000Z",
       "topics": [
         "jordan"
       ],
